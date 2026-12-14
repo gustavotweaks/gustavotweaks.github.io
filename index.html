@@ -9884,6 +9884,19 @@ img, video { filter:grayscale(1); }
     .gap-seguro svg { width: 13px; height: 13px; }
     .gap-girar { width: 16px; height: 16px; border: 2px solid rgba(0,0,0,.25); border-top-color: #000; border-radius: 50%; animation: gapGira .7s linear infinite; }
     @keyframes gapGira { to { transform: rotate(360deg); } }
+    .gap-st-box { grid-template-columns: 1fr; width: min(520px, 100%); }
+    .gap-st { padding: 2.6rem 2.2rem 2.2rem; text-align: center; }
+    .gap-st-ico { width: 72px; height: 72px; margin: 0 auto 1.2rem; border-radius: 50%; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.04); }
+    .gap-st-ico.ok { background: #fff; border-color: #fff; box-shadow: 0 0 60px rgba(255,255,255,.25); animation: gapPop .5s cubic-bezier(.2,1.6,.4,1); }
+    .gap-st-ico svg { width: 34px; height: 34px; }
+    .gap-st h3 { font-size: 1.6rem; margin: .5rem 0 .6rem; }
+    .gap-st-txt { color: #b5b5b5; font-size: .93rem; line-height: 1.6; }
+    .gap-st-txt b { color: #fff; }
+    .gap-st-acoes { display: flex; gap: .6rem; justify-content: center; flex-wrap: wrap; margin-top: 1.4rem; }
+    .gap-st-acoes a, .gap-st-acoes button { display: inline-flex; align-items: center; gap: .5rem; }
+    .gap-st-rodape { font-size: .75rem; color: #7d7d7d; margin-top: 1.2rem; line-height: 1.5; }
+    .gap-girar-b { width: 26px; height: 26px; border-color: rgba(255,255,255,.2); border-top-color: #fff; }
+    @keyframes gapPop { from { transform: scale(.5); opacity: 0; } to { transform: none; opacity: 1; } }
     @media (max-width: 760px) {
       .gap-box { grid-template-columns: 1fr; }
       .gap-lado { border-right: 0; border-bottom: 1px solid rgba(255,255,255,.08); padding: 1.8rem 1.4rem 1.4rem; }
@@ -9893,6 +9906,20 @@ img, video { filter:grayscale(1); }
       .gap-duas { grid-template-columns: 1fr; gap: 0; }
     }
   </style>
+
+  <div class="gap-ov" id="gapSt" hidden onclick="if(event.target===this) GApp.fecharStatus()">
+    <div class="gap-box gap-st-box" role="dialog" aria-modal="true" aria-labelledby="gapStTitulo">
+      <button type="button" class="gap-x" onclick="GApp.fecharStatus()" aria-label="Fechar">✕</button>
+      <div class="gap-st">
+        <div class="gap-st-ico" id="gapStIco"><span class="gap-girar gap-girar-b"></span></div>
+        <span class="gap-tag" id="gapStTag">Pedido</span>
+        <h3 id="gapStTitulo">Conferindo seu pagamento…</h3>
+        <p class="gap-st-txt" id="gapStTxt">Só um instante.</p>
+        <div class="gap-st-acoes" id="gapStAcoes"></div>
+        <p class="gap-st-rodape" id="gapStRodape"></p>
+      </div>
+    </div>
+  </div>
 
   <div class="gap-ov" id="gapOv" hidden onclick="if(event.target===this) GApp.fechar()">
     <div class="gap-box" role="dialog" aria-modal="true" aria-labelledby="gapTitulo">
@@ -10042,7 +10069,7 @@ img, video { filter:grayscale(1); }
           body: JSON.stringify({ nome: nome, email: email, cpf: cpf, celular: $('gapCel').value })
         }).then(function (r) { return r.json(); }).then(function (j) {
           if (!j.ok) throw j;
-          try { localStorage.setItem('gapp_email', email); } catch (e) {}
+          try { localStorage.setItem('gapp_email', email); if (j.codigo) localStorage.setItem('gapp_pedido', JSON.stringify({ id: j.pedido, c: j.codigo, em: Date.now() })); } catch (e) {}
           window.location.href = j.link;
         }).catch(function (j) {
           btn.disabled = false;
@@ -10052,6 +10079,81 @@ img, video { filter:grayscale(1); }
         return false;
       }
     };
+
+    // ===== tela "pagamento aprovado": o cliente volta do Asaas pra cá (ou abre gutweaks.com.br/#pagamento) =====
+    var SVG_OK = '<svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>';
+    var SVG_X = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+    var SVG_REL = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
+    var timerSt = null, tentativas = 0;
+    function pintarStatus(d) {
+      var ico = $('gapStIco'), t = $('gapStTitulo'), tx = $('gapStTxt'), ac = $('gapStAcoes'), rod = $('gapStRodape'), tag = $('gapStTag');
+      tag.textContent = 'Pedido #' + d.pedido;
+      ico.className = 'gap-st-ico';
+      if (d.status === 'pago') {
+        ico.className = 'gap-st-ico ok'; ico.innerHTML = SVG_OK;
+        t.textContent = 'Pagamento aprovado!';
+        tx.innerHTML = d.email_enviado ? 'Enviamos a sua <b>key</b> e o <b>download</b> para <b>' + d.email + '</b>. Confira a caixa de entrada (e o spam, por garantia).'
+                                       : 'Sua key está sendo enviada para <b>' + d.email + '</b>. Chega em instantes.';
+        ac.innerHTML = '<a class="brand-btn ripple-fx" href="' + d.download + '">Baixar o Gustavo App</a>';
+        rod.textContent = 'Instale, abra o app, escolha "Já comprei" e cole a key do e-mail. Não chegou em 10 minutos? Fale com o suporte.';
+        try { localStorage.removeItem('gapp_pedido'); } catch (e) {}
+        return true;
+      }
+      if (d.status === 'reembolsado' || d.status === 'cancelado') {
+        ico.innerHTML = SVG_X;
+        t.textContent = d.status === 'reembolsado' ? 'Pagamento estornado' : 'Pedido cancelado';
+        tx.textContent = d.status === 'reembolsado' ? 'Este pagamento foi estornado e a key foi desativada.' : 'Este pedido venceu ou foi cancelado sem pagamento. Se quiser, faça um novo.';
+        ac.innerHTML = '<button type="button" class="brand-btn ripple-fx" onclick="GApp.fecharStatus();GApp.abrir()">Comprar de novo</button>';
+        rod.textContent = '';
+        return true;
+      }
+      ico.innerHTML = SVG_REL;
+      t.textContent = 'Aguardando a confirmação';
+      tx.innerHTML = 'Assim que o Asaas confirmar, a key e o download vão para <b>' + d.email + '</b>. PIX e cartão confirmam em segundos; boleto pode levar até 3 dias úteis.';
+      ac.innerHTML = '';
+      rod.textContent = 'Pode fechar esta página: o e-mail chega sozinho. Esta tela se atualiza automaticamente.';
+      return false;
+    }
+    function consultar(p) {
+      fetch(API + '/api/pedido?id=' + encodeURIComponent(p.id) + '&c=' + encodeURIComponent(p.c)).then(function (r) { return r.json(); }).then(function (d) {
+        if (!d.ok) throw d;
+        var fim = pintarStatus(d);
+        if (!fim && ++tentativas < 120 && !$('gapSt').hidden) timerSt = setTimeout(function () { consultar(p); }, 5000);
+      }).catch(function (d) {
+        $('gapStIco').innerHTML = SVG_X; $('gapStTitulo').textContent = 'Não achamos esse pedido';
+        $('gapStTxt').textContent = (d && d.erro) || 'Sem conexão. Recarregue a página.';
+        $('gapStRodape').textContent = 'Se você já pagou, a key chega no e-mail que colocou na compra.';
+      });
+    }
+    GApp.status = function (p) {
+      var ov = $('gapSt');
+      ov.hidden = false;
+      requestAnimationFrame(function () { ov.classList.add('on'); });
+      document.body.style.overflow = 'hidden';
+      tentativas = 0; clearTimeout(timerSt);
+      if (!p) {
+        $('gapStIco').innerHTML = SVG_REL; $('gapStTitulo').textContent = 'Obrigado pela compra!';
+        $('gapStTxt').innerHTML = 'Quando o pagamento for aprovado, a <b>key</b> e o <b>download</b> chegam no e-mail que você colocou na compra.';
+        $('gapStRodape').textContent = 'Não chegou em 10 minutos depois de aprovado? Confira o spam ou fale com o suporte.';
+        return;
+      }
+      consultar(p);
+    };
+    GApp.fecharStatus = function () {
+      var ov = $('gapSt'); clearTimeout(timerSt);
+      ov.classList.remove('on'); document.body.style.overflow = '';
+      setTimeout(function () { ov.hidden = true; }, 250);
+      if (location.hash === '#pagamento' || location.search.indexOf('pedido=') >= 0) history.replaceState(null, '', location.pathname);
+    };
+    (function () {
+      var q = new URLSearchParams(location.search), p = null;
+      if (q.get('pedido') && q.get('c')) p = { id: q.get('pedido'), c: q.get('c') };
+      else if (location.hash === '#pagamento') {
+        try { p = JSON.parse(localStorage.getItem('gapp_pedido') || 'null'); } catch (e) {}
+        if (p && Date.now() - (p.em || 0) > 7 * 86400e3) p = null;
+      } else return;
+      setTimeout(function () { GApp.status(p); }, 700);
+    })();
 
     $('gapEmail').addEventListener('blur', sugerir);
     $('gapCpf').addEventListener('input', function (e) { e.target.value = mascaraCpf(e.target.value); });
