@@ -9882,6 +9882,25 @@ img, video { filter:grayscale(1); }
     .gap-pagar[disabled] { opacity: .55; pointer-events: none; }
     .gap-seguro { display: flex; align-items: center; justify-content: center; gap: .4rem; font-size: .72rem; color: #8a8a8a; margin-top: .8rem; text-align: center; }
     .gap-seguro svg { width: 13px; height: 13px; }
+    .gap-met { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin: .2rem 0 .9rem; }
+    .gap-met[hidden] { display: none; }
+    .gap-met label { position: relative; display: flex; flex-direction: column; gap: .15rem; padding: .8rem .9rem; border: 1px solid rgba(255,255,255,.14); border-radius: 12px; background: #0b0b0b; cursor: pointer; transition: border-color .15s, background .15s; }
+    .gap-met input { position: absolute; opacity: 0; pointer-events: none; }
+    .gap-met b { font-size: .92rem; color: #fff; }
+    .gap-met small { font-size: .72rem; color: #8a8a8a; }
+    .gap-met label:has(input:checked) { border-color: #fff; background: #151515; box-shadow: 0 0 0 3px rgba(255,255,255,.07); }
+    .gap-met label:has(input:focus-visible) { outline: 2px solid #fff; outline-offset: 2px; }
+    .gap-pixbox { padding: 2.2rem 2rem 1.8rem; display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .gap-pixbox[hidden] { display: none; }
+    .gap-qr { width: 216px; height: 216px; background: #fff; border-radius: 14px; padding: 8px; margin: .9rem 0 .8rem; }
+    .gap-qr svg { width: 100%; height: 100%; display: block; }
+    .gap-pixvalor { font-size: 1.5rem; font-weight: 700; letter-spacing: -.02em; }
+    .gap-copia { display: flex; width: 100%; gap: .5rem; margin: .9rem 0 .4rem; }
+    .gap-copia input { flex: 1; min-width: 0; font: inherit; font-size: .78rem; color: #cfcfcf; background: #0b0b0b; border: 1px solid rgba(255,255,255,.14); border-radius: 11px; padding: .7rem .8rem; }
+    .gap-copia button { flex: none; font: inherit; font-size: .82rem; font-weight: 600; color: #000; background: #fff; border: 0; border-radius: 11px; padding: 0 1rem; cursor: pointer; }
+    .gap-passos { list-style: none; padding: 0; margin: .6rem 0 1rem; text-align: left; width: 100%; font-size: .8rem; color: #9a9a9a; display: grid; gap: .35rem; }
+    .gap-passos b { color: #fff; }
+    .gap-voltar { margin-top: .7rem; font: inherit; font-size: .78rem; color: #8a8a8a; background: none; border: 0; text-decoration: underline; cursor: pointer; }
     .gap-girar { width: 16px; height: 16px; border: 2px solid rgba(0,0,0,.25); border-top-color: #000; border-radius: 50%; animation: gapGira .7s linear infinite; }
     @keyframes gapGira { to { transform: rotate(360deg); } }
     .gap-st-box { grid-template-columns: 1fr; width: min(520px, 100%); }
@@ -9971,10 +9990,30 @@ img, video { filter:grayscale(1); }
           </div>
         </div>
 
+        <div class="gap-met" id="gapMet" role="radiogroup" aria-label="Forma de pagamento" hidden>
+          <label><input type="radio" name="gapMet" value="pix" checked><b>Pix</b><small>QR code, na hora</small></label>
+          <label><input type="radio" name="gapMet" value="cartao"><b>Cartão ou boleto</b><small>pela página do Asaas</small></label>
+        </div>
         <p class="gap-msg" id="gapMsg" role="alert"></p>
         <button type="submit" class="brand-btn ripple-fx gap-pagar" id="gapBtn">Ir para o pagamento</button>
         <p class="gap-seguro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Pagamento processado pelo Asaas. O CPF é exigido pelo Asaas pra emitir a cobrança.</p>
       </form>
+
+      <div class="gap-pixbox" id="gapPixBox" hidden>
+        <span class="gap-tag">Pague com Pix</span>
+        <div class="gap-pixvalor" id="gapPixValor">—</div>
+        <div class="gap-qr" id="gapQr" role="img" aria-label="QR code do Pix"></div>
+        <ol class="gap-passos">
+          <li>1. Abra o app do seu banco e escolha <b>Pix › Ler QR code</b> (ou <b>Pix copia e cola</b>).</li>
+          <li>2. Pague o valor exato. Não mude o valor.</li>
+          <li>3. Volte aqui e clique em <b>Já paguei</b>.</li>
+        </ol>
+        <div class="gap-copia"><input id="gapCopia" readonly aria-label="Pix copia e cola"><button type="button" id="gapCopiar">Copiar</button></div>
+        <p class="gap-msg" id="gapPixMsg" role="alert"></p>
+        <button type="button" class="brand-btn ripple-fx gap-pagar" id="gapPago">Já paguei</button>
+        <p class="gap-seguro">Assim que o Pix for confirmado, a key e o download chegam no seu e-mail.</p>
+        <button type="button" class="gap-voltar" id="gapVoltar">Voltar e trocar a forma de pagamento</button>
+      </div>
     </div>
   </div>
 
@@ -9993,8 +10032,54 @@ img, video { filter:grayscale(1); }
         $('gapValor').textContent = reais(j.preco);
         $('gapProduto').textContent = j.produto;
       }
-      if (j.modo === 'link') $('gapPix').remove();
+      if (!j.pix) $('gapPix').remove();
+      if (!j.cartao) document.querySelectorAll('.gap-metodos span:not(#gapPix)').forEach(function (el) { el.remove(); });
+      if (j.pix && j.cartao) $('gapMet').hidden = false;
+      ajustarMetodo();
     }).catch(function () {});
+
+    function metodo() {
+      if (!loja) return 'cartao';
+      if (loja.pix && !loja.cartao) return 'pix';
+      if (!loja.pix) return 'cartao';
+      var r = document.querySelector('input[name="gapMet"]:checked');
+      return r ? r.value : 'pix';
+    }
+    function ajustarMetodo() {
+      var pix = metodo() === 'pix';
+      $('gapBtn').textContent = pix ? 'Gerar o Pix' : 'Ir para o pagamento';
+      document.querySelector('#gapForm .gap-sub').textContent = pix ? 'Depois daqui aparece o QR code do Pix no valor certo.' : 'Depois daqui você vai pra página segura do Asaas pra pagar.';
+      document.querySelector('#gapForm .gap-seguro').lastChild.textContent = pix ? 'O CPF identifica a sua compra. A key vai pro e-mail assim que o Pix for confirmado.' : 'Pagamento processado pelo Asaas. O CPF é exigido pelo Asaas pra emitir a cobrança.';
+    }
+    document.querySelectorAll('input[name="gapMet"]').forEach(function (r) { r.addEventListener('change', ajustarMetodo); });
+
+    var pedidoPix = null;
+    function mostrarPix(j) {
+      pedidoPix = { id: j.pedido, c: j.codigo };
+      $('gapForm').hidden = true; $('gapPixBox').hidden = false;
+      $('gapPixValor').textContent = reais(j.pix.valor);
+      $('gapQr').innerHTML = j.pix.svg;
+      $('gapCopia').value = j.pix.copia;
+      $('gapPixMsg').textContent = '';
+    }
+    function voltarForm() { $('gapPixBox').hidden = true; $('gapForm').hidden = false; }
+    $('gapVoltar').addEventListener('click', voltarForm);
+    $('gapCopiar').addEventListener('click', function () {
+      var v = $('gapCopia').value, b = $('gapCopiar');
+      (navigator.clipboard ? navigator.clipboard.writeText(v) : Promise.reject()).catch(function () { $('gapCopia').select(); document.execCommand('copy'); })
+        .then(function () { b.textContent = 'Copiado!'; setTimeout(function () { b.textContent = 'Copiar'; }, 1800); });
+    });
+    $('gapPago').addEventListener('click', function () {
+      if (!pedidoPix) return;
+      var b = $('gapPago'); b.disabled = true; b.innerHTML = '<span class="gap-girar"></span> Avisando…';
+      fetch(API + '/api/pix_pago', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(pedidoPix) })
+        .then(function (r) { return r.json(); }).then(function (j) {
+          if (!j.ok) throw j;
+          var p = pedidoPix; GApp.fechar(); setTimeout(voltarForm, 300);
+          b.disabled = false; b.textContent = 'Já paguei';
+          setTimeout(function () { GApp.status(p); }, 300);
+        }).catch(function (j) { b.disabled = false; b.textContent = 'Já paguei'; $('gapPixMsg').textContent = (j && j.erro) || 'Sem conexão. Tente de novo.'; });
+    });
 
     // erros de digitação comuns no e-mail
     var DOMINIOS = { 'gmail.con': 'gmail.com', 'gmail.co': 'gmail.com', 'gmial.com': 'gmail.com', 'gmai.com': 'gmail.com', 'gamil.com': 'gmail.com', 'gnail.com': 'gmail.com', 'gmail.com.br': 'gmail.com',
@@ -10037,6 +10122,7 @@ img, video { filter:grayscale(1); }
     window.GApp = {
       abrir: function () {
         var ov = $('gapOv');
+        if (!$('gapPixBox').hidden && !pedidoPix) voltarForm();
         ov.hidden = false;
         requestAnimationFrame(function () { ov.classList.add('on'); });
         document.body.style.overflow = 'hidden';
@@ -10063,17 +10149,18 @@ img, video { filter:grayscale(1); }
 
         var btn = $('gapBtn');
         btn.disabled = true;
-        btn.innerHTML = '<span class="gap-girar"></span> Abrindo o pagamento…';
+        btn.innerHTML = '<span class="gap-girar"></span> ' + (metodo() === 'pix' ? 'Gerando o Pix…' : 'Abrindo o pagamento…');
         fetch(API + '/api/comprar', {
           method: 'POST', headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ nome: nome, email: email, cpf: cpf, celular: $('gapCel').value })
+          body: JSON.stringify({ nome: nome, email: email, cpf: cpf, celular: $('gapCel').value, metodo: metodo() })
         }).then(function (r) { return r.json(); }).then(function (j) {
           if (!j.ok) throw j;
           try { localStorage.setItem('gapp_email', email); if (j.codigo) localStorage.setItem('gapp_pedido', JSON.stringify({ id: j.pedido, c: j.codigo, em: Date.now() })); } catch (e) {}
+          if (j.modo === 'pix') { btn.disabled = false; ajustarMetodo(); mostrarPix(j); return; }
           window.location.href = j.link;
         }).catch(function (j) {
           btn.disabled = false;
-          btn.textContent = 'Ir para o pagamento';
+          ajustarMetodo();
           erro(j && j.campo, (j && j.erro) || 'Sem conexão. Tente de novo.');
         });
         return false;
@@ -10109,6 +10196,12 @@ img, video { filter:grayscale(1); }
       }
       ico.innerHTML = SVG_REL;
       t.textContent = 'Aguardando a confirmação';
+      if (d.metodo === 'PIX') {
+        tx.innerHTML = 'Recebemos o seu aviso de pagamento. Assim que o Pix for confirmado, a <b>key</b> e o <b>download</b> vão para <b>' + d.email + '</b>.';
+        ac.innerHTML = '';
+        rod.textContent = 'Normalmente leva poucos minutos. Pode fechar esta página: o e-mail chega sozinho.';
+        return false;
+      }
       tx.innerHTML = 'Assim que o Asaas confirmar, a key e o download vão para <b>' + d.email + '</b>. PIX e cartão confirmam em segundos; boleto pode levar até 3 dias úteis.';
       ac.innerHTML = '';
       rod.textContent = 'Pode fechar esta página: o e-mail chega sozinho. Esta tela se atualiza automaticamente.';
