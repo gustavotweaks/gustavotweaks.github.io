@@ -2024,9 +2024,9 @@ footer .footer-signature {
   body { background: #000 !important; background-image: none !important; }
 
   .gn-wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
-  #gn, .gn-top, .gn-foot { font-family: 'Instrument Sans', system-ui, sans-serif; color: #fff; letter-spacing: -0.005em; }
+  #gn, .gn-top, .gn-foot, .ga { font-family: 'Instrument Sans', system-ui, sans-serif; color: #fff; letter-spacing: -0.005em; }
   #gn section { opacity: 1 !important; transform: none !important; transition: none !important; }
-  #gn h1, #gn h2, #gn h3, .gn-foot h4, .gn-brand span { font-family: 'Sora', system-ui, sans-serif !important; color: #fff; margin: 0; }
+  #gn h1, #gn h2, #gn h3, #gn h4, .gn-foot h4, .gn-brand span { font-family: 'Sora', system-ui, sans-serif !important; color: #fff; margin: 0; }
   #gn p, #gn li, .gn-foot p { color: #9a9a9a; margin: 0; }
   #gn ul { list-style: none; margin: 0; padding: 0; }
   #gn button, .gn-top button, .gn-foot button { font-family: inherit; cursor: pointer; }
@@ -2064,75 +2064,306 @@ footer .footer-signature {
   .gn-top.aberto .gn-menu-btn i:last-child { transform: translateY(-3.25px) rotate(-45deg); }
 
   /* ---------- início ---------- */
-  .gn-hero { padding: 64px 0 40px; position: relative; overflow: hidden; }
-  .gn-hero::before { content: ""; position: absolute; left: 50%; top: 260px; width: 1100px; height: 700px; transform: translateX(-50%); background: radial-gradient(closest-side, rgba(255,255,255,.10), transparent 70%); pointer-events: none; }
+  .gn-hero { padding: 72px 0 30px; position: relative; overflow: hidden; }
+  .gn-hero::before { content: ""; position: absolute; left: 50%; top: 300px; width: 1200px; height: 760px; transform: translateX(-50%); background: radial-gradient(closest-side, rgba(255,255,255,.09), transparent 72%); pointer-events: none; }
   .gn-hero-txt { text-align: center; max-width: 1120px; margin: 0 auto; position: relative; }
   .gn-eyebrow { display: inline-flex; align-items: center; gap: 10px; padding: 5px 14px 5px 5px; border: 1px solid rgba(255,255,255,.14); border-radius: 999px; font-size: 13px; color: #bdbdbd; text-decoration: none; background: rgba(255,255,255,.03); transition: border-color .2s; }
   .gn-eyebrow:hover { border-color: rgba(255,255,255,.35); }
   .gn-eyebrow b { background: #fff; color: #000; font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; letter-spacing: .02em; }
-  .gn-h1 { margin-top: 26px !important; font-size: clamp(38px, 4.4vw, 62px); line-height: 1.02 !important; font-weight: 700 !important; letter-spacing: -.045em !important; }
+  .gn-h1 { margin-top: 24px !important; font-size: clamp(38px, 4.4vw, 62px); line-height: 1.04 !important; font-weight: 700 !important; letter-spacing: -.045em !important; }
   .gn-h1 span { display: block; }
   .gn-dim { color: #6f6f6f !important; }
-  .gn-lead { margin: 22px auto 0 !important; max-width: 600px; font-size: 18px; line-height: 1.6; color: #a3a3a3 !important; }
-  .gn-ctas { display: flex; gap: 12px; justify-content: center; margin-top: 32px; flex-wrap: wrap; }
-  .gn-ticks { display: flex; gap: 22px; justify-content: center; margin-top: 22px !important; flex-wrap: wrap; }
-  .gn-ticks li { font-size: 13.5px; color: #8a8a8a !important; display: inline-flex; align-items: center; gap: 7px; }
-  .gn-ticks li::before { content: ""; width: 14px; height: 14px; background: no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5L20 7'/%3E%3C/svg%3E"); }
+  .gn-lead { margin: 20px auto 0 !important; max-width: 560px; font-size: 18px; line-height: 1.6; color: #a3a3a3 !important; }
+  .gn-ctas { display: flex; gap: 12px; justify-content: center; margin-top: 30px; flex-wrap: wrap; }
+  .gn-demo-wrap { margin-top: 56px; position: relative; scroll-margin-top: 84px; }
+  .gn-demo-nota { display: flex; align-items: center; justify-content: center; gap: 9px; margin-top: 18px !important; font-size: 13px; color: #6b6b6b !important; text-align: center; }
+  .gn-pulse { width: 7px; height: 7px; border-radius: 50%; background: #fff; flex-shrink: 0; animation: gnPulse 2s ease-in-out infinite; }
+  @keyframes gnPulse { 50% { opacity: .25; } }
 
-  /* ---------- prévia do app ---------- */
-  .gn-demo { margin-top: 60px; position: relative; scroll-margin-top: 80px; }
-  .gn-demo-bar { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
-  .gn-chips { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; flex: 1; padding: 2px; mask-image: linear-gradient(90deg, #000 92%, transparent); -webkit-mask-image: linear-gradient(90deg, #000 92%, transparent); }
-  .gn-chips::-webkit-scrollbar { display: none; }
-  .gn-chips button { flex-shrink: 0; height: 34px; padding: 0 14px; border-radius: 999px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.10); color: #a8a8a8; font-size: 13.5px; font-weight: 500; transition: all .2s; }
-  .gn-chips button:hover { color: #fff; border-color: rgba(255,255,255,.3); }
-  .gn-chips button.on { background: #fff; color: #000; border-color: #fff; }
-  .gn-chips button i { font-style: normal; display: inline-block; margin-left: 6px; width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .45; vertical-align: middle; }
-  .gn-plano { display: flex; flex-shrink: 0; border: 1px solid rgba(255,255,255,.12); border-radius: 999px; padding: 3px; background: rgba(255,255,255,.03); }
-  .gn-plano button { border: 0; background: none; color: #8a8a8a; font-size: 13px; font-weight: 600; height: 28px; padding: 0 13px; border-radius: 999px; transition: all .2s; }
-  .gn-plano button.on { background: rgba(255,255,255,.14); color: #fff; }
-  .gn-janela { border-radius: 16px; padding: 6px; background: linear-gradient(180deg, rgba(255,255,255,.16), rgba(255,255,255,.04)); box-shadow: 0 40px 120px -30px rgba(255,255,255,.12), 0 30px 80px rgba(0,0,0,.8); }
-  .gn-tela { position: relative; border-radius: 11px; overflow: hidden; background: #0a0a0a; aspect-ratio: 16 / 9; }
-  .gn-tela img { display: block; width: 100%; height: 100%; object-fit: cover; transition: opacity .25s ease; }
-  .gn-tela img.troca { opacity: .35; }
-  .gn-hots button { position: absolute; background: transparent; border: 1px solid transparent; border-radius: 7px; padding: 0; transition: border-color .2s, background .2s; }
-  .gn-hots button:hover, .gn-hots button:focus-visible { border-color: rgba(255,255,255,.45); background: rgba(255,255,255,.05); outline: none; }
-  .gn-hots.dica button:not(.on) { animation: gnPisca 1.6s ease-in-out 2; }
-  @keyframes gnPisca { 50% { border-color: rgba(255,255,255,.35); } }
-  .gn-legenda { display: flex; align-items: baseline; gap: 18px; margin-top: 18px; padding: 0 4px; min-height: 48px; }
-  .gn-legenda > div { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
-  .gn-legenda strong { font-family: 'Sora', sans-serif; font-size: 17px; font-weight: 600; color: #fff; }
-  .gn-legenda p { font-size: 15px; color: #9a9a9a !important; flex: 1; }
-  .gn-tag { font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; border: 1px solid rgba(255,255,255,.25); color: #ddd; }
-  .gn-dica { font-size: 12.5px; color: #5e5e5e; flex-shrink: 0; }
+  /* =========================================================
+     GA · o Gustavo App de verdade, rodando dentro do site
+  ========================================================= */
+  .ga { --ga-bg: #0b0b0b; --ga-side: #0d0d0d; --ga-card: #131313; --ga-line: rgba(255,255,255,.075); --ga-mut: #8b8b8b;
+        position: relative; display: grid; grid-template-columns: 228px minmax(0, 1fr); height: 640px; border-radius: 16px; overflow: hidden; text-align: left;
+        background: var(--ga-bg); border: 1px solid rgba(255,255,255,.12); box-shadow: 0 50px 140px -40px rgba(255,255,255,.14), 0 40px 90px rgba(0,0,0,.85); font-size: 14px; -webkit-user-select: none; user-select: none; }
+  .ga[data-fundo="classico"] .ga-main { background: radial-gradient(900px 500px at 80% -10%, rgba(255,255,255,.07), transparent 60%), var(--ga-bg); }
+  .ga[data-fundo="fluido"] .ga-main { background: radial-gradient(500px 340px at 90% 10%, rgba(255,255,255,.12), transparent 70%), radial-gradient(600px 400px at 10% 110%, rgba(255,255,255,.08), transparent 70%), var(--ga-bg); }
+  .ga button { font-family: inherit; cursor: pointer; color: inherit; }
+  .ga * { box-sizing: border-box; }
+  .ga p { margin: 0; color: var(--ga-mut); }
+  .ga h2, .ga h3, .ga h4 { margin: 0; font-family: 'Sora', system-ui, sans-serif !important; color: #fff; letter-spacing: -.02em; }
+
+  .ga-side { background: var(--ga-side); border-right: 1px solid var(--ga-line); display: flex; flex-direction: column; padding: 16px 12px 12px; min-height: 0; }
+  .ga-logo { display: flex; align-items: center; gap: 10px; padding: 4px 8px 16px; }
+  .ga-logo svg { width: 30px; height: 28px; flex-shrink: 0; }
+  .ga-logo b { display: block; font-size: 14px; font-weight: 600; color: #fff; line-height: 1.2; }
+  .ga-logo small { display: block; font-size: 11px; color: #777; }
+  .ga-nav { flex: 1; overflow-y: auto; scrollbar-width: none; display: flex; flex-direction: column; gap: 1px; }
+  .ga-nav::-webkit-scrollbar { display: none; }
+  .ga-grupo { font-size: 10px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #5d5d5d; padding: 12px 10px 6px; }
+  .ga-item { display: flex; align-items: center; gap: 11px; width: 100%; height: 34px; padding: 0 10px; border: 0; border-radius: 8px; background: none; color: #b4b4b4 !important; font-size: 13.5px; font-weight: 500; text-align: left; position: relative; transition: background .15s, color .15s; }
+  .ga-item svg { width: 16px; height: 16px; flex-shrink: 0; opacity: .85; }
+  .ga-item:hover { background: rgba(255,255,255,.04); color: #fff !important; }
+  .ga-item.on { background: rgba(255,255,255,.08); color: #fff !important; }
+  .ga-item.on::before { content: ""; position: absolute; left: -12px; top: 9px; bottom: 9px; width: 3px; border-radius: 0 3px 3px 0; background: #fff; }
+  .ga-item .ga-cad { margin-left: auto; width: 12px; height: 12px; opacity: .45; }
+  .ga-plano { margin-top: 10px; border: 1px solid var(--ga-line); border-radius: 12px; padding: 11px 12px; background: rgba(255,255,255,.02); }
+  .ga-plano-l { display: flex; justify-content: space-between; font-size: 12px; color: #ddd; }
+  .ga-plano-l span { color: #666; }
+  .ga-plano p { font-size: 11.5px; margin-top: 4px; }
+  .ga-plano button { margin-top: 9px; width: 100%; height: 32px; border-radius: 8px; border: 0; background: #fff; color: #000 !important; font-size: 12.5px; font-weight: 600; }
+
+  .ga-main { position: relative; min-width: 0; min-height: 0; display: flex; flex-direction: column; }
+  .ga-bar { height: 40px; display: flex; align-items: center; justify-content: flex-end; gap: 2px; padding: 0 8px; flex-shrink: 0; }
+  .ga-bar i { width: 34px; height: 28px; display: grid; place-items: center; color: #777; }
+  .ga-bar svg { width: 11px; height: 11px; }
+  .ga-pag { flex: 1; overflow-y: auto; padding: 0 34px 30px; scrollbar-width: thin; scrollbar-color: #2a2a2a transparent; animation: gaEntra .35s cubic-bezier(.2,.7,.2,1); }
+  @keyframes gaEntra { from { opacity: 0; transform: translateY(8px); } }
+  .ga-tit { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+  .ga-tit h2 { font-size: 30px; font-weight: 700; letter-spacing: -.035em; }
+  .ga-tit p { margin-top: 6px; font-size: 13.5px; }
+  .ga-tit-acoes { display: flex; gap: 8px; flex-shrink: 0; }
+  .ga-b { height: 34px; padding: 0 14px; border-radius: 9px; border: 1px solid var(--ga-line); background: rgba(255,255,255,.03); color: #fff !important; font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; transition: background .15s, border-color .15s, opacity .2s; }
+  .ga-b:hover { border-color: rgba(255,255,255,.28); }
+  .ga-b-w { background: #fff; color: #000 !important; border-color: #fff; }
+  .ga-b-w:hover { background: #e4e4e4; }
+  .ga-b:disabled { opacity: .45; cursor: default; }
+  .ga-b svg { width: 14px; height: 14px; }
+  .ga-card { background: var(--ga-card); border: 1px solid var(--ga-line); border-radius: 14px; }
+  .ga-vit { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 14px; margin-bottom: 16px; border: 1px dashed rgba(255,255,255,.16); border-radius: 11px; font-size: 12.5px; color: #aaa; }
+  .ga-vit button { background: none; border: 0; color: #fff !important; font-weight: 600; font-size: 12.5px; padding: 0; white-space: nowrap; }
+
+  /* chaves (toggle) */
+  .ga-sw { width: 38px; height: 22px; border-radius: 999px; background: #2a2a2a; border: 0; position: relative; flex-shrink: 0; transition: background .2s; padding: 0; }
+  .ga-sw::after { content: ""; position: absolute; left: 3px; top: 3px; width: 16px; height: 16px; border-radius: 50%; background: #777; transition: transform .22s cubic-bezier(.3,.7,.3,1.2), background .2s; }
+  .ga-sw.on { background: #fff; }
+  .ga-sw.on::after { transform: translateX(16px); background: #000; }
+  .ga-ck { width: 18px; height: 18px; border-radius: 5px; border: 1.5px solid #555; background: none; padding: 0; flex-shrink: 0; display: grid; place-items: center; }
+  .ga-ck.on { background: #fff; border-color: #fff; }
+  .ga-ck.on::after { content: ""; width: 9px; height: 5px; border-left: 2px solid #000; border-bottom: 2px solid #000; transform: translateY(-1px) rotate(-45deg); }
+
+  /* início */
+  .ga-home { display: grid; grid-template-columns: 1fr 230px; gap: 14px; }
+  .ga-diag { padding: 22px; }
+  .ga-diag-top { display: flex; align-items: center; gap: 22px; margin-bottom: 18px; }
+  .ga-gauge { position: relative; width: 132px; height: 132px; flex-shrink: 0; }
+  .ga-gauge svg { width: 100%; height: 100%; transform: rotate(135deg); }
+  .ga-gauge .tr { fill: none; stroke: #222; stroke-width: 7; stroke-linecap: round; stroke-dasharray: 195 400; }
+  .ga-gauge .vl { fill: none; stroke: #fff; stroke-width: 7; stroke-linecap: round; stroke-dasharray: 0 400; transition: stroke-dasharray 1s cubic-bezier(.3,.7,.2,1); }
+  .ga-gauge div { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .ga-gauge b { font-family: 'Sora', sans-serif; font-size: 38px; font-weight: 700; letter-spacing: -.04em; line-height: 1; }
+  .ga-gauge b sup { font-size: 13px; color: #888; font-weight: 500; margin-left: 2px; }
+  .ga-gauge span { font-size: 11px; color: #777; margin-top: 4px; }
+  .ga-diag-txt small { font-size: 10.5px; font-weight: 700; letter-spacing: .08em; color: #aaa; display: flex; align-items: center; gap: 6px; }
+  .ga-diag-txt small::before { content: ""; width: 7px; height: 7px; border-radius: 50%; border: 2px solid #fff; }
+  .ga-diag-txt h3 { font-size: 22px; font-weight: 700; margin: 8px 0 6px; }
+  .ga-diag-txt p { font-size: 13px; }
+  .ga-itens { display: grid; gap: 8px; }
+  .ga-it { display: flex; align-items: center; gap: 13px; padding: 11px 12px; border: 1px solid var(--ga-line); border-radius: 11px; background: rgba(255,255,255,.015); transition: opacity .3s, background .3s; }
+  .ga-it-ico { width: 34px; height: 34px; border-radius: 9px; border: 1px solid var(--ga-line); display: grid; place-items: center; flex-shrink: 0; }
+  .ga-it-ico svg { width: 16px; height: 16px; }
+  .ga-it div { flex: 1; min-width: 0; }
+  .ga-it b { display: block; font-size: 13.5px; font-weight: 600; color: #fff; }
+  .ga-it span { display: block; font-size: 12px; color: #858585; margin-top: 2px; }
+  .ga-ok { width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--ga-line); display: grid; place-items: center; flex-shrink: 0; }
+  .ga-ok::after { content: ""; width: 9px; height: 5px; border-left: 2px solid #fff; border-bottom: 2px solid #fff; transform: translateY(-1px) rotate(-45deg); }
+  .ga-it.feito { background: none; }
+  .ga-it.feito b { color: #cfcfcf; }
+  .ga-acoes { display: flex; gap: 8px; margin-top: 16px; }
+  .ga-pc { padding: 18px; display: flex; flex-direction: column; gap: 14px; }
+  .ga-pc h4 { font-size: 10.5px !important; letter-spacing: .1em; text-transform: uppercase; color: #777 !important; font-weight: 600; font-family: inherit !important; }
+  .ga-pc div small { display: block; font-size: 11px; color: #6a6a6a; }
+  .ga-pc div b { display: block; font-size: 13px; color: #fff; font-weight: 600; margin-top: 1px; }
+  .ga-pc div span { display: block; font-size: 11.5px; color: #7d7d7d; }
+  .ga-ram { height: 4px; border-radius: 4px; background: #222; margin-top: 6px; overflow: hidden; }
+  .ga-ram i { display: block; height: 100%; background: #fff; border-radius: 4px; transition: width .9s cubic-bezier(.3,.7,.2,1); }
+  .ga-prog { height: 3px; border-radius: 3px; background: #222; overflow: hidden; margin-top: 12px; }
+  .ga-prog i { display: block; height: 100%; width: 0; background: #fff; transition: width .25s linear; }
+
+  /* listas genéricas */
+  .ga-chips { display: flex; gap: 6px; margin-bottom: 14px; flex-wrap: wrap; }
+  .ga-chips button { height: 30px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--ga-line); background: none; color: #aaa !important; font-size: 12.5px; font-weight: 500; }
+  .ga-chips button.on { background: #fff; color: #000 !important; border-color: #fff; }
+  .ga-lista { display: grid; gap: 8px; }
+  .ga-row { display: flex; align-items: center; gap: 14px; padding: 13px 16px; }
+  .ga-row > div { flex: 1; min-width: 0; }
+  .ga-row b { font-size: 13.5px; font-weight: 600; color: #fff; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .ga-row p { font-size: 12.5px; margin-top: 3px; }
+  .ga-tag { font-size: 10px; font-weight: 600; letter-spacing: .03em; padding: 2px 7px; border-radius: 999px; border: 1px solid rgba(255,255,255,.16); color: #bbb; }
+  .ga-mono { font-family: ui-monospace, 'Cascadia Mono', Consolas, monospace; font-size: 12.5px; color: #ddd; white-space: nowrap; }
+
+  /* jogos */
+  .ga-jogos { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 12px; }
+  .ga-jogo { border: 0; background: none; padding: 0; text-align: left; }
+  .ga-capa { aspect-ratio: 3 / 4; border-radius: 12px; border: 1px solid var(--ga-line); display: flex; align-items: flex-end; padding: 12px; font-family: 'Sora', sans-serif; font-weight: 700; font-size: 15px; letter-spacing: -.02em; color: #fff; transition: transform .2s, border-color .2s; background: linear-gradient(160deg, #262626, #0e0e0e); position: relative; overflow: hidden; }
+  .ga-capa::before { content: attr(data-l); position: absolute; right: -6px; top: -14px; font-size: 92px; font-weight: 800; color: rgba(255,255,255,.05); letter-spacing: -.06em; }
+  .ga-jogo:hover .ga-capa, .ga-jogo.on .ga-capa { transform: translateY(-3px); border-color: rgba(255,255,255,.4); }
+  .ga-jogo b { display: block; font-size: 13px; font-weight: 600; margin-top: 8px; color: #fff; }
+  .ga-jogo span { font-size: 11.5px; color: #777; }
+  .ga-painel { margin-top: 16px; padding: 18px; display: grid; gap: 12px; }
+  .ga-painel-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .ga-painel-top h3 { font-size: 17px; }
+  .ga-opc { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 13px; color: #ccc; }
+
+  /* fps */
+  .ga-fps { display: grid; grid-template-columns: 1fr 210px; gap: 14px; }
+  .ga-graf { padding: 18px; }
+  .ga-graf svg { width: 100%; height: 190px; display: block; }
+  .ga-graf .gr { stroke: rgba(255,255,255,.06); }
+  .ga-graf .la { fill: none; stroke: #6a6a6a; stroke-width: 2; stroke-linejoin: round; }
+  .ga-graf .ld { fill: none; stroke: #fff; stroke-width: 2.2; stroke-linejoin: round; }
+  .ga-graf-leg { display: flex; gap: 16px; font-size: 12px; color: #888; margin-top: 10px; }
+  .ga-graf-leg i { display: inline-block; width: 14px; height: 2px; vertical-align: middle; margin-right: 6px; background: #6a6a6a; }
+  .ga-graf-leg i.d { background: #fff; }
+  .ga-res { padding: 18px; display: flex; flex-direction: column; gap: 14px; }
+  .ga-res small { font-size: 11px; color: #777; display: block; }
+  .ga-res b { font-family: 'Sora', sans-serif; font-size: 24px; font-weight: 700; letter-spacing: -.03em; color: #fff; }
+  .ga-res b em { font-style: normal; font-size: 12px; color: #777; font-weight: 500; margin-left: 4px; font-family: 'Instrument Sans', sans-serif; }
+  .ga-ganho { font-family: 'Sora', sans-serif; font-size: 34px !important; }
+
+  /* dns */
+  .ga-dns { display: grid; gap: 8px; }
+  .ga-dns .ga-row { padding: 12px 16px; }
+  .ga-barra { width: 160px; height: 5px; border-radius: 5px; background: #1f1f1f; overflow: hidden; flex-shrink: 0; }
+  .ga-barra i { display: block; height: 100%; width: 0; background: #555; border-radius: 5px; transition: width .7s cubic-bezier(.3,.7,.2,1); }
+  .ga-melhor .ga-barra i { background: #fff; }
+  .ga-melhor { border-color: rgba(255,255,255,.3) !important; }
+  .ga-ms { width: 54px; text-align: right; }
+
+  /* limpeza */
+  .ga-total { padding: 20px 22px; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
+  .ga-total small { font-size: 10.5px; letter-spacing: .1em; color: #777; font-weight: 600; }
+  .ga-total b { display: block; font-family: 'Sora', sans-serif; font-size: 40px; font-weight: 700; letter-spacing: -.04em; color: #fff; margin-top: 4px; }
+
+  /* ferramentas / toolbox */
+  .ga-grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .ga-tool { padding: 16px; display: flex; flex-direction: column; gap: 6px; }
+  .ga-tool b { font-size: 13.5px; color: #fff; font-weight: 600; }
+  .ga-tool p { font-size: 12px; flex: 1; line-height: 1.5; }
+  .ga-tool .ga-b { align-self: flex-start; margin-top: 8px; height: 30px; font-size: 12.5px; }
+  .ga-spin { width: 13px; height: 13px; border: 2px solid rgba(255,255,255,.25); border-top-color: #fff; border-radius: 50%; animation: gaGira .7s linear infinite; }
+  .ga-b-w .ga-spin { border-color: rgba(0,0,0,.2); border-top-color: #000; }
+  @keyframes gaGira { to { transform: rotate(360deg); } }
+
+  /* customização */
+  .ga-fundos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .ga-fundo { border: 1px solid var(--ga-line); border-radius: 12px; background: none; padding: 8px; text-align: left; }
+  .ga-fundo.on { border-color: #fff; }
+  .ga-fundo i { display: block; aspect-ratio: 16 / 9; border-radius: 8px; }
+  .ga-fundo b { display: block; font-size: 12.5px; margin: 8px 2px 2px; color: #fff; font-weight: 600; }
+
+  /* backup */
+  .ga-vazio { padding: 34px; text-align: center; font-size: 13px; color: #777; }
+
+  /* aviso (toast) */
+  .ga-toast { position: absolute; left: 50%; bottom: 18px; transform: translate(-50%, 20px); opacity: 0; pointer-events: none; background: #fff; color: #000; font-size: 13px; font-weight: 600; padding: 10px 16px; border-radius: 10px; box-shadow: 0 12px 40px rgba(0,0,0,.5); transition: all .3s cubic-bezier(.2,.7,.2,1); max-width: calc(100% - 40px); text-align: center; z-index: 5; }
+  .ga-toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  /* ---------- faixa ---------- */
+  .gn-faixa { border-top: 1px solid rgba(255,255,255,.06); border-bottom: 1px solid rgba(255,255,255,.06); margin-top: 56px; }
+  .gn-faixa-in { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .gn-faixa-in div { padding: 26px 20px; display: flex; flex-direction: column; gap: 3px; border-left: 1px solid rgba(255,255,255,.06); }
+  .gn-faixa-in div:first-child { border-left: 0; padding-left: 0; }
+  .gn-faixa b { font-family: 'Sora', sans-serif; font-size: 16px; font-weight: 600; color: #fff; letter-spacing: -.02em; }
+  .gn-faixa span { font-size: 13.5px; color: #7a7a7a; }
 
   /* ---------- seções ---------- */
-  .gn-sec { padding: 110px 0; border-top: 1px solid rgba(255,255,255,.06); }
-  .gn-sec-tight { padding: 70px 0; }
+  .gn-sec { padding: 120px 0; }
+  .gn-sec + .gn-sec { border-top: 1px solid rgba(255,255,255,.06); }
+  .gn-sec-tight { padding: 80px 0; }
   .gn-head { text-align: center; max-width: 700px; margin: 0 auto 56px; }
   .gn-head-l { text-align: left; margin: 0; }
   .gn-kicker { font-size: 12.5px !important; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #7a7a7a !important; margin-bottom: 14px !important; }
-  .gn-h2 { font-size: clamp(30px, 4.2vw, 46px); line-height: 1.08 !important; font-weight: 700 !important; letter-spacing: -.035em !important; }
+  .gn-h2 { font-size: clamp(30px, 4vw, 46px); line-height: 1.08 !important; font-weight: 700 !important; letter-spacing: -.035em !important; }
+  .gn-h3 { font-size: 24px; font-weight: 700 !important; letter-spacing: -.03em !important; }
   .gn-sub { font-size: 17px; line-height: 1.6; margin-top: 16px !important; }
-  .gn-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-  .gn-card { text-align: left; background: #0a0a0a; border: 1px solid rgba(255,255,255,.08); border-radius: 18px; padding: 26px; transition: border-color .25s, transform .25s, background .25s; display: flex; flex-direction: column; gap: 10px; color: #fff; }
-  .gn-card:hover { border-color: rgba(255,255,255,.24); transform: translateY(-3px); background: #0e0e0e; }
-  .gn-card-ico { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.10); margin-bottom: 8px; }
-  .gn-card-ico svg { width: 20px; height: 20px; }
-  .gn-card h3 { font-size: 17.5px; font-weight: 600; letter-spacing: -.02em; display: flex; align-items: center; gap: 8px; }
-  .gn-card p { font-size: 14.5px; line-height: 1.6; }
-  .gn-card .gn-ver { margin-top: auto; padding-top: 8px; font-size: 13.5px; color: #cfcfcf; font-weight: 500; }
 
-  .gn-passos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
-  .gn-passo span { font-family: 'Sora', sans-serif; font-size: 13px; color: #5f5f5f; font-weight: 600; }
-  .gn-passo h3 { font-size: 19px; font-weight: 600; margin: 10px 0 8px !important; letter-spacing: -.02em; }
-  .gn-passo p { font-size: 15px; line-height: 1.6; }
+  /* bento */
+  .gn-bento { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+  .gn-b { grid-column: span 2; background: #0a0a0a; border: 1px solid rgba(255,255,255,.08); border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; cursor: pointer; transition: border-color .25s, transform .25s; }
+  .gn-b:hover { border-color: rgba(255,255,255,.26); transform: translateY(-3px); }
+  .gn-b-wide { grid-column: span 4; flex-direction: row; align-items: stretch; }
+  .gn-b-txt { padding: 26px; display: flex; flex-direction: column; gap: 8px; }
+  .gn-b-wide .gn-b-txt { flex: 0 0 42%; justify-content: flex-end; }
+  .gn-b h3 { font-size: 18px; font-weight: 600 !important; letter-spacing: -.02em; }
+  .gn-b p { font-size: 14.5px; line-height: 1.6; }
+  .gn-b-link { align-self: flex-start; margin-top: 6px; background: none; border: 0; padding: 0; color: #d0d0d0 !important; font-size: 13.5px; font-weight: 500; }
+  .gn-b-vis { position: relative; min-height: 170px; background: linear-gradient(180deg, #111, #0a0a0a); border-bottom: 1px solid rgba(255,255,255,.06); overflow: hidden; }
+  .gn-b-wide .gn-b-vis { flex: 1; border-bottom: 0; border-left: 1px solid rgba(255,255,255,.06); order: 2; min-height: 250px; }
+  .gn-vis-fps svg { position: absolute; left: 0; right: 0; bottom: 30px; width: 100%; height: 60%; }
+  .gn-vis-fps .l1 { fill: none; stroke: #4a4a4a; stroke-width: 2; vector-effect: non-scaling-stroke; }
+  .gn-vis-fps .l2 { fill: none; stroke: #fff; stroke-width: 2.2; vector-effect: non-scaling-stroke; stroke-dasharray: 900; stroke-dashoffset: 900; transition: stroke-dashoffset 2s ease; }
+  .gn-b.gn-in .gn-vis-fps .l2 { stroke-dashoffset: 0; }
+  .gn-vis-fps-n { position: absolute; left: 26px; top: 24px; }
+  .gn-vis-fps-n b { display: block; font-family: 'Sora', sans-serif; font-size: 38px; font-weight: 700; letter-spacing: -.04em; color: #fff; }
+  .gn-vis-fps-n span { font-size: 13px; color: #777; }
+  .gn-vis-dns { padding: 30px 26px; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+  .gn-vis-dns i { font-style: normal; display: grid; grid-template-columns: 96px 1fr 46px; align-items: center; gap: 10px; font-size: 12.5px; color: #999; }
+  .gn-vis-dns i::after { content: ""; grid-column: 2; grid-row: 1; height: 5px; border-radius: 5px; width: var(--w); background: #444; }
+  .gn-vis-dns i:first-child::after { background: #fff; }
+  .gn-vis-dns em { font-style: normal; text-align: right; font-family: ui-monospace, Consolas, monospace; font-size: 12px; color: #ccc; grid-column: 3; }
+  .gn-vis-jogos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding: 26px; align-content: center; }
+  .gn-vis-jogos span { aspect-ratio: 3 / 4; border-radius: 10px; border: 1px solid rgba(255,255,255,.1); background: linear-gradient(160deg, #262626, #0e0e0e); display: flex; align-items: flex-end; padding: 8px; font-family: 'Sora', sans-serif; font-size: 10px; font-weight: 700; color: #ddd; letter-spacing: .02em; }
+  .gn-vis-limpa { display: flex; flex-direction: column; justify-content: center; padding: 26px; }
+  .gn-vis-limpa b { font-family: 'Sora', sans-serif; font-size: 46px; font-weight: 700; letter-spacing: -.04em; color: #fff; }
+  .gn-vis-limpa span { font-size: 13px; color: #777; }
+  .gn-vis-undo { padding: 28px 24px; display: flex; flex-direction: column; justify-content: center; gap: 10px; }
+  .gn-vis-undo span { display: flex; align-items: center; gap: 10px; border: 1px solid rgba(255,255,255,.08); border-radius: 10px; padding: 11px 12px; font-size: 13px; }
+  .gn-vis-undo i { width: 8px; height: 8px; border-radius: 50%; background: #fff; flex-shrink: 0; }
+  .gn-vis-undo em { font-style: normal; color: #ddd; flex: 1; }
+  .gn-vis-undo u { text-decoration: none; font-size: 12px; border: 1px solid rgba(255,255,255,.14); border-radius: 7px; padding: 3px 9px; color: #fff; }
 
-  .gn-planos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 860px; margin: 0 auto; }
+  /* gustavo card */
+  .gn-card-sec { display: grid; grid-template-columns: 1fr 1.1fr; gap: 72px; align-items: center; }
+  .gc-form { margin-top: 32px; display: grid; gap: 14px; max-width: 440px; }
+  .gc-form label { display: grid; gap: 6px; }
+  .gc-form label span { font-size: 12.5px; font-weight: 600; color: #9a9a9a; }
+  .gc-form input, .gc-form select { height: 44px; border-radius: 11px; border: 1px solid rgba(255,255,255,.12); background: #0b0b0b; color: #fff; font-family: inherit; font-size: 14.5px; padding: 0 14px; outline: none; transition: border-color .2s; -webkit-appearance: none; appearance: none; }
+  .gc-form select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23999' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; background-size: 16px; padding-right: 38px; }
+  .gc-form input:focus, .gc-form select:focus { border-color: rgba(255,255,255,.45); }
+  .gc-form option { background: #111; }
+  .gc-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .gc-acoes { display: flex; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
+  .gc-dica { font-size: 13px; color: #666 !important; }
+  .gc-palco { perspective: 1400px; display: flex; flex-direction: column; align-items: center; gap: 26px; }
+  .gc { --c1: #1c1c1c; --c2: #050505; --tx: #fff; --mut: rgba(255,255,255,.55); --ln: rgba(255,255,255,.14);
+        width: 100%; max-width: 470px; aspect-ratio: 1.586; border-radius: 22px; padding: 26px 28px; position: relative; overflow: hidden; color: var(--tx);
+        background: linear-gradient(135deg, var(--c1), var(--c2)); border: 1px solid var(--ln); box-shadow: 0 40px 80px -20px rgba(0,0,0,.9), 0 0 0 1px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.12);
+        display: flex; flex-direction: column; transform-style: preserve-3d; transition: transform .5s cubic-bezier(.2,.7,.2,1), background .6s; will-change: transform; }
+  .gc[data-classe="base"] { --c1: #161616; --c2: #070707; }
+  .gc[data-classe="pro"] { --c1: #2c2c2c; --c2: #0b0b0b; }
+  .gc[data-classe="elite"] { --c1: #d9d9d9; --c2: #7b7b7b; --tx: #0a0a0a; --mut: rgba(0,0,0,.55); --ln: rgba(255,255,255,.5); }
+  .gc[data-classe="lendario"] { --c1: #ffffff; --c2: #bfbfbf; --tx: #000; --mut: rgba(0,0,0,.5); --ln: rgba(255,255,255,.8); }
+  .gc::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(115deg, rgba(255,255,255,.035) 0 2px, transparent 2px 7px); pointer-events: none; }
+  .gc[data-classe="lendario"]::after { content: ""; position: absolute; inset: -40%; background: conic-gradient(from 0deg, transparent, rgba(255,255,255,.7), transparent 30%, rgba(0,0,0,.08), transparent 60%); mix-blend-mode: overlay; animation: gcGira 7s linear infinite; pointer-events: none; }
+  @keyframes gcGira { to { transform: rotate(360deg); } }
+  .gc-brilho { position: absolute; inset: 0; background: radial-gradient(420px circle at var(--mx, 30%) var(--my, 20%), rgba(255,255,255,.22), transparent 45%); pointer-events: none; mix-blend-mode: soft-light; }
+  .gc-top { display: flex; justify-content: space-between; align-items: center; position: relative; }
+  .gc-logo { display: inline-flex; align-items: center; gap: 8px; font-family: 'Sora', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: .14em; }
+  .gc-logo svg { width: 22px; height: 20px; }
+  .gc[data-classe="elite"] .gc-logo svg, .gc[data-classe="lendario"] .gc-logo svg { filter: invert(1); }
+  .gc-classe { font-family: 'Sora', sans-serif; font-size: 12px; font-weight: 800; letter-spacing: .2em; border: 1px solid var(--ln); padding: 5px 11px; border-radius: 999px; background: rgba(255,255,255,.06); }
+  .gc-chip { width: 46px; height: 34px; border-radius: 7px; margin-top: 18px; position: relative; background: linear-gradient(135deg, #e8e8e8, #8a8a8a); display: grid; grid-template-rows: repeat(3, 1fr); padding: 6px 8px; gap: 3px; }
+  .gc-chip i { border-top: 1px solid rgba(0,0,0,.35); }
+  .gc-meio { margin-top: auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; position: relative; }
+  .gc-nick { font-family: 'Sora', sans-serif; font-size: 25px; font-weight: 700; letter-spacing: -.02em; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .gc-score { text-align: right; flex-shrink: 0; }
+  .gc, .gc b, .gc span, .gc small { color: var(--tx); }
+  .gc .gc-score small, .gc .gc-specs, .gc .gc-specs span, .gc .gc-base span { color: var(--mut); }
+  .gc-score b { display: block; font-family: 'Sora', sans-serif; font-size: 34px; font-weight: 800; letter-spacing: -.04em; line-height: 1; }
+  .gc-score small { font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--mut); }
+  .gc-specs { display: flex; gap: 6px 14px; flex-wrap: wrap; margin-top: 10px; font-size: 11.5px; color: var(--mut); position: relative; }
+  .gc-base { display: flex; justify-content: space-between; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--ln); font-family: ui-monospace, Consolas, monospace; font-size: 11px; letter-spacing: .08em; color: var(--mut); position: relative; }
+  .gc-classes { display: flex; gap: 6px; }
+  .gc-classes span { font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,.1); color: #666; transition: all .3s; }
+  .gc-classes span.on { color: #000; background: #fff; border-color: #fff; }
+
+  /* planos */
+  .gn-planos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 880px; margin: 0 auto; }
   .gn-pcard { position: relative; background: #0a0a0a; border: 1px solid rgba(255,255,255,.08); border-radius: 22px; padding: 34px; display: flex; flex-direction: column; }
-  .gn-pcard-on { background: linear-gradient(180deg, #141414, #0a0a0a); border-color: rgba(255,255,255,.26); }
+  .gn-pcard-on { background: linear-gradient(180deg, #151515, #0a0a0a); border-color: rgba(255,255,255,.26); }
   .gn-pselo { position: absolute; top: 30px; right: 30px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; background: #fff; color: #000; padding: 4px 10px; border-radius: 999px; }
-  .gn-pcard h3 { font-size: 22px; font-weight: 600; }
+  .gn-pcard h3 { font-size: 22px; font-weight: 600 !important; }
   .gn-pdesc { font-size: 15px; margin-top: 6px !important; }
   .gn-pval { display: flex; align-items: baseline; gap: 10px; margin: 26px 0 24px; }
   .gn-pval b { font-family: 'Sora', sans-serif; font-size: 42px; font-weight: 700; letter-spacing: -.04em; color: #fff; }
@@ -2142,23 +2373,19 @@ footer .footer-signature {
   .gn-lista li b { color: #fff; font-weight: 600; }
   .gn-lista li:not(:has(b))::before { content: ""; flex-shrink: 0; width: 16px; height: 16px; margin-top: 1px; background: no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5L20 7'/%3E%3C/svg%3E"); }
   .gn-pnota { margin-top: 22px !important; font-size: 13px; color: #6f6f6f !important; }
+  .gn-serv { max-width: 880px; margin: 16px auto 0; border: 1px solid rgba(255,255,255,.08); border-radius: 22px; padding: 28px 34px; display: grid; grid-template-columns: 1fr 1.1fr; gap: 34px; align-items: center; scroll-margin-top: 90px; }
+  .gn-serv-txt .gn-kicker { margin-bottom: 8px !important; }
+  .gn-serv-txt p:last-child { font-size: 14.5px; line-height: 1.6; margin-top: 8px !important; }
+  .gn-serv-op { display: grid; gap: 10px; }
+  .gn-serv-op > div { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px 12px 18px; border: 1px solid rgba(255,255,255,.08); border-radius: 14px; }
+  .gn-serv-op b { display: block; font-size: 15px; color: #fff; font-weight: 600; }
+  .gn-serv-op small { font-size: 13.5px; color: #8a8a8a; }
+  .gn-serv-op s { color: #5a5a5a; }
+  .gn-serv-op em { font-style: normal; color: #fff; font-weight: 600; }
+  .gn-promo { font-size: 12.5px; color: #6f6f6f !important; text-align: center; }
 
-  .gn-serv { display: grid; grid-template-columns: 1fr 1.05fr; gap: 64px; align-items: center; }
-  .gn-mini { margin-top: 26px !important; display: grid; gap: 10px; }
-  .gn-mini li { font-size: 15px; color: #b5b5b5 !important; padding-left: 20px; position: relative; }
-  .gn-mini li::before { content: ""; position: absolute; left: 0; top: 9px; width: 8px; height: 1.5px; background: #fff; }
-  .gn-serv-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-  .gn-scard { background: #0a0a0a; border: 1px solid rgba(255,255,255,.09); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px; }
-  .gn-scard-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-  .gn-scard h3 { font-size: 16.5px; font-weight: 600; letter-spacing: -.02em; }
-  .gn-scard p { font-size: 14px; line-height: 1.55; flex: 1; }
-  .gn-off { font-size: 11.5px; font-weight: 700; background: rgba(255,255,255,.1); padding: 3px 8px; border-radius: 999px; color: #fff; }
-  .gn-sval { display: flex; align-items: baseline; gap: 8px; margin: 6px 0 8px; }
-  .gn-sval s { color: #5f5f5f; font-size: 14px; }
-  .gn-sval b { font-family: 'Sora', sans-serif; font-size: 30px; font-weight: 700; letter-spacing: -.03em; color: #fff; }
-  .gn-promo { grid-column: 1 / -1; font-size: 13px; color: #7a7a7a !important; text-align: center; }
-
-  .gn-deps { display: grid; grid-template-columns: 1.4fr 1fr 1fr; grid-auto-rows: auto; gap: 14px; }
+  /* depoimentos */
+  .gn-deps { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 14px; }
   .gn-dep { margin: 0; background: #0a0a0a; border: 1px solid rgba(255,255,255,.08); border-radius: 18px; padding: 26px; display: flex; flex-direction: column; justify-content: space-between; gap: 22px; }
   .gn-dep-big { grid-row: span 2; background: linear-gradient(180deg, #121212, #0a0a0a); }
   .gn-dep blockquote { margin: 0; font-size: 15.5px; line-height: 1.6; color: #d6d6d6; }
@@ -2167,11 +2394,8 @@ footer .footer-signature {
   .gn-dep figcaption b { font-size: 14.5px; color: #fff; }
   .gn-dep figcaption span { font-size: 13px; color: #6f6f6f; }
   .gn-deps .gn-dep:nth-child(4) { grid-column: 2 / span 2; }
-  .gn-link { display: inline-block; margin-top: 26px; font-size: 14.5px; color: #bdbdbd; text-decoration: none; }
-  .gn-link:hover { color: #fff; }
-  #resultados .gn-wrap { text-align: center; }
-  #resultados .gn-deps { text-align: left; }
 
+  /* dúvidas */
   .gn-faq-wrap { display: grid; grid-template-columns: 1fr 1.6fr; gap: 64px; align-items: start; }
   .gn-faq-wrap .gn-btn { margin-top: 24px; }
   .gn-faq details { border-bottom: 1px solid rgba(255,255,255,.09); }
@@ -2182,7 +2406,7 @@ footer .footer-signature {
   .gn-faq details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
   .gn-faq details p { padding: 0 36px 22px 0; font-size: 15px; line-height: 1.65; }
 
-  .gn-final { text-align: center; padding: 70px 24px; border: 1px solid rgba(255,255,255,.1); border-radius: 26px; background: radial-gradient(600px 260px at 50% 0, rgba(255,255,255,.09), transparent 75%), #050505; }
+  .gn-final { text-align: center; padding: 72px 24px; border: 1px solid rgba(255,255,255,.1); border-radius: 26px; background: radial-gradient(600px 260px at 50% 0, rgba(255,255,255,.09), transparent 75%), #050505; }
   .gn-ctas-c { margin-top: 28px; }
 
   /* ---------- rodapé ---------- */
@@ -2202,7 +2426,7 @@ footer .footer-signature {
   /* ---------- entrada suave ---------- */
   .gn-rv { opacity: 0; transform: translateY(18px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
   .gn-rv.gn-in { opacity: 1; transform: none; }
-  @media (prefers-reduced-motion: reduce) { .gn-rv { opacity: 1; transform: none; transition: none; } .gn-hots.dica button { animation: none !important; } }
+  @media (prefers-reduced-motion: reduce) { .gn-rv { opacity: 1; transform: none; transition: none; } .gc[data-classe="lendario"]::after, .gn-pulse { animation: none; } }
 
   /* ---------- responsivo ---------- */
   @media (max-width: 1020px) {
@@ -2210,44 +2434,84 @@ footer .footer-signature {
     .gn-links a { padding: 13px 0; font-size: 16px; color: #ddd; border-bottom: 1px solid rgba(255,255,255,.06); }
     .gn-top.aberto .gn-links { display: flex; }
     .gn-menu-btn { display: flex; }
-    .gn-serv, .gn-faq-wrap { grid-template-columns: 1fr; gap: 40px; }
+    .ga { grid-template-columns: 200px minmax(0, 1fr); }
+    .ga-home, .ga-fps { grid-template-columns: 1fr; }
+    .ga-grade { grid-template-columns: 1fr 1fr; }
+    .gn-faq-wrap, .gn-card-sec { grid-template-columns: 1fr; gap: 44px; }
     .gn-foot-grid { grid-template-columns: 1fr 1fr; }
     .gn-foot-brand { grid-column: 1 / -1; }
-    .gn-grid3 { grid-template-columns: 1fr 1fr; }
+    .gn-bento { grid-template-columns: 1fr 1fr; }
+    .gn-b { grid-column: span 1; }
+    .gn-b-wide { grid-column: 1 / -1; }
     .gn-deps { grid-template-columns: 1fr 1fr; }
     .gn-dep-big { grid-column: 1 / -1; grid-row: auto; }
     .gn-deps .gn-dep:nth-child(4) { grid-column: 1 / -1; }
-    .gn-dica { display: none; }
+    .gn-faixa-in { grid-template-columns: 1fr 1fr; }
+    .gn-faixa-in div:nth-child(3) { border-left: 0; padding-left: 0; }
+    .gn-faixa-in div:nth-child(n+3) { border-top: 1px solid rgba(255,255,255,.06); }
   }
-  @media (max-width: 680px) {
+  @media (max-width: 720px) {
     .gn-wrap { padding: 0 18px; }
     .gn-hide-sm, .gn-lang { display: none; }
     .gn-top-in { gap: 12px; }
-    .gn-hero { padding: 52px 0 24px; }
+    .gn-hero { padding: 48px 0 20px; }
     .gn-lead { font-size: 16.5px; }
     .gn-ctas .gn-btn { width: 100%; }
-    .gn-ticks { gap: 8px 16px; }
-    .gn-demo { margin-top: 44px; }
-    .gn-demo-bar { flex-direction: column-reverse; align-items: stretch; gap: 10px; }
-    .gn-plano { align-self: center; }
-    .gn-janela { padding: 4px; border-radius: 12px; }
-    .gn-tela { border-radius: 9px; }
-    .gn-legenda { flex-direction: column; gap: 6px; align-items: flex-start; }
-    .gn-sec { padding: 76px 0; }
-    .gn-sec-tight { padding: 52px 0; }
+    .gn-demo-wrap { margin-top: 40px; }
+    /* o app vira um app de celular: menu em abas no topo */
+    .ga { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); height: 620px; border-radius: 14px; }
+    .ga-side { min-width: 0; }
+    .ga-side { border-right: 0; border-bottom: 1px solid var(--ga-line); padding: 10px 0 0; }
+    .ga-logo { padding: 2px 14px 8px; }
+    .ga-logo svg { width: 24px; height: 22px; }
+    .ga-nav { flex-direction: row; overflow-x: auto; gap: 4px; padding: 0 10px 10px; }
+    .ga-grupo, .ga-plano, .ga-item .ga-cad, .ga-bar { display: none; }
+    .ga-item { width: auto; flex-shrink: 0; height: 32px; padding: 0 11px; border: 1px solid var(--ga-line); border-radius: 999px; font-size: 12.5px; }
+    .ga-item svg { display: none; }
+    .ga-item.on { background: #fff; color: #000 !important; border-color: #fff; }
+    .ga-item.on::before { display: none; }
+    .ga-pag { padding: 16px 16px 24px; }
+    .ga-tit { flex-direction: column; align-items: flex-start; gap: 12px; margin-bottom: 16px; }
+    .ga-tit h2 { font-size: 24px; }
+    .ga-tit-acoes { flex-wrap: wrap; }
+    .ga-diag { padding: 16px; }
+    .ga-diag-top { gap: 14px; }
+    .ga-gauge { width: 96px; height: 96px; }
+    .ga-gauge b { font-size: 28px; }
+    .ga-diag-txt h3 { font-size: 17px; }
+    .ga-it { gap: 10px; padding: 10px; }
+    .ga-it-ico { display: none; }
+    .ga-acoes { flex-wrap: wrap; }
+    .ga-pc { display: none; }
+    .ga-row { padding: 12px; gap: 10px; }
+    .ga-barra { width: 70px; }
+    .ga-grade, .ga-fundos { grid-template-columns: 1fr; }
+    .ga-jogos { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .ga-capa { font-size: 12px; padding: 8px; }
+    .ga-total b { font-size: 30px; }
+    .gn-faixa { margin-top: 40px; }
+    .gn-faixa-in { grid-template-columns: 1fr; }
+    .gn-faixa-in div { border-left: 0 !important; padding: 18px 0 !important; border-top: 1px solid rgba(255,255,255,.06); }
+    .gn-faixa-in div:first-child { border-top: 0; }
+    .gn-sec { padding: 80px 0; }
+    .gn-sec-tight { padding: 56px 0; }
     .gn-head { margin-bottom: 38px; }
-    .gn-grid3, .gn-passos, .gn-planos, .gn-serv-cards, .gn-deps { grid-template-columns: 1fr; }
-    .gn-passos { gap: 28px; }
+    .gn-bento, .gn-planos, .gn-deps { grid-template-columns: 1fr; }
+    .gn-b-wide { flex-direction: column; }
+    .gn-b-wide .gn-b-vis { order: 0; border-left: 0; border-bottom: 1px solid rgba(255,255,255,.06); min-height: 200px; }
     .gn-pcard { padding: 26px; }
+    .gn-serv { grid-template-columns: 1fr; padding: 24px 20px; gap: 20px; }
     .gn-dep-big blockquote { font-size: 17.5px; }
     .gn-final { padding: 52px 20px; }
     .gn-foot-grid { gap: 30px; }
     .gn-mobile-lang { display: flex !important; }
+    .gc { padding: 18px 20px; border-radius: 16px; }
+    .gc-nick { font-size: 19px; }
+    .gc-score b { font-size: 26px; }
+    .gc-chip { width: 36px; height: 27px; margin-top: 12px; }
+    .gc-specs { font-size: 10.5px; margin-top: 6px; }
+    .gc-base { font-size: 9.5px; margin-top: 8px; padding-top: 8px; }
   }
-  .gn-zoom { position: fixed; inset: 0; z-index: 200; background: rgba(0,0,0,.94); display: flex; align-items: center; justify-content: center; padding: 14px; cursor: zoom-out; }
-  .gn-zoom img { max-width: 100%; max-height: 100%; border-radius: 8px; }
-  .gn-zoom span { position: absolute; top: 14px; right: 18px; color: #fff; font-size: 28px; line-height: 1; }
-  @media (max-width: 680px) { .gn-tela { cursor: zoom-in; } .gn-hots { display: none; } }
   .gn-mobile-lang { display: none !important; gap: 8px; padding-top: 14px; }
   .gn-mobile-lang button { background: none; border: 1px solid rgba(255,255,255,.18); color: #ccc; border-radius: 999px; padding: 6px 14px; font-size: 13px; font-weight: 600; }
 </style>
@@ -2459,10 +2723,10 @@ footer .footer-signature {
         <span>Gustavo Tweaks</span>
       </a>
       <nav class="gn-links" aria-label="Menu">
-        <a href="#app" data-gn="nav.app">Gustavo App</a>
+        <a href="#testar" data-gn="nav.testar">Testar o app</a>
         <a href="#recursos" data-gn="nav.rec">Recursos</a>
+        <a href="#cards" data-gn="nav.cards">Cards</a>
         <a href="#planos" data-gn="nav.planos">Planos</a>
-        <a href="#otimizacao" data-gn="nav.servico">Otimização</a>
         <a href="#faq" data-gn="nav.faq">Dúvidas</a>
       </nav>
       <div class="gn-top-r">
@@ -2652,7 +2916,7 @@ footer .footer-signature {
   </div>
 
 <main id="gn">
-    <svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+<svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
   <defs>
     <linearGradient id="gxBlue" x1="0" y1="0" x2=".55" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#ececec"/><stop offset="1" stop-color="#bdbdbd"/></linearGradient>
     <linearGradient id="gxWhite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6e6e6"/></linearGradient>
@@ -2664,70 +2928,109 @@ footer .footer-signature {
   </defs>
 </svg>
 
-  <!-- ===== INÍCIO: conheça o Gustavo App ===== -->
+  <!-- ===== INÍCIO + APP FUNCIONANDO NO SITE ===== -->
   <section class="gn-hero" id="top">
     <div class="gn-wrap">
       <div class="gn-hero-txt">
-        <a href="#app" class="gn-eyebrow"><b data-gn="hero.novo">Novo</b><span data-gn="hero.eyebrow">Gustavo App 1.2 · Windows 10 e 11</span></a>
+        <a href="#testar" class="gn-eyebrow"><b data-gn="hero.novo">Novo</b><span data-gn="hero.eyebrow">Gustavo App 1.2 · Windows 10 e 11</span></a>
         <h1 class="gn-h1"><span data-gn="hero.t1">Conheça o Gustavo App.</span><span class="gn-dim" data-gn="hero.t2">Seu PC no máximo, sem complicação.</span></h1>
-        <p class="gn-lead" data-gn="hero.lead">O app da Gustavo Tweaks mostra o que está pesando no seu PC e arruma em poucos cliques. Tudo explicado, tudo reversível.</p>
+        <p class="gn-lead" data-gn="hero.lead">Mostra o que está pesando no seu PC e arruma em poucos cliques. Tudo explicado, tudo reversível.</p>
         <div class="gn-ctas">
           <a class="gn-btn gn-btn-w" href="https://gustavo-painel.gustavo-painel.workers.dev/baixar" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
             <span data-gn="cta.baixar">Baixar grátis</span>
           </a>
-          <button type="button" class="gn-btn gn-btn-o" onclick="GApp.abrir()"><span data-gn="cta.vitalicio">Comprar vitalício</span> <span class="gn-preco-app" data-preco-app>R$ 80,00</span></button>
+          <a class="gn-btn gn-btn-o" href="#testar"><span data-gn="cta.testar">Testar o app aqui</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
         </div>
-        <ul class="gn-ticks">
-          <li data-gn="hero.k1">Grátis pra começar</li>
-          <li data-gn="hero.k2">Vitalício: pagamento único</li>
-          <li data-gn="hero.k3">Desfaz tudo com 1 clique</li>
-        </ul>
       </div>
 
-      <!-- prévia interativa: telas reais do app -->
-      <div class="gn-demo" id="app">
-        <div class="gn-demo-bar">
-          <div class="gn-chips" id="gnChips" role="tablist" aria-label="Telas do Gustavo App"></div>
-          <div class="gn-plano" role="group" aria-label="Plano">
-            <button type="button" data-plano="vit" class="on" data-gn="plano.vit">Vitalício</button>
-            <button type="button" data-plano="gratis" data-gn="plano.gratis">Grátis</button>
-          </div>
+      <div class="gn-demo-wrap" id="testar">
+        <div class="ga" id="ga" aria-label="Demonstração do Gustavo App">
+          <!-- o app é montado aqui pelo script -->
         </div>
-        <div class="gn-janela">
-          <div class="gn-tela" id="gnTela">
-            <img id="gnImg" src="app/inicio.webp" alt="Tela Início do Gustavo App" width="1600" height="900" decoding="async">
-            <div class="gn-hots" id="gnHots"></div>
-          </div>
-        </div>
-        <div class="gn-legenda">
-          <div><strong id="gnLegT">Início</strong><span id="gnLegTag" class="gn-tag" hidden data-gn="tag.vit">Vitalício</span></div>
-          <p id="gnLegD"></p>
-          <span class="gn-dica" data-gn="demo.dica">Clique no menu do app ou nas abas acima</span>
-        </div>
+        <p class="gn-demo-nota"><span class="gn-pulse"></span><span data-gn="demo.nota">Demonstração ao vivo, com um PC de exemplo. Clique à vontade: nada muda no seu computador.</span></p>
       </div>
     </div>
   </section>
 
-  <!-- ===== RECURSOS ===== -->
+  <!-- ===== FAIXA DE CONFIANÇA ===== -->
+  <section class="gn-faixa">
+    <div class="gn-wrap gn-faixa-in">
+      <div><b data-gn="fx.1t">1 clique</b><span data-gn="fx.1d">pra desfazer tudo</span></div>
+      <div><b data-gn="fx.2t">Ponto de restauração</b><span data-gn="fx.2d">antes de mudar qualquer coisa</span></div>
+      <div><b data-gn="fx.3t">Pagamento único</b><span data-gn="fx.3d">sem mensalidade</span></div>
+      <div><b data-gn="fx.4t">Suporte no WhatsApp</b><span data-gn="fx.4d">com o próprio Gustavo</span></div>
+    </div>
+  </section>
+
+  <!-- ===== RECURSOS (bento) ===== -->
   <section class="gn-sec" id="recursos">
     <div class="gn-wrap">
       <div class="gn-head">
         <p class="gn-kicker" data-gn="rec.k">Recursos</p>
-        <h2 class="gn-h2" data-gn="rec.t">Tudo que o seu PC precisa, num lugar só.</h2>
-        <p class="gn-sub" data-gn="rec.s">Nada de baixar dez programas e seguir tutorial. Cada função mostra o que faz antes de você clicar.</p>
+        <h2 class="gn-h2" data-gn="rec.t">Tudo que pesa no seu jogo, num app só.</h2>
+        <p class="gn-sub" data-gn="rec.s">Cada função mostra o que faz antes de você clicar. E tudo volta ao original quando você quiser.</p>
       </div>
-      <div class="gn-grid3" id="gnRecursos"></div>
+      <div class="gn-bento">
+        <article class="gn-b gn-b-wide" data-ir="fps">
+          <div class="gn-b-txt"><h3 data-gn="b.fps.t">Teste de FPS antes e depois</h3><p data-gn="b.fps.d">Mede o mesmo jogo antes e depois de otimizar e mostra a diferença em número, sem achismo.</p><button type="button" class="gn-b-link" data-gn="b.abrir">Abrir no app →</button></div>
+          <div class="gn-b-vis gn-vis-fps"><svg viewBox="0 0 320 120" preserveAspectRatio="none" aria-hidden="true"><path class="l1" d="M0 86 L20 80 L40 88 L60 74 L80 84 L100 70 L120 82 L140 76 L160 90 L180 72 L200 80 L220 74 L240 86 L260 78 L280 84 L300 76 L320 82"/><path class="l2" d="M0 52 L20 46 L40 50 L60 42 L80 48 L100 40 L120 46 L140 44 L160 48 L180 40 L200 44 L220 42 L240 46 L260 40 L280 44 L300 42 L320 44"/></svg><div class="gn-vis-fps-n"><b>+13,7%</b><span data-gn="b.fps.m">FPS médio</span></div></div>
+        </article>
+        <article class="gn-b" data-ir="dns">
+          <div class="gn-b-vis gn-vis-dns"><i style="--w:28%"><span>Cloudflare</span><em>12 ms</em></i><i style="--w:42%"><span>Google</span><em>18 ms</em></i><i style="--w:92%"><span data-gn="b.dns.prov">Seu provedor</span><em>41 ms</em></i></div>
+          <div class="gn-b-txt"><h3 data-gn="b.dns.t">Rede e DNS</h3><p data-gn="b.dns.d">Testa os DNS mais rápidos a partir da sua internet e aplica o melhor.</p><button type="button" class="gn-b-link" data-gn="b.abrir">Abrir no app →</button></div>
+        </article>
+        <article class="gn-b" data-ir="jogos">
+          <div class="gn-b-vis gn-vis-jogos"><span>VALORANT</span><span>CS2</span><span>FORTNITE</span><span>LoL</span></div>
+          <div class="gn-b-txt"><h3 data-gn="b.jg.t">Jogos com boost</h3><p data-gn="b.jg.d">Acha seus jogos, ajusta cada um e abre fechando o que pesa e liberando memória.</p><button type="button" class="gn-b-link" data-gn="b.abrir">Abrir no app →</button></div>
+        </article>
+        <article class="gn-b" data-ir="limpeza">
+          <div class="gn-b-vis gn-vis-limpa"><b>1,4 GB</b><span data-gn="b.lp.m">de lixo encontrado</span></div>
+          <div class="gn-b-txt"><h3 data-gn="b.lp.t">Limpeza e Debloat</h3><p data-gn="b.lp.d">Apaga só lixo de verdade e tira os apps de fábrica que rodam à toa.</p><button type="button" class="gn-b-link" data-gn="b.abrir">Abrir no app →</button></div>
+        </article>
+        <article class="gn-b" data-ir="backup">
+          <div class="gn-b-vis gn-vis-undo"><span><i></i><em data-gn="b.bk.1">Plano Desempenho Máximo</em><u data-gn="b.bk.x">Desfazer</u></span><span><i></i><em data-gn="b.bk.2">Modo de Jogo ligado</em><u data-gn="b.bk.x">Desfazer</u></span></div>
+          <div class="gn-b-txt"><h3 data-gn="b.bk.t">Backup e restauração</h3><p data-gn="b.bk.d">Guarda o valor original de tudo. Desfaz um ajuste, todos, ou volta um ponto de restauração.</p><button type="button" class="gn-b-link" data-gn="b.abrir">Abrir no app →</button></div>
+        </article>
+      </div>
     </div>
   </section>
 
-  <!-- ===== COMO FUNCIONA ===== -->
-  <section class="gn-sec gn-sec-tight" id="como">
-    <div class="gn-wrap">
-      <div class="gn-passos">
-        <div class="gn-passo"><span>01</span><h3 data-gn="p1.t">Baixe e abra</h3><p data-gn="p1.d">Instala em segundos. Não precisa de conta pra usar o plano grátis.</p></div>
-        <div class="gn-passo"><span>02</span><h3 data-gn="p2.t">Veja o diagnóstico</h3><p data-gn="p2.d">O Início lê o seu hardware e lista o que está pesando, do mais importante pro menos.</p></div>
-        <div class="gn-passo"><span>03</span><h3 data-gn="p3.t">Otimize com um clique</h3><p data-gn="p3.d">Aplique o recomendado ou escolha item por item. Não gostou? Desfaz na hora.</p></div>
+  <!-- ===== GUSTAVO CARD ===== -->
+  <section class="gn-sec" id="cards">
+    <div class="gn-wrap gn-card-sec">
+      <div class="gn-cardform">
+        <p class="gn-kicker">Gustavo Card</p>
+        <h2 class="gn-h2" data-gn="gc.t">O card do seu setup.</h2>
+        <p class="gn-sub" data-gn="gc.s">Monte o seu, descubra a classe do seu PC e compartilhe. Cada card sai com número de série próprio.</p>
+        <form class="gc-form" id="gcForm" autocomplete="off" onsubmit="return false">
+          <label><span data-gn="gc.nome">Seu nome ou nick</span><input id="gcNome" maxlength="18" placeholder="ex.: gustavo"></label>
+          <label><span data-gn="gc.cpu">Processador</span><select id="gcCpu"></select></label>
+          <label><span data-gn="gc.gpu">Placa de vídeo</span><select id="gcGpu"></select></label>
+          <div class="gc-duo">
+            <label><span data-gn="gc.ram">Memória</span><select id="gcRam"><option>8 GB</option><option selected>16 GB</option><option>32 GB</option><option>64 GB</option></select></label>
+            <label><span data-gn="gc.hz">Monitor</span><select id="gcHz"><option>60 Hz</option><option>75 Hz</option><option selected>144 Hz</option><option>165 Hz</option><option>240 Hz</option><option>360 Hz</option></select></label>
+          </div>
+          <div class="gc-acoes">
+            <button type="button" class="gn-btn gn-btn-w" id="gcBaixar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span data-gn="gc.baixar">Baixar meu card</span></button>
+            <button type="button" class="gn-btn gn-btn-o" id="gcShare" hidden><span data-gn="gc.share">Compartilhar</span></button>
+          </div>
+          <p class="gc-dica" data-gn="gc.dica">Posta no story e marca @gustavotweakss.</p>
+        </form>
+      </div>
+      <div class="gc-palco">
+        <div class="gc" id="gc" data-classe="pro">
+          <div class="gc-brilho"></div>
+          <div class="gc-top"><span class="gc-logo"><svg viewBox="0 0 767 711" aria-hidden="true"><use href="#gxLogo"/></svg>GUSTAVO CARD</span><span class="gc-classe" id="gcClasse">PRO</span></div>
+          <div class="gc-chip" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="gc-meio"><span class="gc-nick" id="gcNick">SEU NICK</span><span class="gc-score"><b id="gcScore">64</b><small data-gn="gc.pont">pontos de setup</small></span></div>
+          <div class="gc-specs" id="gcSpecs"></div>
+          <div class="gc-base"><span id="gcSerie">GT-2026-0000</span><span>gutweaks.com.br</span></div>
+        </div>
+        <div class="gc-classes">
+          <span data-c="base">Base</span><span data-c="pro">Pro</span><span data-c="elite">Elite</span><span data-c="lendario" data-gn="gc.lend">Lendário</span>
+        </div>
       </div>
     </div>
   </section>
@@ -2771,36 +3074,16 @@ footer .footer-signature {
           <p class="gn-pnota" data-gn="pl.v.n">Pix ou cartão · key no e-mail</p>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- ===== OTIMIZAÇÃO COM O GUSTAVO (serviço) ===== -->
-  <section class="gn-sec" id="otimizacao">
-    <div class="gn-wrap">
-      <div class="gn-serv">
+      <div class="gn-serv" id="otimizacao">
         <div class="gn-serv-txt">
           <p class="gn-kicker" data-gn="sv.k">Otimização com o Gustavo</p>
-          <h2 class="gn-h2" data-gn="sv.t">Prefere que eu faça por você?</h2>
-          <p class="gn-sub" data-gn="sv.s">Otimização remota, por chamada, sob medida pro seu hardware: BIOS, Windows e overclock seguro. Você acompanha tudo e recebe o PC pronto pra jogar.</p>
-          <ul class="gn-mini">
-            <li data-gn="sv.m1">100% remoto, pro Brasil e pro mundo</li>
-            <li data-gn="sv.m2">Cada ajuste explicado antes de aplicar</li>
-            <li data-gn="sv.m3">Suporte depois do atendimento</li>
-          </ul>
+          <h3 class="gn-h3" data-gn="sv.t">Prefere que eu faça por você?</h3>
+          <p data-gn="sv.s">Otimização remota, por chamada, sob medida pro seu hardware: BIOS, Windows e overclock seguro.</p>
         </div>
-        <div class="gn-serv-cards">
-          <div class="gn-scard">
-            <div class="gn-scard-top"><h3 data-gn="sv.a.t">Otimização avançada</h3><span class="gn-off" id="gnOffA">-13%</span></div>
-            <p data-gn="sv.a.d">Windows limpo, BIOS ajustada e input lag lá embaixo.</p>
-            <div class="gn-sval"><s id="gnDeA">R$ 75</s><b id="gnPorA">R$ 65</b></div>
-            <button type="button" class="gn-btn gn-btn-w gn-btn-full" onclick="gtOpenCheckout()" data-gn="sv.a.b">Garantir minha otimização</button>
-          </div>
-          <div class="gn-scard">
-            <div class="gn-scard-top"><h3>Overclock Pro</h3><span class="gn-off" id="gnOffB">-15%</span></div>
-            <p data-gn="sv.b.d">Tudo da avançada + overclock e undervolt de CPU, GPU e RAM com teste de estabilidade.</p>
-            <div class="gn-sval"><s id="gnDeB">R$ 100</s><b id="gnPorB">R$ 85</b></div>
-            <button type="button" class="gn-btn gn-btn-o gn-btn-full" onclick="openTicket('orcamento')" data-gn="sv.b.b">Fazer agendamento</button>
-          </div>
+        <div class="gn-serv-op">
+          <div><span><b data-gn="sv.a.t">Otimização avançada</b><small><s id="gnDeA">R$ 75</s> <em id="gnPorA">R$ 65</em></small></span><button type="button" class="gn-btn gn-btn-w gn-btn-sm" onclick="gtOpenCheckout()" data-gn="sv.a.b">Garantir</button></div>
+          <div><span><b>Overclock Pro</b><small><s id="gnDeB">R$ 100</s> <em id="gnPorB">R$ 85</em></small></span><button type="button" class="gn-btn gn-btn-o gn-btn-sm" onclick="openTicket('orcamento')" data-gn="sv.b.b">Agendar</button></div>
           <p class="gn-promo" id="gnPromo" data-gn="sv.promo">Promoção de dezembro: até 15% off até 31/12.</p>
         </div>
       </div>
@@ -2823,7 +3106,6 @@ footer .footer-signature {
         <figure class="gn-dep"><blockquote data-gn="dp.2">“Temperatura caiu 12°C e o PC ficou silencioso. Explicou cada ajuste antes de aplicar.”</blockquote><figcaption><b>Felipe D.</b><span data-gn="dp.2c">Setup de trabalho</span></figcaption></figure>
         <figure class="gn-dep"><blockquote data-gn="dp.3">“Achei que meu PC não dava mais. Depois da otimização, virou outra máquina no Valorant.”</blockquote><figcaption><b>Lucas P.</b><span>Valorant</span></figcaption></figure>
       </div>
-      <a class="gn-link" href="https://www.instagram.com/gustavotweakss/" target="_blank" rel="noopener noreferrer" data-gn="dp.mais">Mais feedbacks no Instagram →</a>
     </div>
   </section>
 
@@ -2876,8 +3158,9 @@ footer .footer-signature {
     </div>
     <div class="gn-foot-col">
       <h4 data-gn="ft.produto">Produto</h4>
-      <a href="#app">Gustavo App</a>
+      <a href="#testar" data-gn="nav.testar">Testar o app</a>
       <a href="#recursos" data-gn="nav.rec">Recursos</a>
+      <a href="#cards">Gustavo Card</a>
       <a href="#planos" data-gn="nav.planos">Planos</a>
       <a href="https://gustavo-painel.gustavo-painel.workers.dev/baixar" rel="noopener" data-gn="cta.baixar">Baixar grátis</a>
     </div>
@@ -8070,181 +8353,528 @@ img, video { filter:grayscale(1); }
 
 
 <script>
-/* GN · prévia interativa do Gustavo App, recursos, preços e tradução do site novo */
+/* GN · site novo: Gustavo App funcionando no site, Gustavo Card, preços e tradução */
 (function () {
-  var L = function () { try { return localStorage.getItem('gustavotweaks_lang') || 'pt'; } catch (e) { return 'pt'; } };
-  var lang = L();
+  var $ = function (id) { return document.getElementById(id); };
+  var lang = (function () { try { return localStorage.getItem('gustavotweaks_lang') || 'pt'; } catch (e) { return 'pt'; } })();
+  function T(pt, en, es) { return lang === 'en' ? en : lang === 'es' ? es : pt; }
+  function brMB(mb) { return mb >= 1000 ? (mb / 1000).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + ' GB' : Math.round(mb) + ' MB'; }
 
-  // [tag, posição no menu do app (y), vitalício?, nome pt/en/es, descrição pt/en/es]
-  var TELAS = [
-    ['inicio', .1036, 0, ['Início', 'Home', 'Inicio'], ['Diagnóstico do seu PC: mostra o que está pesando e arruma com um clique.', 'A checkup of your PC: shows what is slowing it down and fixes it in one click.', 'Diagnóstico de tu PC: muestra lo que pesa y lo arregla con un clic.']],
-    ['otimizacoes', .2019, 0, ['Otimizações', 'Tweaks', 'Optimizaciones'], ['Ajustes do Windows pra jogo, separados por categoria. Cada um explicado e reversível.', 'Windows tweaks for gaming, grouped by category. Each one explained and reversible.', 'Ajustes de Windows para jugar, por categoría. Cada uno explicado y reversible.']],
-    ['jogos', .2518, 1, ['Jogos', 'Games', 'Juegos'], ['Acha seus jogos da Steam, Epic e outras lojas, otimiza cada um e abre com boost.', 'Finds your Steam, Epic and other games, tunes each one and launches it with a boost.', 'Encuentra tus juegos de Steam, Epic y otras tiendas, optimiza cada uno y lo abre con boost.']],
-    ['fps', .3018, 0, ['Teste de FPS', 'FPS test', 'Test de FPS'], ['Mede o FPS antes e depois de otimizar, pra você ver a diferença em número.', 'Measures FPS before and after tuning, so you see the difference in numbers.', 'Mide los FPS antes y después de optimizar, para ver la diferencia en números.']],
-    ['dns', .3517, 1, ['Rede e DNS', 'Network & DNS', 'Red y DNS'], ['Testa os DNS mais rápidos a partir da sua internet e aplica o melhor.', 'Tests the fastest DNS servers from your connection and applies the best one.', 'Prueba los DNS más rápidos desde tu conexión y aplica el mejor.']],
-    ['boost', .4017, 0, ['Ferramentas', 'Tools', 'Herramientas'], ['Limpar DNS, liberar RAM, resetar a rede, reparar o Windows: tudo num clique.', 'Flush DNS, free RAM, reset the network, repair Windows: all in one click.', 'Limpiar DNS, liberar RAM, reiniciar la red, reparar Windows: todo en un clic.']],
-    ['limpeza', .4999, 0, ['Limpeza', 'Cleanup', 'Limpieza'], ['Apaga só lixo de verdade: temporários, cache de shaders e do Windows Update.', 'Deletes only real junk: temp files, shader cache and Windows Update leftovers.', 'Borra solo basura real: temporales, caché de shaders y de Windows Update.']],
-    ['debloat', .5998, 1, ['Debloat', 'Debloat', 'Debloat'], ['Remove os apps de fábrica do Windows que ficam rodando à toa.', 'Removes the preinstalled Windows apps that run for nothing.', 'Quita las apps de fábrica de Windows que corren sin motivo.']],
-    ['backup', .6497, 0, ['Backup', 'Backup', 'Backup'], ['Tudo que o app muda fica salvo. Desfaz um por um ou tudo de uma vez.', 'Everything the app changes is saved. Undo one by one or all at once.', 'Todo lo que cambia la app queda guardado. Deshaz uno a uno o todo junto.']],
-    ['toolbox', .7480, 0, ['Toolbox', 'Toolbox', 'Toolbox'], ['Instala navegadores e programas já com os ajustes certos.', 'Installs browsers and apps already set up the right way.', 'Instala navegadores y programas ya bien configurados.']],
-    ['customizacao', .7979, 1, ['Customização', 'Customization', 'Personalización'], ['Papéis de parede e cursores exclusivos, menu clássico e barra de tarefas do seu jeito.', 'Exclusive wallpapers and cursors, classic menu and the taskbar your way.', 'Fondos y cursores exclusivos, menú clásico y barra de tareas a tu gusto.']]
-  ];
-  var IDX = {}; TELAS.forEach(function (t, i) { IDX[t[0]] = i; });
-  var NL = { pt: 0, en: 1, es: 2 };
-
-  var ICO = {
+  /* =====================================================================
+     GA · demonstração do Gustavo App (dados de exemplo, nada roda no PC)
+  ===================================================================== */
+  var IC = {
+    inicio: '<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
     otimizacoes: '<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>',
-    jogos: '<path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.32 5H6.68a4 4 0 0 0-3.98 3.59l-.6 6A2.5 2.5 0 0 0 4.6 17.5c.8 0 1.5-.4 2-1L8 15h8l1.4 1.5c.5.6 1.2 1 2 1a2.5 2.5 0 0 0 2.5-2.9l-.6-6A4 4 0 0 0 17.32 5z"/>',
+    jogos: '<path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.3 5H6.7a4 4 0 0 0-4 3.6l-.6 6A2.5 2.5 0 0 0 4.6 17.5c.8 0 1.5-.4 2-1L8 15h8l1.4 1.5c.5.6 1.2 1 2 1a2.5 2.5 0 0 0 2.5-2.9l-.6-6A4 4 0 0 0 17.3 5z"/>',
     fps: '<path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/>',
     dns: '<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>',
+    boost: '<path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/>',
+    limpeza: '<path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/>',
+    inicializacao: '<path d="M12 2v10"/><path d="M18.4 6.6a9 9 0 1 1-12.8 0"/>',
+    debloat: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
+    backup: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>',
+    toolbox: '<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>',
     customizacao: '<path d="m4 4 7.07 17 2.51-7.39L21 11.07z"/>',
-    backup: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>'
+    cad: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+    ram: '<rect x="2" y="7" width="20" height="10" rx="1"/><path d="M6 11v2M10 11v2M14 11v2M18 11v2"/>',
+    tela: '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>'
   };
-  var REC = [
-    ['otimizacoes', ['Otimizações reversíveis', 'Reversible tweaks', 'Optimizaciones reversibles'], ['Os ajustes certos pro seu uso, com explicação em português claro e botão de desfazer em cada um.', 'The right tweaks for how you use your PC, explained in plain words, each with an undo button.', 'Los ajustes correctos para tu uso, explicados con claridad y con botón de deshacer.']],
-    ['jogos', ['Jogos com boost', 'Games with boost', 'Juegos con boost'], ['Prioridade, GPU e tela cheia certos em cada jogo. Abre fechando o que pesa e liberando RAM.', 'Right priority, GPU and fullscreen settings per game. Launches closing heavy apps and freeing RAM.', 'Prioridad, GPU y pantalla completa correctas en cada juego. Abre cerrando lo que pesa.']],
-    ['fps', ['Teste de FPS', 'FPS test', 'Test de FPS'], ['Mede antes e depois no mesmo jogo e mostra quanto você ganhou, sem achismo.', 'Measures before and after in the same game and shows what you gained, no guessing.', 'Mide antes y después en el mismo juego y muestra cuánto ganaste.']],
-    ['dns', ['Rede e DNS', 'Network & DNS', 'Red y DNS'], ['Compara os DNS mais rápidos a partir da sua internet e aplica o melhor em um clique.', 'Compares the fastest DNS from your connection and applies the best in one click.', 'Compara los DNS más rápidos desde tu conexión y aplica el mejor en un clic.']],
-    ['customizacao', ['Customização', 'Customization', 'Personalización'], ['Papéis de parede e cursores Clean exclusivos, menu clássico e um Explorer mais limpo.', 'Exclusive Clean wallpapers and cursors, classic menu and a cleaner Explorer.', 'Fondos y cursores Clean exclusivos, menú clásico y un Explorer más limpio.']],
-    ['backup', ['Backup e restauração', 'Backup & restore', 'Backup y restauración'], ['Guarda o valor original de tudo que muda. Volta um ajuste, tudo, ou um ponto de restauração.', 'Keeps the original value of everything it changes. Undo one tweak, all, or use a restore point.', 'Guarda el valor original de todo. Vuelve un ajuste, todo, o a un punto de restauración.']]
-  ];
+  function ico(n, c) { return '<svg' + (c ? ' class="' + c + '"' : '') + ' viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + IC[n] + '</svg>'; }
 
-  var $ = function (id) { return document.getElementById(id); };
-  var atual = 'inicio', plano = 'vit', mexeu = false;
+  function MENU() {
+    return [
+      [null, [['inicio', T('Início', 'Home', 'Inicio')]]],
+      [T('Desempenho', 'Performance', 'Rendimiento'), [['otimizacoes', T('Otimizações', 'Tweaks', 'Optimizaciones')], ['jogos', T('Jogos', 'Games', 'Juegos'), 1], ['fps', T('Teste de FPS', 'FPS test', 'Test de FPS')], ['dns', T('Rede e DNS', 'Network & DNS', 'Red y DNS'), 1], ['boost', T('Ferramentas', 'Tools', 'Herramientas')]]],
+      [T('Sistema', 'System', 'Sistema'), [['limpeza', T('Limpeza', 'Cleanup', 'Limpieza')], ['inicializacao', T('Inicialização', 'Startup', 'Inicio de Windows')], ['debloat', 'Debloat', 1], ['backup', T('Backup e restauração', 'Backup & restore', 'Backup y restauración')]]],
+      [T('Apps e estilo', 'Apps & style', 'Apps y estilo'), [['toolbox', 'Toolbox'], ['customizacao', T('Customização', 'Customization', 'Personalización'), 1]]]
+    ];
+  }
 
-  function src(tag) { return 'app/' + (plano === 'gratis' ? 'gratis-' : '') + tag + '.webp'; }
-  function mostrar(tag, manual) {
-    if (manual) { mexeu = true; $('gnHots').classList.remove('dica'); }
-    atual = tag;
-    var t = TELAS[IDX[tag]], n = NL[lang] || 0, img = $('gnImg'), novo = src(tag);
-    if (img.getAttribute('src') !== novo) {
-      img.classList.add('troca');
-      var pre = new Image(); pre.onload = pre.onerror = function () { if (src(atual) !== novo) return; img.src = novo; img.classList.remove('troca'); }; pre.src = novo;
+  // otimizações (11 recomendadas, como no app)
+  function TWEAKS() {
+    return [
+      ['prio', 'des', 1, T('Prioridade para o programa em primeiro plano', 'Priority for the foreground app', 'Prioridad para el programa en primer plano'), T('O jogo aberto recebe mais tempo de processador.', 'The open game gets more CPU time.', 'El juego abierto recibe más tiempo de CPU.')],
+      ['resp', 'des', 1, T('Responsividade do sistema no máximo', 'Maximum system responsiveness', 'Respuesta del sistema al máximo'), T('Menos tarefa de fundo disputando com o jogo.', 'Fewer background tasks competing with the game.', 'Menos tareas de fondo compitiendo con el juego.')],
+      ['timer', 'des', 1, T('Timer do sistema estável', 'Stable system timer', 'Timer del sistema estable'), T('Frametime mais constante, menos microtravadas.', 'Steadier frametime, fewer micro-stutters.', 'Frametime más constante, menos microtirones.')],
+      ['efeitos', 'des', 0, T('Desligar efeitos visuais pesados', 'Turn off heavy visual effects', 'Desactivar efectos visuales pesados'), T('Animações e transparências do Windows mais leves.', 'Lighter Windows animations and transparency.', 'Animaciones y transparencias de Windows más livianas.')],
+      ['plano', 'ene', 1, T('Plano de energia Desempenho Máximo', 'Ultimate Performance power plan', 'Plan de energía Máximo rendimiento'), T('O processador não reduz o clock no meio da partida.', 'The CPU won’t drop clocks mid-match.', 'La CPU no baja el reloj en plena partida.')],
+      ['nucleos', 'ene', 1, T('Todos os núcleos sempre ligados', 'All cores always on', 'Todos los núcleos siempre activos'), T('Desliga o estacionamento de núcleos.', 'Disables core parking.', 'Desactiva el estacionamiento de núcleos.')],
+      ['usb', 'ene', 1, T('Desligar suspensão seletiva USB', 'Disable USB selective suspend', 'Desactivar suspensión selectiva USB'), T('Mouse e teclado sem cochilar.', 'Mouse and keyboard never doze off.', 'Mouse y teclado sin dormirse.')],
+      ['hiber', 'ene', 0, T('Desligar hibernação', 'Disable hibernation', 'Desactivar hibernación'), T('Libera alguns GB no disco do sistema.', 'Frees a few GB on the system drive.', 'Libera algunos GB en el disco del sistema.')],
+      ['modojogo', 'jog', 1, T('Modo de Jogo do Windows', 'Windows Game Mode', 'Modo Juego de Windows'), T('Windows prioriza o jogo e segura atualizações.', 'Windows prioritizes the game and holds updates.', 'Windows prioriza el juego y frena actualizaciones.')],
+      ['dvr', 'jog', 1, T('Desligar gravação em segundo plano', 'Turn off background recording', 'Desactivar grabación en segundo plano'), T('Para de gravar a tela escondido o tempo todo.', 'Stops silently recording the screen all the time.', 'Deja de grabar la pantalla todo el tiempo.')],
+      ['hags', 'jog', 1, T('Agendamento de GPU por hardware', 'Hardware-accelerated GPU scheduling', 'Programación de GPU por hardware'), T('A placa de vídeo organiza o próprio trabalho.', 'The GPU schedules its own work.', 'La GPU organiza su propio trabajo.')],
+      ['nagle', 'rede', 1, T('Ajustes de TCP pra jogo', 'TCP tweaks for gaming', 'Ajustes de TCP para jugar'), T('Pacotes saem na hora, sem esperar acumular.', 'Packets leave right away instead of batching.', 'Los paquetes salen al instante.')],
+      ['limrede', 'rede', 0, T('Desligar limitação de rede', 'Disable network throttling', 'Desactivar limitación de red'), T('O Windows para de segurar a banda em jogos.', 'Windows stops throttling bandwidth in games.', 'Windows deja de limitar el ancho de banda.')],
+      ['telem', 'priv', 1, T('Desligar telemetria', 'Turn off telemetry', 'Desactivar telemetría'), T('Menos dados enviados e menos processo de fundo.', 'Less data sent and fewer background processes.', 'Menos datos enviados y menos procesos de fondo.')],
+      ['anuncios', 'priv', 0, T('Desligar anúncios do Windows', 'Turn off Windows ads', 'Desactivar anuncios de Windows'), T('Some com as sugestões no Iniciar e na tela de bloqueio.', 'Removes suggestions in Start and the lock screen.', 'Quita sugerencias en Inicio y la pantalla de bloqueo.')]
+    ];
+  }
+  var LIGADOS0 = { prio: 1, plano: 1, modojogo: 1 };
+  var STARTUP = [['discord', 'Discord', 'alto'], ['steam', 'Steam', 'alto'], ['spotify', 'Spotify', 'médio'], ['epic', 'Epic Games Launcher', 'alto'], ['teams', 'Microsoft Teams', 'médio'], ['onedrive', 'OneDrive', 'baixo']];
+  var LIMPA = [['temp', 612], ['shader', 288], ['wu', 340], ['lixeira', 96], ['erros', 44], ['mini', 31]];
+  var DNS = [['cloudflare', 'Cloudflare', '1.1.1.1', 12], ['google', 'Google', '8.8.8.8', 18], ['opendns', 'OpenDNS', '208.67.222.222', 22], ['quad9', 'Quad9', '9.9.9.9', 24], ['prov', null, T('automático', 'automatic', 'automático'), 41]];
+  var JOGOS = [['valorant', 'VALORANT', 'Riot'], ['cs2', 'Counter-Strike 2', 'Steam'], ['fortnite', 'Fortnite', 'Epic'], ['lol', 'League of Legends', 'Riot'], ['minecraft', 'Minecraft', 'PC'], ['roblox', 'Roblox', 'PC']];
+  var FPSD = { valorant: [212, 118, 241, 151], cs2: [286, 171, 331, 214], fortnite: [164, 92, 189, 121] };
+  var DEBLOAT = ['Notícias', 'Clima', 'Dicas', 'Solitaire Collection', 'Clipchamp', 'Mapas', 'Pessoas', 'Hub de Comentários'];
+  var TOOLBOX = ['Brave', 'Google Chrome', 'Firefox', 'Opera GX', '7-Zip', 'VLC', 'Discord', 'Steam'];
+
+  var ga, pagEl, pag = 'inicio', S;
+  function novoEstado() {
+    var tw = {}; TWEAKS().forEach(function (t) { tw[t[0]] = !!LIGADOS0[t[0]]; });
+    var su = {}; STARTUP.forEach(function (p) { su[p[0]] = true; });
+    var lp = {}; LIMPA.forEach(function (l) { lp[l[0]] = true; });
+    return { tw: tw, twCat: 'todas', ram: 87, dns: 'prov', dnsTeste: 0, dnsRodando: false, su: su, lp: lp, lpFase: 0, lpAchado: 0,
+             fpsJogo: 'valorant', fps: {}, fpsRodando: false, jogo: null, jogoOpc: {}, tools: {}, deb: {}, debSel: {}, tb: {}, fundo: 'preto', cursor: 'branco', ext: {}, ponto: false, log: [], ocupado: false };
+  }
+  S = novoEstado();
+
+  /* ---- registro do que foi aplicado (pra desfazer) ---- */
+  function logAdd(id, nome, desfaz) { logTira(id); S.log.unshift({ id: id, nome: nome, desfaz: desfaz }); }
+  function logTira(id) { S.log = S.log.filter(function (l) { return l.id !== id; }); }
+  function desfazer(id) { var l = S.log.filter(function (x) { return x.id === id; })[0]; if (l) { l.desfaz(); logTira(id); } }
+
+  /* ---- diagnóstico ---- */
+  function recDesligadas() { return TWEAKS().filter(function (t) { return t[2] && !S.tw[t[0]]; }).length; }
+  function suLigados() { return STARTUP.filter(function (p) { return S.su[p[0]]; }).length; }
+  function pontos() { return Math.max(0, 100 - Math.round(recDesligadas() * 1.5) - (S.dns === 'cloudflare' ? 0 : 5) - (S.ram > 80 ? 4 : 0) - (suLigados() > 2 ? 3 : 0)); }
+  function problemas() { return (recDesligadas() > 0) + (S.dns !== 'cloudflare') + (S.ram > 80) + (suLigados() > 2); }
+
+  function toast(msg) {
+    var t = ga.querySelector('.ga-toast'); t.textContent = msg; t.classList.add('on');
+    clearTimeout(toast.t); toast.t = setTimeout(function () { t.classList.remove('on'); }, 2600);
+  }
+  function ir(p) {
+    pag = p;
+    [].forEach.call(ga.querySelectorAll('.ga-item'), function (b) { b.classList.toggle('on', b.dataset.p === p); });
+    var item = ga.querySelector('.ga-item.on'); if (item && innerWidth <= 720) item.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    desenhar(true);
+  }
+  function desenhar(anima) {
+    var top = pagEl.scrollTop;
+    pagEl.innerHTML = (PAG[pag] || PAG.inicio)();
+    if (anima) { pagEl.style.animation = 'none'; pagEl.offsetHeight; pagEl.style.animation = ''; pagEl.scrollTop = 0; } else pagEl.scrollTop = top;
+    if (pag === 'inicio') requestAnimationFrame(function () { var v = ga.querySelector('.ga-gauge .vl'); if (v) v.style.strokeDasharray = (pontos() * 1.95) + ' 400'; });
+    if (pag === 'fps') desenharGrafico();
+  }
+  function montarApp() {
+    ga = $('ga'); if (!ga) return;
+    var nav = MENU().map(function (g) {
+      return (g[0] ? '<div class="ga-grupo">' + g[0] + '</div>' : '') + g[1].map(function (it) {
+        return '<button type="button" class="ga-item' + (it[0] === pag ? ' on' : '') + '" data-p="' + it[0] + '">' + ico(it[0]) + '<span>' + it[1] + '</span>' + (it[2] ? ico('cad', 'ga-cad') : '') + '</button>';
+      }).join('');
+    }).join('');
+    ga.innerHTML =
+      '<aside class="ga-side"><div class="ga-logo"><svg viewBox="0 0 767 711" aria-hidden="true"><use href="#gxLogo"/></svg><div><b>Gustavo App</b><small>by Gustavo Tweaks</small></div></div>' +
+      '<nav class="ga-nav">' + nav + '</nav>' +
+      '<div class="ga-plano"><div class="ga-plano-l"><b>' + T('Demonstração', 'Demo', 'Demostración') + '</b><span>v1.2.0</span></div><p>' + T('PC de exemplo', 'Sample PC', 'PC de ejemplo') + '</p><button type="button" data-a="baixar">' + T('Baixar grátis', 'Download free', 'Descargar gratis') + '</button></div></aside>' +
+      '<div class="ga-main"><div class="ga-bar"><i>' + '<svg viewBox="0 0 12 12" fill="none" stroke="currentColor"><path d="M1 6h10"/></svg></i><i><svg viewBox="0 0 12 12" fill="none" stroke="currentColor"><rect x="1.5" y="1.5" width="9" height="9"/></svg></i><i><svg viewBox="0 0 12 12" fill="none" stroke="currentColor"><path d="m1.5 1.5 9 9m0-9-9 9"/></svg></i></div>' +
+      '<div class="ga-pag"></div><div class="ga-toast" role="status" aria-live="polite"></div></div>';
+    ga.dataset.fundo = S.fundo;
+    pagEl = ga.querySelector('.ga-pag');
+    desenhar(false);
+  }
+
+  /* ---- páginas ---- */
+  function tit(t, sub, acoes) { return '<div class="ga-tit"><div><h2>' + t + '</h2><p>' + sub + '</p></div>' + (acoes ? '<div class="ga-tit-acoes">' + acoes + '</div>' : '') + '</div>'; }
+  function vit() { return '<div class="ga-vit"><span>' + T('No app, essa função é do plano Vitalício. Aqui na demonstração está liberada.', 'In the app this is a Lifetime feature. It’s unlocked here in the demo.', 'En la app esta función es del Vitalicio. Aquí en la demo está liberada.') + '</span><button type="button" data-a="comprar">' + T('Ver Vitalício →', 'See Lifetime →', 'Ver Vitalicio →') + '</button></div>'; }
+  function b(txt, a, v, cls, dis) { return '<button type="button" class="ga-b' + (cls ? ' ' + cls : '') + '" data-a="' + a + '"' + (v != null ? ' data-v="' + v + '"' : '') + (dis ? ' disabled' : '') + '>' + txt + '</button>'; }
+  function sw(on, a, v) { return '<button type="button" class="ga-sw' + (on ? ' on' : '') + '" data-a="' + a + '" data-v="' + v + '" role="switch" aria-checked="' + !!on + '"></button>'; }
+  function ck(on, a, v) { return '<button type="button" class="ga-ck' + (on ? ' on' : '') + '" data-a="' + a + '" data-v="' + v + '" role="checkbox" aria-checked="' + !!on + '"></button>'; }
+  var spin = '<span class="ga-spin"></span>';
+  function saud() { var h = new Date().getHours(); return h < 5 ? T('Boa noite', 'Good evening', 'Buenas noches') : h < 12 ? T('Bom dia', 'Good morning', 'Buenos días') : h < 18 ? T('Boa tarde', 'Good afternoon', 'Buenas tardes') : T('Boa noite', 'Good evening', 'Buenas noches'); }
+
+  var PAG = {
+    inicio: function () {
+      var p = pontos(), n = problemas(), rd = recDesligadas(), su = suLigados();
+      var est = p >= 97 ? T('no máximo', 'maxed out', 'al máximo') : p >= 85 ? T('quase lá', 'almost there', 'casi listo') : T('dá pra melhorar', 'room to improve', 'se puede mejorar');
+      function it(feito, icn, t, d, bt, a) {
+        return '<div class="ga-it' + (feito ? ' feito' : '') + '"><span class="ga-it-ico">' + ico(icn) + '</span><div><b>' + t + '</b><span>' + d + '</span></div>' + (feito ? '<span class="ga-ok"></span>' : b(bt + ' →', a)) + '</div>';
+      }
+      var itens = [
+        [rd === 0, 'otimizacoes', T('Ajustes do Windows pra jogo', 'Windows gaming tweaks', 'Ajustes de Windows para jugar'), rd === 0 ? T('Todos os 11 recomendados estão ligados.', 'All 11 recommended are on.', 'Los 11 recomendados están activos.') : T(rd + ' de 11 recomendados estão desligados.', rd + ' of 11 recommended are off.', rd + ' de 11 recomendados están desactivados.'), T('Otimizar', 'Optimize', 'Optimizar'), 'otimizar-rec'],
+        [S.dns === 'cloudflare', 'dns', S.dns === 'cloudflare' ? T('DNS mais rápido em uso', 'Fastest DNS in use', 'DNS más rápido en uso') : T('DNS do provedor', 'ISP DNS', 'DNS del proveedor'), S.dns === 'cloudflare' ? 'Cloudflare · 12 ms' : T('Normalmente é o mais lento. Teste os rápidos e veja a diferença.', 'Usually the slowest. Test the fast ones and see.', 'Suele ser el más lento. Prueba los rápidos.'), T('Testar', 'Test', 'Probar'), 'ir-dns'],
+        [S.ram <= 80, 'ram', S.ram <= 80 ? T('Memória livre', 'Memory freed', 'Memoria libre') : T('Memória quase cheia', 'Memory almost full', 'Memoria casi llena'), S.ram + T('% da RAM em uso agora.', '% of RAM in use now.', '% de la RAM en uso ahora.') + (S.ram <= 80 ? '' : T(' Feche o que não usa ou libere com um clique.', ' Close what you don’t use or free it in one click.', ' Cierra lo que no usas o libérala con un clic.')), T('Liberar', 'Free up', 'Liberar'), 'liberar-ram'],
+        [su <= 2, 'inicializacao', su <= 2 ? T('Inicialização leve', 'Light startup', 'Inicio liviano') : T('Programas abrindo com o Windows', 'Apps launching with Windows', 'Programas que abren con Windows'), su <= 2 ? T('Só o essencial abre junto com o Windows.', 'Only essentials start with Windows.', 'Solo lo esencial abre con Windows.') : T(su + ' de 6 programas abrem junto e deixam o PC lento pra ligar.', su + ' of 6 apps start with Windows and slow down boot.', su + ' de 6 programas abren con Windows y lo hacen lento.'), T('Ver', 'View', 'Ver'), 'ir-inicializacao'],
+        [true, 'tela', T('Monitor no máximo', 'Monitor at max', 'Monitor al máximo'), T('Rodando a 144 Hz, o maior que ele aceita.', 'Running at 144 Hz, the highest it supports.', 'Funcionando a 144 Hz, lo máximo que acepta.')]
+      ].map(function (x) { return it.apply(null, x); }).join('');
+      return tit(saud(), T('Aqui você vê o que está pesando no seu PC. Clique no botão de cada item pra arrumar.', 'See what’s slowing your PC down. Click each item’s button to fix it.', 'Mira lo que pesa en tu PC. Haz clic en cada ítem para arreglarlo.')) +
+        '<div class="ga-home"><div class="ga-card ga-diag"><div class="ga-diag-top"><div class="ga-gauge"><svg viewBox="0 0 100 100"><circle class="tr" cx="50" cy="50" r="41.4"/><circle class="vl" cx="50" cy="50" r="41.4"/></svg><div><b>' + p + '<sup>%</sup></b><span>' + est + '</span></div></div>' +
+        '<div class="ga-diag-txt"><small>' + T('DIAGNÓSTICO', 'CHECKUP', 'DIAGNÓSTICO') + '</small><h3>' + (n ? T(n + (n > 1 ? ' coisas pesam' : ' coisa pesa') + ' no seu PC', n + (n > 1 ? ' things are' : ' thing is') + ' slowing your PC', n + (n > 1 ? ' cosas pesan' : ' cosa pesa') + ' en tu PC') : T('Tudo certo no seu PC', 'Your PC is all set', 'Todo bien en tu PC')) + '</h3><p>' + T('Um clique resolve, outro desfaz. Os mais importantes estão em cima.', 'One click fixes, another undoes. Most important first.', 'Un clic lo arregla, otro lo deshace. Lo importante arriba.') + '</p></div></div>' +
+        '<div class="ga-itens">' + itens + '</div>' +
+        '<div class="ga-prog" id="gaProg" hidden><i></i></div>' +
+        '<div class="ga-acoes">' + (n ? b(ico('otimizacoes') + T('Otimizar tudo', 'Optimize all', 'Optimizar todo'), 'otimizar-tudo', null, 'ga-b-w', S.ocupado) : b(T('Desfazer tudo', 'Undo all', 'Deshacer todo'), 'desfazer-tudo')) + b(T('Checar de novo', 'Check again', 'Revisar de nuevo'), 'checar', null, '', S.ocupado) + '</div></div>' +
+        '<div class="ga-card ga-pc"><h4>' + T('Seu PC · exemplo', 'Your PC · sample', 'Tu PC · ejemplo') + '</h4>' +
+        '<div><small>' + T('Processador', 'Processor', 'Procesador') + '</small><b>AMD Ryzen 5 5600</b><span>6 ' + T('núcleos', 'cores', 'núcleos') + ' · 12 threads</span></div>' +
+        '<div><small>' + T('Placa de vídeo', 'Graphics card', 'Tarjeta de video') + '</small><b>GeForce RTX 3060</b><span>12 GB</span></div>' +
+        '<div><small>' + T('Memória', 'Memory', 'Memoria') + '</small><b>16 GB</b><span>DDR4 · 3200 MT/s · ' + S.ram + '% ' + T('em uso', 'in use', 'en uso') + '</span><div class="ga-ram"><i style="width:' + S.ram + '%"></i></div></div>' +
+        '<div><small>Monitor</small><b>1920×1080</b><span>144 Hz</span></div>' +
+        '<div><small>' + T('Sistema', 'System', 'Sistema') + '</small><b>Windows 11 Pro</b><span>24H2</span></div></div></div>';
+    },
+
+    otimizacoes: function () {
+      var lista = TWEAKS(), on = lista.filter(function (t) { return S.tw[t[0]]; }).length;
+      var cats = [['todas', T('Todas', 'All', 'Todas')], ['rec', T('Recomendadas', 'Recommended', 'Recomendadas')], ['des', T('Desempenho', 'Performance', 'Rendimiento')], ['ene', T('Energia', 'Power', 'Energía')], ['jog', T('Jogos', 'Games', 'Juegos')], ['rede', T('Rede', 'Network', 'Red')], ['priv', T('Privacidade', 'Privacy', 'Privacidad')]];
+      var vis = lista.filter(function (t) { return S.twCat === 'todas' || (S.twCat === 'rec' ? t[2] : t[1] === S.twCat); });
+      return tit(T('Otimizações', 'Tweaks', 'Optimizaciones'), T(on + ' de ' + lista.length + ' ligadas. Cada uma tem botão de desfazer.', on + ' of ' + lista.length + ' on. Each one can be undone.', on + ' de ' + lista.length + ' activas. Cada una se puede deshacer.'),
+          b(T('Desligar todas', 'Turn all off', 'Desactivar todas'), 'tw-nenhuma') + b(T('Aplicar recomendadas', 'Apply recommended', 'Aplicar recomendadas'), 'otimizar-rec', null, 'ga-b-w')) +
+        '<div class="ga-chips">' + cats.map(function (c) { return '<button type="button" data-a="tw-cat" data-v="' + c[0] + '" class="' + (S.twCat === c[0] ? 'on' : '') + '">' + c[1] + '</button>'; }).join('') + '</div>' +
+        '<div class="ga-lista">' + vis.map(function (t) {
+          return '<div class="ga-card ga-row"><div><b>' + t[3] + (t[2] ? ' <span class="ga-tag">' + T('Recomendada', 'Recommended', 'Recomendada') + '</span>' : '') + '</b><p>' + t[4] + '</p></div>' + sw(S.tw[t[0]], 'tw', t[0]) + '</div>';
+        }).join('') + '</div>';
+    },
+
+    jogos: function () {
+      var sel = S.jogo, j = JOGOS.filter(function (x) { return x[0] === sel; })[0], o = S.jogoOpc[sel] || {};
+      return vit() + tit(T('Jogos', 'Games', 'Juegos'), T('6 jogos encontrados · Steam, Epic, Riot e PC. Clique num jogo pra otimizar e jogar com boost.', '6 games found · Steam, Epic, Riot and PC. Click a game to tune it and play with boost.', '6 juegos encontrados · Steam, Epic, Riot y PC. Haz clic en uno para optimizarlo.')) +
+        '<div class="ga-jogos">' + JOGOS.map(function (x) {
+          return '<button type="button" class="ga-jogo' + (x[0] === sel ? ' on' : '') + '" data-a="jogo" data-v="' + x[0] + '"><span class="ga-capa" data-l="' + x[1].charAt(0) + '">' + x[1] + '</span><b>' + x[1] + '</b><span>' + x[2] + '</span></button>';
+        }).join('') + '</div>' +
+        (j ? '<div class="ga-card ga-painel"><div class="ga-painel-top"><h3>' + j[1] + '</h3>' + b(T('Jogar com boost', 'Play with boost', 'Jugar con boost'), 'boost-jogo', j[0], 'ga-b-w') + '</div>' +
+          [['prio', T('Prioridade alta enquanto joga', 'High priority while playing', 'Prioridad alta al jugar')], ['gpu', T('Usar a placa de vídeo dedicada', 'Use the dedicated GPU', 'Usar la GPU dedicada')], ['tela', T('Otimizações de tela cheia', 'Fullscreen optimizations', 'Optimizaciones de pantalla completa')], ['fechar', T('Fechar programas pesados ao abrir', 'Close heavy apps on launch', 'Cerrar programas pesados al abrir')]].map(function (op) {
+            return '<div class="ga-opc"><span>' + op[1] + '</span>' + sw(o[op[0]], 'jogo-opc', op[0]) + '</div>';
+          }).join('') + '</div>' : '');
+    },
+
+    fps: function () {
+      var d = FPSD[S.fpsJogo], r = S.fps[S.fpsJogo] || {};
+      var ganho = r.depois ? ((d[2] / d[0] - 1) * 100).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) : null;
+      var acao = S.fpsRodando ? b(spin + T('Medindo…', 'Measuring…', 'Midiendo…'), 'nada', null, 'ga-b-w', true)
+        : !r.antes ? b(T('Medir antes de otimizar', 'Measure before', 'Medir antes'), 'fps-antes', null, 'ga-b-w')
+        : !r.depois ? b(T('Otimizar e medir depois', 'Optimize & measure after', 'Optimizar y medir después'), 'fps-depois', null, 'ga-b-w')
+        : b(T('Medir de novo', 'Measure again', 'Medir de nuevo'), 'fps-zerar');
+      return tit(T('Teste de FPS', 'FPS test', 'Test de FPS'), T('Mede o FPS no mesmo jogo antes e depois de otimizar, pra ver a diferença em número.', 'Measures FPS in the same game before and after tuning, so you see it in numbers.', 'Mide los FPS en el mismo juego antes y después, para ver la diferencia.'), acao) +
+        '<div class="ga-chips">' + [['valorant', 'VALORANT'], ['cs2', 'CS2'], ['fortnite', 'Fortnite']].map(function (g) { return '<button type="button" data-a="fps-jogo" data-v="' + g[0] + '" class="' + (S.fpsJogo === g[0] ? 'on' : '') + '">' + g[1] + '</button>'; }).join('') + '</div>' +
+        '<div class="ga-fps"><div class="ga-card ga-graf"><svg id="gaGraf" viewBox="0 0 600 200" preserveAspectRatio="none"></svg><div class="ga-graf-leg"><span><i></i>' + T('Antes', 'Before', 'Antes') + '</span><span><i class="d"></i>' + T('Depois', 'After', 'Después') + '</span><span style="margin-left:auto">60 s</span></div></div>' +
+        '<div class="ga-card ga-res"><div><small>' + T('Antes · média / 1% baixo', 'Before · avg / 1% low', 'Antes · media / 1% bajo') + '</small><b>' + (r.antes ? d[0] : '—') + '<em>/ ' + (r.antes ? d[1] : '—') + ' FPS</em></b></div>' +
+        '<div><small>' + T('Depois · média / 1% baixo', 'After · avg / 1% low', 'Después · media / 1% bajo') + '</small><b>' + (r.depois ? d[2] : '—') + '<em>/ ' + (r.depois ? d[3] : '—') + ' FPS</em></b></div>' +
+        '<div><small>' + T('Ganho no FPS médio', 'Average FPS gain', 'Ganancia de FPS medio') + '</small><b class="ga-ganho">' + (ganho ? '+' + ganho + '%' : '—') + '</b></div></div></div>';
+    },
+
+    dns: function () {
+      var feito = S.dnsTeste >= DNS.length;
+      var atual = DNS.filter(function (d) { return d[0] === S.dns; })[0];
+      return vit() + tit(T('Rede e DNS', 'Network & DNS', 'Red y DNS'), T('Em uso agora: ', 'In use now: ', 'En uso ahora: ') + (atual[1] || T('Seu provedor', 'Your ISP', 'Tu proveedor')) + ' · ' + atual[3] + ' ms',
+          S.dnsRodando ? b(spin + T('Testando…', 'Testing…', 'Probando…'), 'nada', null, '', true) : feito ? b(T('Testar de novo', 'Test again', 'Probar de nuevo'), 'dns-teste') + (S.dns === 'cloudflare' ? '' : b(T('Usar o mais rápido', 'Use the fastest', 'Usar el más rápido'), 'dns-usar', 'cloudflare', 'ga-b-w')) : b(T('Iniciar teste', 'Start test', 'Iniciar prueba'), 'dns-teste', null, 'ga-b-w')) +
+        '<div class="ga-dns">' + DNS.map(function (d, i) {
+          var medido = i < S.dnsTeste, melhor = feito && i === 0;
+          return '<div class="ga-card ga-row' + (melhor ? ' ga-melhor' : '') + '"><div><b>' + (d[1] || T('Seu provedor', 'Your ISP', 'Tu proveedor')) + (melhor ? ' <span class="ga-tag">' + T('Mais rápido', 'Fastest', 'Más rápido') + '</span>' : '') + (S.dns === d[0] ? ' <span class="ga-tag">' + T('Em uso', 'In use', 'En uso') + '</span>' : '') + '</b><p class="ga-mono">' + d[2] + '</p></div>' +
+            '<span class="ga-barra"><i style="width:' + (medido ? Math.round(d[3] / 45 * 100) : 0) + '%"></i></span><span class="ga-mono ga-ms">' + (medido ? d[3] + ' ms' : '—') + '</span>' +
+            (feito && S.dns !== d[0] ? b(T('Usar', 'Use', 'Usar'), 'dns-usar', d[0]) : '') + '</div>';
+        }).join('') + '</div>';
+    },
+
+    boost: function () {
+      var L = [['dnsflush', T('Limpar DNS', 'Flush DNS', 'Limpiar DNS'), T('Resolve site que não abre e erro de conexão.', 'Fixes sites that won’t load and connection errors.', 'Arregla sitios que no abren.')], ['ram', T('Liberar memória RAM', 'Free up RAM', 'Liberar RAM'), T('Tira da memória o que está parado.', 'Clears idle stuff from memory.', 'Quita de la memoria lo que no se usa.')], ['rede', T('Resetar rede', 'Reset network', 'Reiniciar red'), T('Volta Wi-Fi e cabo ao padrão de fábrica.', 'Resets Wi-Fi and Ethernet to defaults.', 'Vuelve Wi-Fi y cable al estándar.')], ['sfc', T('Reparar o Windows', 'Repair Windows', 'Reparar Windows'), T('Procura e conserta arquivos do sistema.', 'Finds and fixes system files.', 'Busca y repara archivos del sistema.')], ['trim', T('Otimizar discos (TRIM)', 'Optimize drives (TRIM)', 'Optimizar discos (TRIM)'), T('Mantém o SSD rápido com o tempo.', 'Keeps your SSD fast over time.', 'Mantiene rápido el SSD.')], ['icones', T('Recriar cache de ícones', 'Rebuild icon cache', 'Recrear caché de íconos'), T('Conserta ícone em branco ou errado.', 'Fixes blank or wrong icons.', 'Arregla íconos en blanco.')]];
+      return tit(T('Ferramentas', 'Tools', 'Herramientas'), T('Consertos rápidos de um clique, pra quando algo não está certo.', 'One-click fixes for when something’s off.', 'Arreglos rápidos de un clic.')) +
+        '<div class="ga-grade">' + L.map(function (t) {
+          var e = S.tools[t[0]];
+          return '<div class="ga-card ga-tool"><b>' + t[1] + '</b><p>' + t[2] + '</p>' + (e === 1 ? b(spin + T('Rodando…', 'Running…', 'Ejecutando…'), 'nada', null, '', true) : e === 2 ? b('✓ ' + T('Feito', 'Done', 'Listo'), 'tool', t[0]) : b(T('Rodar', 'Run', 'Ejecutar'), 'tool', t[0])) + '</div>';
+        }).join('') + '</div>';
+    },
+
+    limpeza: function () {
+      var nomes = { temp: [T('Arquivos temporários', 'Temporary files', 'Archivos temporales'), T('Sobras de instalações na pasta Temp.', 'Installer leftovers in Temp.', 'Restos de instalaciones en Temp.')], shader: [T('Cache de shaders', 'Shader cache', 'Caché de shaders'), T('Os jogos recriam sozinhos. Resolve travadinhas.', 'Games rebuild it. Fixes small stutters.', 'Los juegos lo recrean. Quita tirones.')], wu: [T('Cache do Windows Update', 'Windows Update cache', 'Caché de Windows Update'), T('Atualizações já instaladas que ficaram baixadas.', 'Already-installed update files.', 'Actualizaciones ya instaladas.')], lixeira: [T('Lixeira', 'Recycle Bin', 'Papelera'), T('Esvazia a lixeira de todos os discos.', 'Empties the bin on every drive.', 'Vacía la papelera.')], erros: [T('Relatórios de erro', 'Error reports', 'Informes de error'), T('Arquivos gerados quando algo trava.', 'Files created when something crashes.', 'Archivos de cuando algo se cuelga.')], mini: [T('Cache de miniaturas', 'Thumbnail cache', 'Caché de miniaturas'), T('Conserta miniatura errada no Explorer.', 'Fixes wrong thumbnails in Explorer.', 'Arregla miniaturas erróneas.')] };
+      var sel = LIMPA.filter(function (l) { return S.lp[l[0]]; }).reduce(function (a, l) { return a + l[1]; }, 0);
+      var total = S.lpFase === 2 ? S.lpAchado : S.lpFase === 3 ? 0 : 0;
+      return tit(T('Limpeza', 'Cleanup', 'Limpieza'), T('Apaga só o que é lixo de verdade: nada de documentos, fotos, senhas ou histórico.', 'Deletes only real junk: no documents, photos, passwords or history.', 'Borra solo basura real: nada de documentos, fotos ni contraseñas.'),
+          b(S.lpFase === 1 ? spin + T('Analisando…', 'Scanning…', 'Analizando…') : T('Analisar', 'Scan', 'Analizar'), 'lp-analisar', null, '', S.lpFase === 1) + b(T('Limpar selecionados', 'Clean selected', 'Limpiar seleccionados'), 'lp-limpar', null, 'ga-b-w', S.lpFase !== 2 || !sel)) +
+        '<div class="ga-card ga-total"><div><small>' + (S.lpFase === 3 ? T('LIBERADO', 'FREED', 'LIBERADO') : T('ENCONTRADO', 'FOUND', 'ENCONTRADO')) + '</small><b id="gaLpTot">' + (S.lpFase === 3 ? brMB(S.lpLiberado) : brMB(total)) + '</b></div><p>' + (S.lpFase === 0 ? T('Clique em Analisar pra procurar.', 'Click Scan to look.', 'Haz clic en Analizar.') : S.lpFase === 3 ? T('Pronto. Seu disco agradece.', 'Done. Your drive says thanks.', 'Listo. Tu disco lo agradece.') : T('Marque o que quer apagar.', 'Pick what to delete.', 'Marca lo que quieras borrar.')) + '</p></div>' +
+        '<div class="ga-lista">' + LIMPA.map(function (l) {
+          return '<div class="ga-card ga-row">' + ck(S.lp[l[0]], 'lp-sel', l[0]) + '<div><b>' + nomes[l[0]][0] + '</b><p>' + nomes[l[0]][1] + '</p></div><span class="ga-mono">' + (S.lpFase === 2 ? brMB(l[1]) : S.lpFase === 3 ? '0 MB' : '—') + '</span></div>';
+        }).join('') + '</div>';
+    },
+
+    inicializacao: function () {
+      var on = suLigados();
+      return tit(T('Inicialização', 'Startup', 'Inicio de Windows'), T(on + ' de 6 programas abrem junto com o Windows. Cada um desligado é o PC ligando mais rápido.', on + ' of 6 apps start with Windows. Each one off means a faster boot.', on + ' de 6 programas abren con Windows. Cada uno menos es un arranque más rápido.'),
+          b(T('Religar todos', 'Turn all back on', 'Reactivar todos'), 'su-todos', '1') + b(T('Desativar todos', 'Disable all', 'Desactivar todos'), 'su-todos', '0', 'ga-b-w')) +
+        '<div class="ga-lista">' + STARTUP.map(function (p) {
+          var imp = { alto: T('Impacto alto', 'High impact', 'Impacto alto'), 'médio': T('Impacto médio', 'Medium impact', 'Impacto medio'), baixo: T('Impacto baixo', 'Low impact', 'Impacto bajo') }[p[2]];
+          return '<div class="ga-card ga-row"><div><b>' + p[1] + ' <span class="ga-tag">' + T('Usuário', 'User', 'Usuario') + '</span></b><p>' + imp + '</p></div>' + sw(S.su[p[0]], 'su', p[0]) + '</div>';
+        }).join('') + '</div>';
+    },
+
+    debloat: function () {
+      var nsel = DEBLOAT.filter(function (n, i) { return S.debSel[i] && !S.deb[i]; }).length;
+      return vit() + tit('Debloat', T('Remove os apps que vêm de fábrica e ficam rodando à toa. Dá pra reinstalar depois.', 'Removes preinstalled apps that run for nothing. You can reinstall later.', 'Quita apps de fábrica que corren sin motivo. Se pueden reinstalar.'),
+          b(T('Marcar recomendados', 'Select recommended', 'Marcar recomendados'), 'deb-rec') + b(T('Remover selecionados', 'Remove selected', 'Quitar seleccionados'), 'deb-remover', null, 'ga-b-w', !nsel)) +
+        '<div class="ga-lista">' + DEBLOAT.map(function (n, i) {
+          return '<div class="ga-card ga-row">' + (S.deb[i] ? '' : ck(S.debSel[i], 'deb-sel', i)) + '<div><b>' + n + (S.deb[i] ? ' <span class="ga-tag">' + T('Removido', 'Removed', 'Quitado') + '</span>' : '') + '</b><p>Microsoft Store</p></div>' + (S.deb[i] ? b(T('Reinstalar', 'Reinstall', 'Reinstalar'), 'deb-volta', i) : '') + '</div>';
+        }).join('') + '</div>';
+    },
+
+    backup: function () {
+      return tit(T('Backup e restauração', 'Backup & restore', 'Backup y restauración'), T('O app guarda o valor original de tudo que muda. Desfaça um por um ou tudo de uma vez.', 'The app keeps the original value of everything it changes. Undo one by one or all at once.', 'La app guarda el valor original de todo. Deshaz uno a uno o todo junto.')) +
+        '<div class="ga-grade">' +
+        '<div class="ga-card ga-tool"><b>' + T('Criar ponto de restauração', 'Create restore point', 'Crear punto de restauración') + '</b><p>' + (S.ponto ? T('Ponto criado agora há pouco.', 'Point created just now.', 'Punto creado hace un momento.') : T('Uma “foto” do Windows agora. Se algo der errado, você volta pra ela.', 'A snapshot of Windows now. If anything goes wrong, go back to it.', 'Una “foto” de Windows. Si algo sale mal, vuelves a ella.')) + '</p>' + (S.ponto === 1 ? b(spin + T('Criando…', 'Creating…', 'Creando…'), 'nada', null, 'ga-b-w', true) : b(S.ponto ? '✓ ' + T('Criado', 'Created', 'Creado') : T('Criar agora', 'Create now', 'Crear ahora'), 'ponto', null, S.ponto ? '' : 'ga-b-w')) + '</div>' +
+        '<div class="ga-card ga-tool"><b>' + T('Desfazer todas as otimizações', 'Undo all tweaks', 'Deshacer todas') + '</b><p>' + T('Cada mudança do app volta pro valor que estava antes.', 'Every change goes back to its previous value.', 'Cada cambio vuelve a su valor anterior.') + '</p>' + b(T('Desfazer tudo', 'Undo all', 'Deshacer todo'), 'desfazer-tudo', null, '', !S.log.length) + '</div>' +
+        '<div class="ga-card ga-tool"><b>' + T('Restauração do Sistema', 'System Restore', 'Restaurar sistema') + '</b><p>' + T('Abre a ferramenta do Windows pra escolher um ponto e voltar.', 'Opens the Windows tool to pick a point and go back.', 'Abre la herramienta de Windows para volver a un punto.') + '</p>' + b(T('Abrir', 'Open', 'Abrir'), 'toast-demo') + '</div></div>' +
+        '<p style="margin:22px 0 10px;font-size:11px;letter-spacing:.1em;font-weight:600">' + T('APLICADAS PELO APP', 'APPLIED BY THE APP', 'APLICADAS POR LA APP') + ' · ' + S.log.length + '</p>' +
+        (S.log.length ? '<div class="ga-lista">' + S.log.map(function (l) { return '<div class="ga-card ga-row"><div><b>' + l.nome + '</b></div>' + b(T('Desfazer', 'Undo', 'Deshacer'), 'desfazer', l.id) + '</div>'; }).join('') + '</div>'
+          : '<div class="ga-card ga-vazio">' + T('Nada aplicado ainda. Vá no Início e clique em Otimizar tudo.', 'Nothing applied yet. Go to Home and click Optimize all.', 'Nada aplicado aún. Ve a Inicio y haz clic en Optimizar todo.') + '</div>');
+    },
+
+    toolbox: function () {
+      return tit('Toolbox', T('Instala navegadores e programas já com os ajustes certos, direto do site oficial.', 'Installs browsers and apps already set up right, from the official site.', 'Instala navegadores y programas ya bien configurados.')) +
+        '<div class="ga-grade">' + TOOLBOX.map(function (n, i) {
+          var e = S.tb[i];
+          return '<div class="ga-card ga-tool"><b>' + n + '</b><p>' + T('Versão mais recente, sem barra de brinde.', 'Latest version, no bundled extras.', 'Última versión, sin extras.') + '</p>' + (e === 1 ? b(spin + T('Instalando…', 'Installing…', 'Instalando…'), 'nada', null, '', true) : e === 2 ? b('✓ ' + T('Instalado', 'Installed', 'Instalado'), 'nada', null, '', true) : b(T('Instalar', 'Install', 'Instalar'), 'tb', i)) + '</div>';
+        }).join('') + '</div>';
+    },
+
+    customizacao: function () {
+      var F = [['preto', T('Preto', 'Black', 'Negro'), '#0b0b0b'], ['classico', T('Clássico', 'Classic', 'Clásico'), 'radial-gradient(120% 90% at 80% 0, #3a3a3a, #0b0b0b 60%)'], ['fluido', T('Fluido', 'Fluid', 'Fluido'), 'radial-gradient(70% 60% at 90% 10%, #6a6a6a, transparent 70%), radial-gradient(80% 70% at 10% 100%, #444, transparent 70%), #0b0b0b']];
+      var E = [['menu', T('Menu de contexto clássico', 'Classic context menu', 'Menú contextual clásico')], ['barra', T('Ícones da barra à esquerda', 'Taskbar icons on the left', 'Íconos de la barra a la izquierda')], ['explorer', T('Explorer abre em Este Computador', 'Explorer opens in This PC', 'Explorer abre en Este equipo')]];
+      return vit() + tit(T('Customização', 'Customization', 'Personalización'), T('Papéis de parede e cursores Clean exclusivos, e o Windows do seu jeito. Escolha um fundo: ele muda aqui mesmo.', 'Exclusive Clean wallpapers and cursors. Pick a wallpaper: it changes right here.', 'Fondos y cursores Clean exclusivos. Elige un fondo: cambia aquí mismo.')) +
+        '<div class="ga-fundos">' + F.map(function (f) { return '<button type="button" class="ga-fundo' + (S.fundo === f[0] ? ' on' : '') + '" data-a="fundo" data-v="' + f[0] + '"><i style="background:' + f[2] + '"></i><b>' + f[1] + '</b></button>'; }).join('') + '</div>' +
+        '<div class="ga-lista" style="margin-top:14px">' + E.map(function (e) { return '<div class="ga-card ga-row"><div><b>' + e[1] + '</b></div>' + sw(S.ext[e[0]], 'ext', e[0]) + '</div>'; }).join('') + '</div>';
     }
-    img.alt = 'Gustavo App: ' + t[3][0];
-    $('gnLegT').textContent = t[3][n];
-    $('gnLegD').textContent = t[4][n];
-    $('gnLegTag').hidden = !t[2];
-    [].forEach.call($('gnChips').children, function (b) { var on = b.dataset.tag === tag; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
-    [].forEach.call($('gnHots').children, function (b) { b.classList.toggle('on', b.dataset.tag === tag); });
-    if (manual) { var c = $('gnChips').querySelector('.on'); if (c) c.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' }); }
-  }
-  window.gnVer = function (tag) {
-    plano = 'vit'; [].forEach.call(document.querySelectorAll('.gn-plano button'), function (b) { b.classList.toggle('on', b.dataset.plano === 'vit'); });
-    mostrar(tag, true);
-    $('app').scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
-  function montar() {
-    var n = NL[lang] || 0;
-    $('gnChips').innerHTML = TELAS.map(function (t) { return '<button type="button" role="tab" data-tag="' + t[0] + '">' + t[3][n] + (t[2] ? '<i title="Vitalício"></i>' : '') + '</button>'; }).join('');
-    $('gnRecursos').innerHTML = REC.map(function (r) {
-      return '<button type="button" class="gn-card" onclick="gnVer(\'' + r[0] + '\')"><span class="gn-card-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + ICO[r[0]] + '</svg></span><h3>' + r[1][n] + '</h3><p>' + r[2][n] + '</p><span class="gn-ver">' + ['Ver no app →', 'See it in the app →', 'Verlo en la app →'][n] + '</span></button>';
-    }).join('');
-    mostrar(atual);
+  /* ---- gráfico do teste de FPS ---- */
+  function serie(media, low, semente) {
+    var p = [], x = semente;
+    for (var i = 0; i <= 60; i++) { x = (x * 9301 + 49297) % 233280; var r = x / 233280; var v = media + (r - .5) * (media - low) * .55; if (i % 17 === 9) v = low + (media - low) * .2; p.push(v); }
+    return p;
+  }
+  function caminho(p, ate) {
+    var n = Math.max(1, Math.round(60 * ate));
+    return p.slice(0, n + 1).map(function (v, i) { return (i ? 'L' : 'M') + (i * 10) + ' ' + (190 - (v - 60) / 320 * 180).toFixed(1); }).join(' ');
+  }
+  function desenharGrafico(progA, progD) {
+    var g = $('gaGraf'); if (!g) return;
+    var d = FPSD[S.fpsJogo], r = S.fps[S.fpsJogo] || {};
+    var a = progA != null ? progA : r.antes ? 1 : 0, dd = progD != null ? progD : r.depois ? 1 : 0;
+    var h = '';
+    for (var y = 20; y < 200; y += 45) h += '<line class="gr" x1="0" x2="600" y1="' + y + '" y2="' + y + '"/>';
+    if (a) h += '<path class="la" d="' + caminho(serie(d[0], d[1], 7), a) + '"/>';
+    if (dd) h += '<path class="ld" d="' + caminho(serie(d[2], d[3], 11), dd) + '"/>';
+    g.innerHTML = h;
+  }
+  function animarFps(qual) {
+    S.fpsRodando = true; desenhar(false);
+    var t0 = performance.now(), dur = 2400;
+    (function passo(t) {
+      var k = Math.min(1, (t - t0) / dur);
+      if (pag === 'fps') desenharGrafico(qual === 'antes' ? k : 1, qual === 'depois' ? k : 0);
+      if (k < 1) return requestAnimationFrame(passo);
+      S.fpsRodando = false; S.fps[S.fpsJogo] = S.fps[S.fpsJogo] || {}; S.fps[S.fpsJogo][qual] = 1;
+      if (qual === 'depois') { aplicarRec(); toast(T('Otimizado e medido: veja o ganho ao lado.', 'Optimized and measured: see the gain.', 'Optimizado y medido: mira la ganancia.')); }
+      if (pag === 'fps') desenhar(false);
+    })(t0);
   }
 
-  function iniciar() {
-    if (!$('gnChips')) return;
-    // menu do próprio app na imagem vira clicável
-    $('gnHots').innerHTML = TELAS.map(function (t) {
-      return '<button type="button" data-tag="' + t[0] + '" aria-label="' + t[3][0] + '" style="left:1.13%;top:' + (t[1] * 100).toFixed(2) + '%;width:14.56%;height:4.49%"></button>';
-    }).join('');
-    $('gnHots').classList.add('dica');
-    $('gnHots').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) mostrar(b.dataset.tag, true); });
-    $('gnChips').addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) mostrar(b.dataset.tag, true); });
-    $('gnTela').addEventListener('click', function (e) {
-      if (innerWidth > 680 || e.target.closest('.gn-hots button')) return;
-      mexeu = true;
-      var z = document.createElement('div'); z.className = 'gn-zoom';
-      z.innerHTML = '<img alt="" src="' + $('gnImg').getAttribute('src') + '"><span aria-hidden="true">×</span>';
-      z.onclick = function () { z.remove(); }; document.body.appendChild(z);
+  /* ---- ações ---- */
+  function aplicarRec() {
+    TWEAKS().forEach(function (t) { if (t[2] && !S.tw[t[0]]) ligarTweak(t[0], true); });
+  }
+  function ligarTweak(id, on) {
+    var t = TWEAKS().filter(function (x) { return x[0] === id; })[0];
+    S.tw[id] = on;
+    if (on && !LIGADOS0[id]) logAdd('tw:' + id, t[3], function () { S.tw[id] = false; });
+    else if (!on) logTira('tw:' + id);
+  }
+  function usarDns(id) {
+    var ant = S.dns; S.dns = id;
+    var d = DNS.filter(function (x) { return x[0] === id; })[0];
+    if (id === 'prov') logTira('dns'); else logAdd('dns', 'DNS ' + d[1] + ' (' + d[2] + ')', function () { S.dns = ant === id ? 'prov' : ant; });
+  }
+  function liberarRam() { if (S.ram > 80) { S.ram = 54; } }
+  function esperar(ms, fn) { setTimeout(function () { fn(); desenhar(false); }, ms); }
+
+  var ACAO = {
+    'baixar': function () { location.href = 'https://gustavo-painel.gustavo-painel.workers.dev/baixar'; },
+    'comprar': function () { var p = $('planos'); if (p) p.scrollIntoView({ behavior: 'smooth' }); },
+    'toast-demo': function () { toast(T('Aqui é só uma demonstração: no app de verdade isso abre a ferramenta do Windows.', 'This is just a demo: in the real app it opens the Windows tool.', 'Esto es una demo: en la app real abre la herramienta de Windows.')); },
+    'otimizar-rec': function () { var n = recDesligadas(); aplicarRec(); toast(n ? T(n + ' ajustes ligados. Dá pra desfazer em Backup.', n + ' tweaks on. Undo anytime in Backup.', n + ' ajustes activados. Se deshacen en Backup.') : T('Os recomendados já estão ligados.', 'Recommended are already on.', 'Los recomendados ya están activos.')); },
+    'ir-dns': function () { ir('dns'); },
+    'ir-inicializacao': function () { ir('inicializacao'); },
+    'liberar-ram': function () { liberarRam(); toast(T('Liberou 5,2 GB de memória.', 'Freed 5.2 GB of memory.', 'Liberó 5,2 GB de memoria.')); },
+    'otimizar-tudo': function () {
+      S.ocupado = true; desenhar(false);
+      var pr = $('gaProg'); pr.hidden = false; var k = 0;
+      var iv = setInterval(function () {
+        k += 4; var i = pr.querySelector('i'); if (i) i.style.width = k + '%';
+        if (k < 100) return;
+        clearInterval(iv);
+        var antes = S.log.length;
+        aplicarRec(); liberarRam(); usarDns('cloudflare');
+        STARTUP.forEach(function (p) { if (S.su[p[0]] && p[0] !== 'onedrive') { S.su[p[0]] = false; logAdd('su:' + p[0], T('Tirou da inicialização: ', 'Removed from startup: ', 'Quitado del inicio: ') + p[1], (function (id) { return function () { S.su[id] = true; }; })(p[0])); } });
+        S.ocupado = false; desenhar(false);
+        toast(T('Pronto: ' + (S.log.length - antes) + ' melhorias aplicadas. Tudo pode ser desfeito.', 'Done: ' + (S.log.length - antes) + ' improvements applied. Everything can be undone.', 'Listo: ' + (S.log.length - antes) + ' mejoras aplicadas. Todo se puede deshacer.'));
+      }, 70);
+      return true;
+    },
+    'checar': function () { S.ocupado = true; desenhar(false); esperar(900, function () { S.ocupado = false; toast(T('Diagnóstico atualizado.', 'Checkup updated.', 'Diagnóstico actualizado.')); }); return true; },
+    'desfazer-tudo': function () { var n = S.log.length; S.log.slice().forEach(function (l) { l.desfaz(); }); S.log = []; S.ram = 87; toast(T(n + ' mudanças desfeitas. O PC voltou como estava.', n + ' changes undone. Back to how it was.', n + ' cambios deshechos. Volvió como estaba.')); },
+    'desfazer': function (v) { desfazer(v); toast(T('Desfeito.', 'Undone.', 'Deshecho.')); },
+    'tw': function (v) { ligarTweak(v, !S.tw[v]); },
+    'tw-cat': function (v) { S.twCat = v; },
+    'tw-nenhuma': function () { TWEAKS().forEach(function (t) { ligarTweak(t[0], false); }); },
+    'jogo': function (v) { S.jogo = S.jogo === v ? null : v; },
+    'jogo-opc': function (v) { var o = S.jogoOpc[S.jogo] = S.jogoOpc[S.jogo] || {}; o[v] = !o[v]; },
+    'boost-jogo': function (v) { var j = JOGOS.filter(function (x) { return x[0] === v; })[0]; toast(T('Boost ativo: fechou 5 programas e liberou 1,6 GB. Abrindo ' + j[1] + '…', 'Boost on: closed 5 apps and freed 1.6 GB. Launching ' + j[1] + '…', 'Boost activo: cerró 5 programas y liberó 1,6 GB. Abriendo ' + j[1] + '…')); },
+    'fps-jogo': function (v) { if (!S.fpsRodando) S.fpsJogo = v; },
+    'fps-antes': function () { animarFps('antes'); return true; },
+    'fps-depois': function () { animarFps('depois'); return true; },
+    'fps-zerar': function () { S.fps[S.fpsJogo] = {}; },
+    'dns-teste': function () {
+      S.dnsRodando = true; S.dnsTeste = 0;
+      (function prox() { setTimeout(function () { S.dnsTeste++; if (S.dnsTeste >= DNS.length) S.dnsRodando = false; if (pag === 'dns') desenhar(false); if (S.dnsRodando) prox(); }, 380); })();
+    },
+    'dns-usar': function (v) { usarDns(v); toast(T('DNS trocado. Dá pra voltar em Backup.', 'DNS changed. Revert it in Backup.', 'DNS cambiado. Se revierte en Backup.')); },
+    'tool': function (v) { S.tools[v] = 1; esperar(1300, function () { S.tools[v] = 2; if (v === 'ram') liberarRam(); toast(T('Feito.', 'Done.', 'Listo.')); }); },
+    'lp-analisar': function () {
+      S.lpFase = 1; desenhar(false);
+      var alvo = LIMPA.filter(function (l) { return S.lp[l[0]]; }).reduce(function (a, l) { return a + l[1]; }, 0), t0 = performance.now();
+      (function passo(t) { var k = Math.min(1, (t - t0) / 1100); var el = $('gaLpTot'); if (el) el.textContent = brMB(alvo * k); if (k < 1) return requestAnimationFrame(passo); S.lpFase = 2; S.lpAchado = alvo; if (pag === 'limpeza') desenhar(false); })(t0);
+      return true;
+    },
+    'lp-sel': function (v) { S.lp[v] = !S.lp[v]; if (S.lpFase === 2) S.lpAchado = LIMPA.filter(function (l) { return S.lp[l[0]]; }).reduce(function (a, l) { return a + l[1]; }, 0); },
+    'lp-limpar': function () { S.lpLiberado = S.lpAchado; S.lpFase = 3; toast(T(brMB(S.lpLiberado) + ' liberados.', brMB(S.lpLiberado) + ' freed.', brMB(S.lpLiberado) + ' liberados.')); },
+    'su': function (v) { S.su[v] = !S.su[v]; var p = STARTUP.filter(function (x) { return x[0] === v; })[0]; if (!S.su[v]) logAdd('su:' + v, T('Tirou da inicialização: ', 'Removed from startup: ', 'Quitado del inicio: ') + p[1], function () { S.su[v] = true; }); else logTira('su:' + v); },
+    'su-todos': function (v) { STARTUP.forEach(function (p) { if (S.su[p[0]] !== (v === '1')) ACAO.su(p[0]); }); },
+    'deb-sel': function (v) { S.debSel[v] = !S.debSel[v]; },
+    'deb-rec': function () { DEBLOAT.forEach(function (n, i) { if (!S.deb[i]) S.debSel[i] = true; }); },
+    'deb-remover': function () {
+      var n = 0;
+      DEBLOAT.forEach(function (nome, i) { if (S.debSel[i] && !S.deb[i]) { n++; S.deb[i] = true; S.debSel[i] = false; logAdd('deb:' + i, T('Removeu ', 'Removed ', 'Quitó ') + nome, function () { S.deb[i] = false; }); } });
+      toast(T(n + ' apps removidos.', n + ' apps removed.', n + ' apps quitadas.'));
+    },
+    'deb-volta': function (v) { desfazer('deb:' + v); toast(T('Reinstalado.', 'Reinstalled.', 'Reinstalada.')); },
+    'ponto': function () { if (S.ponto) return; S.ponto = 1; esperar(1500, function () { S.ponto = 2; toast(T('Ponto de restauração criado.', 'Restore point created.', 'Punto de restauración creado.')); }); },
+    'tb': function (v) { S.tb[v] = 1; esperar(1500, function () { S.tb[v] = 2; }); },
+    'fundo': function (v) { var ant = S.fundo; S.fundo = v; ga.dataset.fundo = v; if (v === 'preto') logTira('fundo'); else logAdd('fundo', T('Papel de parede ', 'Wallpaper ', 'Fondo ') + v, function () { S.fundo = ant === v ? 'preto' : ant; ga.dataset.fundo = S.fundo; }); },
+    'ext': function (v) { S.ext[v] = !S.ext[v]; }
+  };
+
+  function ligarEventos() {
+    ga.addEventListener('click', function (e) {
+      var it = e.target.closest('.ga-item'); if (it) return ir(it.dataset.p);
+      var el = e.target.closest('[data-a]'); if (!el || el.disabled) return;
+      var f = ACAO[el.dataset.a]; if (!f) return;
+      var parar = f(el.dataset.v);
+      if (!parar) desenhar(false);
     });
-    [].forEach.call(document.querySelectorAll('.gn-plano button'), function (b) {
-      b.addEventListener('click', function () {
-        plano = b.dataset.plano; mexeu = true;
-        [].forEach.call(document.querySelectorAll('.gn-plano button'), function (x) { x.classList.toggle('on', x === b); });
-        mostrar(atual);
+  }
+
+  /* =====================================================================
+     GUSTAVO CARD · o card do setup
+  ===================================================================== */
+  var CPUS = [['AMD Ryzen 7 9800X3D', 100], ['AMD Ryzen 7 7800X3D', 95], ['Intel Core i9-14900K', 94], ['Intel Core Ultra 9 285K', 93], ['AMD Ryzen 9 7950X', 92], ['Intel Core i7-14700K', 90], ['AMD Ryzen 7 9700X', 86], ['AMD Ryzen 5 9600X', 82], ['Intel Core i5-14600K', 82], ['AMD Ryzen 7 5800X3D', 80], ['AMD Ryzen 5 7600', 76], ['Intel Core i5-13400F', 70], ['AMD Ryzen 7 5700X', 66], ['Intel Core i5-12400F', 64], ['AMD Ryzen 5 5600', 62], ['AMD Ryzen 5 5500', 55], ['AMD Ryzen 5 5600G', 52], ['Intel Core i5-10400F', 48], ['AMD Ryzen 5 3600', 46], ['Intel Core i3-10100F', 38], ['Outro / mais antigo', 25]];
+  var GPUS = [['GeForce RTX 5090', 100], ['GeForce RTX 4090', 96], ['GeForce RTX 5080', 92], ['GeForce RTX 4080 Super', 88], ['GeForce RTX 5070 Ti', 85], ['Radeon RX 9070 XT', 84], ['Radeon RX 7900 XT', 84], ['GeForce RTX 4070 Super', 78], ['GeForce RTX 5070', 78], ['Radeon RX 7800 XT', 74], ['GeForce RTX 4070', 72], ['GeForce RTX 5060 Ti', 66], ['GeForce RTX 4060 Ti', 62], ['GeForce RTX 4060', 56], ['Radeon RX 7600', 54], ['GeForce RTX 3060', 50], ['Radeon RX 6600', 46], ['GeForce GTX 1660 Super', 36], ['GeForce GTX 1650', 26], ['Vídeo integrado', 12]];
+  var RAMP = { '8 GB': 30, '16 GB': 65, '32 GB': 90, '64 GB': 100 }, HZP = { '60 Hz': 20, '75 Hz': 30, '144 Hz': 65, '165 Hz': 72, '240 Hz': 90, '360 Hz': 100 };
+  var CLASSES = { base: 'BASE', pro: 'PRO', elite: 'ELITE', lendario: 'LENDÁRIO' };
+  var cardDados = null;
+
+  function opcoes(sel, lista, padrao) { sel.innerHTML = lista.map(function (x) { return '<option' + (x[0] === padrao ? ' selected' : '') + '>' + x[0] + '</option>'; }).join(''); }
+  function achar(lista, n) { return (lista.filter(function (x) { return x[0] === n; })[0] || [n, 30])[1]; }
+  function hash(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0); }
+  function atualizarCard() {
+    var nick = ($('gcNome').value || '').trim() || T('SEU NICK', 'YOUR NICK', 'TU NICK');
+    var cpu = $('gcCpu').value, gpu = $('gcGpu').value, ram = $('gcRam').value, hz = $('gcHz').value;
+    var p = Math.round(achar(CPUS, cpu) * .35 + achar(GPUS, gpu) * .45 + RAMP[ram] * .1 + HZP[hz] * .1);
+    var cl = p < 45 ? 'base' : p < 65 ? 'pro' : p < 82 ? 'elite' : 'lendario';
+    var serie = 'GT-26-' + String(hash(nick + cpu + gpu + ram + hz) % 10000).padStart(4, '0') + '-' + cl.charAt(0).toUpperCase();
+    var nomeClasse = cl === 'lendario' ? T('LENDÁRIO', 'LEGENDARY', 'LEGENDARIO') : CLASSES[cl];
+    var card = $('gc'); card.dataset.classe = cl;
+    $('gcClasse').textContent = nomeClasse; $('gcNick').textContent = nick; $('gcScore').textContent = p; $('gcSerie').textContent = serie;
+    var curto = function (s) { return s.replace(/^(AMD|Intel|GeForce|Radeon) /, ''); };
+    $('gcSpecs').innerHTML = '<span>' + curto(cpu) + '</span><span>' + curto(gpu) + '</span><span>' + ram + '</span><span>' + hz + '</span>';
+    [].forEach.call(document.querySelectorAll('.gc-classes span'), function (s) { s.classList.toggle('on', s.dataset.c === cl); });
+    cardDados = { nick: nick, cpu: curto(cpu), gpu: curto(gpu), ram: ram, hz: hz, p: p, cl: cl, nomeClasse: nomeClasse, serie: serie };
+  }
+  function desenharCardPng(cb) {
+    var d = cardDados, W = 1586, H = 1000, c = document.createElement('canvas'); c.width = W; c.height = H;
+    var x = c.getContext('2d');
+    var cores = { base: ['#1a1a1a', '#060606', '#fff', 'rgba(255,255,255,.55)'], pro: ['#303030', '#0a0a0a', '#fff', 'rgba(255,255,255,.55)'], elite: ['#e0e0e0', '#7a7a7a', '#0a0a0a', 'rgba(0,0,0,.55)'], lendario: ['#ffffff', '#c2c2c2', '#000', 'rgba(0,0,0,.5)'] }[d.cl];
+    function rr(px, py, w, h, r) { x.beginPath(); x.moveTo(px + r, py); x.arcTo(px + w, py, px + w, py + h, r); x.arcTo(px + w, py + h, px, py + h, r); x.arcTo(px, py + h, px, py, r); x.arcTo(px, py, px + w, py, r); x.closePath(); }
+    rr(0, 0, W, H, 70); x.save(); x.clip();
+    var g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, cores[0]); g.addColorStop(1, cores[1]); x.fillStyle = g; x.fillRect(0, 0, W, H);
+    x.strokeStyle = 'rgba(255,255,255,.04)'; x.lineWidth = 6; for (var i = -H; i < W; i += 22) { x.beginPath(); x.moveTo(i, H); x.lineTo(i + H * .47, 0); x.stroke(); }
+    var rg = x.createRadialGradient(W * .25, H * .1, 0, W * .25, H * .1, 900); rg.addColorStop(0, 'rgba(255,255,255,.18)'); rg.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = rg; x.fillRect(0, 0, W, H);
+    x.restore();
+    x.fillStyle = cores[2];
+    var logo = new Image();
+    logo.onload = logo.onerror = function () {
+      if (logo.naturalWidth) { x.save(); if (d.cl === 'elite' || d.cl === 'lendario') x.filter = 'invert(1)'; x.drawImage(logo, 90, 78, 76, 70); x.restore(); }
+      x.fillStyle = cores[2]; x.font = '700 40px Sora, sans-serif'; x.textBaseline = 'middle'; x.fillText('GUSTAVO CARD', logo.naturalWidth ? 190 : 90, 114);
+      x.font = '800 38px Sora, sans-serif'; var tw = x.measureText(d.nomeClasse).width + 70; x.strokeStyle = cores[3]; x.lineWidth = 3; rr(W - 90 - tw, 82, tw, 66, 33); x.stroke(); x.fillText(d.nomeClasse, W - 90 - tw + 35, 116);
+      var cg = x.createLinearGradient(90, 200, 230, 300); cg.addColorStop(0, '#ececec'); cg.addColorStop(1, '#8a8a8a'); x.fillStyle = cg; rr(90, 205, 150, 110, 20); x.fill();
+      x.strokeStyle = 'rgba(0,0,0,.35)'; x.lineWidth = 3; [240, 275].forEach(function (yy) { x.beginPath(); x.moveTo(112, yy); x.lineTo(218, yy); x.stroke(); });
+      x.fillStyle = cores[2]; x.font = '700 92px Sora, sans-serif'; x.textBaseline = 'alphabetic'; x.fillText(d.nick.toUpperCase().slice(0, 18), 90, 700);
+      x.textAlign = 'right'; x.font = '800 130px Sora, sans-serif'; x.fillText(String(d.p), W - 90, 690);
+      x.font = '600 26px Instrument Sans, sans-serif'; x.fillStyle = cores[3]; x.fillText(T('PONTOS DE SETUP', 'SETUP POINTS', 'PUNTOS DE SETUP'), W - 90, 735); x.textAlign = 'left';
+      x.font = '500 34px Instrument Sans, sans-serif'; x.fillText([d.cpu, d.gpu, d.ram, d.hz].join('   ·   '), 90, 790);
+      x.fillStyle = cores[3]; x.fillRect(90, 840, W - 180, 2);
+      x.font = '500 30px Consolas, monospace'; x.fillText(d.serie, 90, 900); x.textAlign = 'right'; x.fillText('gutweaks.com.br', W - 90, 900);
+      c.toBlob(cb, 'image/png');
+    };
+    logo.src = 'img/gt-6939a9da.png';
+  }
+  function montarCard() {
+    if (!$('gc')) return;
+    opcoes($('gcCpu'), CPUS, 'AMD Ryzen 5 5600'); opcoes($('gcGpu'), GPUS, 'GeForce RTX 3060');
+    ['gcNome', 'gcCpu', 'gcGpu', 'gcRam', 'gcHz'].forEach(function (id) { $(id).addEventListener('input', atualizarCard); $(id).addEventListener('change', atualizarCard); });
+    atualizarCard();
+    var card = $('gc'), palco = card.parentElement;
+    if (matchMedia('(hover: hover)').matches) {
+      palco.addEventListener('pointermove', function (e) {
+        var r = card.getBoundingClientRect(), px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
+        card.style.transform = 'rotateY(' + ((px - .5) * 16).toFixed(2) + 'deg) rotateX(' + ((.5 - py) * 12).toFixed(2) + 'deg)';
+        card.style.setProperty('--mx', (px * 100) + '%'); card.style.setProperty('--my', (py * 100) + '%');
       });
+      palco.addEventListener('pointerleave', function () { card.style.transform = ''; });
+    }
+    function arquivo(cb) { (document.fonts ? document.fonts.ready : Promise.resolve()).then(function () { desenharCardPng(function (blob) { cb(blob); }); }); }
+    $('gcBaixar').addEventListener('click', function () {
+      arquivo(function (blob) { var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'gustavo-card-' + cardDados.serie.toLowerCase() + '.png'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000); });
     });
-    montar();
-
-    // passeio automático pelas telas enquanto a pessoa só olha
-    var visivel = false;
-    if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { visivel = en[0].isIntersecting; }, { threshold: .4 }).observe($('gnTela'));
-    setInterval(function () {
-      if (mexeu || !visivel || document.hidden) return;
-      mostrar(TELAS[(IDX[atual] + 1) % TELAS.length][0]);
-    }, 4200);
-    // pré-carrega as telas depois que a página abriu
-    setTimeout(function () { TELAS.forEach(function (t) { new Image().src = 'app/' + t[0] + '.webp'; }); }, 1800);
-
-    // preços da otimização (promoção)
-    var P = window.GX_PROMO;
-    if (P) {
-      $('gnDeA').textContent = 'R$ ' + P.a0; $('gnPorA').textContent = 'R$ ' + P.a;
-      $('gnDeB').textContent = 'R$ ' + P.b0; $('gnPorB').textContent = 'R$ ' + P.b;
-      $('gnOffA').textContent = '-' + P.pa + '%'; $('gnOffB').textContent = '-' + P.pb + '%';
-      if (!P.on) { ['gnDeA', 'gnDeB', 'gnOffA', 'gnOffB', 'gnPromo'].forEach(function (id) { $(id).hidden = true; }); }
-    }
-
-    // entrada suave ao rolar
-    var alvo = document.querySelectorAll('#gn .gn-head, #gn .gn-card, #gn .gn-passo, #gn .gn-pcard, #gn .gn-scard, #gn .gn-serv-txt, #gn .gn-dep, #gn .gn-faq details, #gn .gn-final');
-    if ('IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (en) { en.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('gn-in'); io.unobserve(e.target); } }); }, { threshold: .1, rootMargin: '0px 0px -40px 0px' });
-      [].forEach.call(alvo, function (el) { var i = [].indexOf.call(el.parentElement.children, el); el.classList.add('gn-rv'); el.style.transitionDelay = Math.min(i, 4) * 60 + 'ms'; io.observe(el); });
-    }
-
-    // menu do celular (com troca de idioma)
-    var links = document.querySelector('.gn-links');
-    if (links && !links.querySelector('.gn-mobile-lang')) {
-      var ml = document.createElement('div'); ml.className = 'gn-mobile-lang';
-      ml.innerHTML = '<button type="button" onclick="setLanguage(\'pt\')">PT</button><button type="button" onclick="setLanguage(\'en\')">EN</button><button type="button" onclick="setLanguage(\'es\')">ES</button>';
-      links.appendChild(ml);
-      links.addEventListener('click', function (e) { if (e.target.closest('a')) fecharMenu(); });
-    }
-    traduzir(lang);
+    try {
+      var teste = new File([new Blob(['x'], { type: 'image/png' })], 'a.png', { type: 'image/png' });
+      if (navigator.canShare && navigator.canShare({ files: [teste] })) {
+        $('gcShare').hidden = false;
+        $('gcShare').addEventListener('click', function () {
+          arquivo(function (blob) { navigator.share({ files: [new File([blob], 'gustavo-card.png', { type: 'image/png' })], text: T('Meu Gustavo Card: classe ', 'My Gustavo Card: class ', 'Mi Gustavo Card: clase ') + cardDados.nomeClasse + ' · gutweaks.com.br' }).catch(function () {}); });
+        });
+      }
+    } catch (e) {}
   }
-  function fecharMenu() { var h = document.querySelector('.gn-top'); h.classList.remove('aberto'); h.querySelector('.gn-menu-btn').setAttribute('aria-expanded', 'false'); }
-  // Otimização avançada: segue pro formulário de atendimento (mesmo destino do site antigo)
+
+  /* =====================================================================
+     Página: preços, entrada suave, menu, tradução
+  ===================================================================== */
   window.gtOpenCheckout = function () { location.href = '/assistencia.html?produto=otimizacao-completa&lang=' + lang; };
+  function fecharMenu() { var h = document.querySelector('.gn-top'); h.classList.remove('aberto'); h.querySelector('.gn-menu-btn').setAttribute('aria-expanded', 'false'); }
   window.gnMenu = function () { var h = document.querySelector('.gn-top'), a = h.classList.toggle('aberto'); h.querySelector('.gn-menu-btn').setAttribute('aria-expanded', a); };
 
-  /* ---------- tradução dos textos novos ---------- */
   var TX = {
-    'nav.app': ['Gustavo App', 'Gustavo App'], 'nav.rec': ['Features', 'Funciones'], 'nav.planos': ['Pricing', 'Planes'], 'nav.servico': ['Optimization', 'Optimización'], 'nav.faq': ['FAQ', 'Preguntas'],
-    'cta.baixar': ['Download free', 'Descargar gratis'], 'cta.vitalicio': ['Buy lifetime', 'Comprar vitalicio'],
+    'nav.app': ['Gustavo App', 'Gustavo App'], 'nav.testar': ['Try it', 'Probar'], 'nav.rec': ['Features', 'Funciones'], 'nav.cards': ['Cards', 'Cards'], 'nav.planos': ['Pricing', 'Planes'], 'nav.faq': ['FAQ', 'Preguntas'],
+    'cta.baixar': ['Download free', 'Descargar gratis'], 'cta.vitalicio': ['Buy lifetime', 'Comprar vitalicio'], 'cta.testar': ['Try the app here', 'Prueba la app aquí'],
     'hero.novo': ['New', 'Nuevo'], 'hero.eyebrow': ['Gustavo App 1.2 · Windows 10 and 11', 'Gustavo App 1.2 · Windows 10 y 11'],
     'hero.t1': ['Meet Gustavo App.', 'Conoce Gustavo App.'], 'hero.t2': ['Your PC at its best, no hassle.', 'Tu PC al máximo, sin complicaciones.'],
-    'hero.lead': ['The Gustavo Tweaks app shows what is slowing your PC down and fixes it in a few clicks. Everything explained, everything reversible.', 'La app de Gustavo Tweaks muestra lo que pesa en tu PC y lo arregla en pocos clics. Todo explicado, todo reversible.'],
-    'hero.k1': ['Free to start', 'Gratis para empezar'], 'hero.k2': ['Lifetime: pay once', 'Vitalicio: pago único'], 'hero.k3': ['Undo everything in 1 click', 'Deshaz todo con 1 clic'],
-    'plano.vit': ['Lifetime', 'Vitalicio'], 'plano.gratis': ['Free', 'Gratis'], 'tag.vit': ['Lifetime', 'Vitalicio'],
-    'demo.dica': ['Click the app menu or the tabs above', 'Haz clic en el menú de la app o en las pestañas'],
-    'rec.k': ['Features', 'Funciones'], 'rec.t': ['Everything your PC needs, in one place.', 'Todo lo que tu PC necesita, en un solo lugar.'],
-    'rec.s': ['No more ten programs and tutorials. Every feature tells you what it does before you click.', 'Nada de diez programas y tutoriales. Cada función dice lo que hace antes de hacer clic.'],
-    'p1.t': ['Download and open', 'Descarga y abre'], 'p1.d': ['Installs in seconds. No account needed for the free plan.', 'Se instala en segundos. No necesitas cuenta para el plan gratis.'],
-    'p2.t': ['See the checkup', 'Mira el diagnóstico'], 'p2.d': ['Home reads your hardware and lists what is slowing it down, most important first.', 'El Inicio lee tu hardware y lista lo que pesa, de lo más importante a lo menos.'],
-    'p3.t': ['Optimize in one click', 'Optimiza con un clic'], 'p3.d': ['Apply the recommended set or pick item by item. Don’t like it? Undo right away.', 'Aplica lo recomendado o elige uno por uno. ¿No te gustó? Deshaz al instante.'],
-    'pl.k': ['Pricing', 'Planes'], 'pl.t': ['Start free. Unlock everything when you want.', 'Empieza gratis. Desbloquea todo cuando quieras.'],
-    'pl.s': ['No subscription. Lifetime is paid once and the key arrives in your e-mail.', 'Sin mensualidad. El Vitalicio se paga una vez y la key llega a tu e-mail.'],
+    'hero.lead': ['Shows what’s slowing your PC down and fixes it in a few clicks. Everything explained, everything reversible.', 'Muestra lo que pesa en tu PC y lo arregla en pocos clics. Todo explicado, todo reversible.'],
+    'demo.nota': ['Live demo on a sample PC. Click around: nothing changes on your computer.', 'Demo en vivo con un PC de ejemplo. Haz clic: nada cambia en tu computadora.'],
+    'fx.1t': ['1 click', '1 clic'], 'fx.1d': ['to undo everything', 'para deshacer todo'], 'fx.2t': ['Restore point', 'Punto de restauración'], 'fx.2d': ['before any change', 'antes de cualquier cambio'], 'fx.3t': ['One-time payment', 'Pago único'], 'fx.3d': ['no subscription', 'sin mensualidad'], 'fx.4t': ['WhatsApp support', 'Soporte por WhatsApp'], 'fx.4d': ['with Gustavo himself', 'con el propio Gustavo'],
+    'rec.k': ['Features', 'Funciones'], 'rec.t': ['Everything that weighs on your game, in one app.', 'Todo lo que pesa en tu juego, en una app.'], 'rec.s': ['Every feature tells you what it does before you click. And everything goes back to the original whenever you want.', 'Cada función dice lo que hace antes de hacer clic. Y todo vuelve al original cuando quieras.'],
+    'b.abrir': ['Open in the app →', 'Abrir en la app →'], 'b.fps.t': ['FPS test, before and after', 'Test de FPS antes y después'], 'b.fps.d': ['Measures the same game before and after tuning and shows the difference in numbers, no guessing.', 'Mide el mismo juego antes y después y muestra la diferencia en números.'], 'b.fps.m': ['average FPS', 'FPS medio'],
+    'b.dns.t': ['Network & DNS', 'Red y DNS'], 'b.dns.d': ['Tests the fastest DNS from your connection and applies the best one.', 'Prueba los DNS más rápidos desde tu conexión y aplica el mejor.'], 'b.dns.prov': ['Your ISP', 'Tu proveedor'],
+    'b.jg.t': ['Games with boost', 'Juegos con boost'], 'b.jg.d': ['Finds your games, tunes each one and launches them closing heavy apps and freeing memory.', 'Encuentra tus juegos, ajusta cada uno y los abre cerrando lo que pesa.'],
+    'b.lp.t': ['Cleanup & Debloat', 'Limpieza y Debloat'], 'b.lp.d': ['Deletes only real junk and removes preinstalled apps that run for nothing.', 'Borra solo basura real y quita las apps de fábrica que corren sin motivo.'], 'b.lp.m': ['of junk found', 'de basura encontrada'],
+    'b.bk.t': ['Backup & restore', 'Backup y restauración'], 'b.bk.d': ['Keeps the original value of everything. Undo one tweak, all, or go back to a restore point.', 'Guarda el valor original de todo. Deshaz un ajuste, todos, o vuelve a un punto de restauración.'], 'b.bk.1': ['Ultimate Performance plan', 'Plan Máximo rendimiento'], 'b.bk.2': ['Game Mode on', 'Modo Juego activo'], 'b.bk.x': ['Undo', 'Deshacer'],
+    'gc.t': ['Your setup’s card.', 'La card de tu setup.'], 'gc.s': ['Build yours, find out your PC’s class and share it. Every card comes with its own serial number.', 'Arma la tuya, descubre la clase de tu PC y compártela. Cada card tiene su número de serie.'], 'gc.nome': ['Your name or nick', 'Tu nombre o nick'], 'gc.cpu': ['Processor', 'Procesador'], 'gc.gpu': ['Graphics card', 'Tarjeta de video'], 'gc.ram': ['Memory', 'Memoria'], 'gc.hz': ['Monitor', 'Monitor'], 'gc.baixar': ['Download my card', 'Descargar mi card'], 'gc.share': ['Share', 'Compartir'], 'gc.dica': ['Post it on your story and tag @gustavotweakss.', 'Súbela a tu historia y etiqueta a @gustavotweakss.'], 'gc.pont': ['setup points', 'puntos de setup'], 'gc.lend': ['Legendary', 'Legendario'],
+    'pl.k': ['Pricing', 'Planes'], 'pl.t': ['Start free. Unlock everything when you want.', 'Empieza gratis. Desbloquea todo cuando quieras.'], 'pl.s': ['No subscription. Lifetime is paid once and the key arrives in your e-mail.', 'Sin mensualidad. El Vitalicio se paga una vez y la key llega a tu e-mail.'],
     'pl.g.t': ['Free', 'Gratis'], 'pl.g.d': ['The essentials to keep Windows light.', 'Lo esencial para dejar Windows liviano.'], 'pl.g.v': ['forever', 'para siempre'],
     'pl.g.1': ['PC checkup on Home', 'Diagnóstico del PC en el Inicio'], 'pl.g.2': ['Essential Windows tweaks', 'Optimizaciones esenciales de Windows'], 'pl.g.3': ['FPS test before and after', 'Test de FPS antes y después'], 'pl.g.4': ['Cleanup and startup apps', 'Limpieza y programas de inicio'], 'pl.g.5': ['Tools, Toolbox and backup', 'Herramientas, Toolbox y backup'],
     'pl.v.selo': ['Complete', 'Completo'], 'pl.v.t': ['Lifetime', 'Vitalicio'], 'pl.v.d': ['Every feature unlocked on this PC.', 'Todas las funciones liberadas en este PC.'], 'pl.v.v': ['one-time payment', 'pago único'],
-    'pl.v.0': ['<b>Everything in Free, plus:</b>', '<b>Todo lo del gratis, y además:</b>'], 'pl.v.1': ['Games with boost (Steam, Epic and more)', 'Juegos con boost (Steam, Epic y más)'], 'pl.v.2': ['Network & DNS: finds the fastest for you', 'Red y DNS: encuentra el más rápido para ti'], 'pl.v.3': ['Debloat of preinstalled apps', 'Debloat de las apps de fábrica'], 'pl.v.4': ['Customization: wallpapers and cursors', 'Personalización: fondos y cursores'], 'pl.v.5': ['Advanced tweaks and updates', 'Optimizaciones avanzadas y actualizaciones'],
-    'pl.v.n': ['Pix or card · key by e-mail', 'Pix o tarjeta · key por e-mail'],
-    'sv.k': ['Optimization with Gustavo', 'Optimización con Gustavo'], 'sv.t': ['Rather have me do it for you?', '¿Prefieres que lo haga por ti?'],
-    'sv.s': ['Remote optimization over a call, tailored to your hardware: BIOS, Windows and safe overclocking. You follow along and get your PC ready to play.', 'Optimización remota por llamada, a medida de tu hardware: BIOS, Windows y overclock seguro. Acompañas todo y recibes el PC listo para jugar.'],
-    'sv.m1': ['100% remote, Brazil and worldwide', '100% remoto, para Brasil y el mundo'], 'sv.m2': ['Every tweak explained before it is applied', 'Cada ajuste explicado antes de aplicarlo'], 'sv.m3': ['Support after the session', 'Soporte después de la atención'],
-    'sv.a.t': ['Advanced optimization', 'Optimización avanzada'], 'sv.a.d': ['Clean Windows, tuned BIOS and input lag way down.', 'Windows limpio, BIOS ajustada e input lag al mínimo.'], 'sv.a.b': ['Get my optimization', 'Quiero mi optimización'],
-    'sv.b.d': ['Everything in Advanced + CPU, GPU and RAM overclock and undervolt with stability testing.', 'Todo lo de la avanzada + overclock y undervolt de CPU, GPU y RAM con prueba de estabilidad.'], 'sv.b.b': ['Book a session', 'Agendar'],
-    'sv.promo': ['December sale: up to 15% off until 12/31.', 'Promoción de diciembre: hasta 15% off hasta el 31/12.'],
+    'pl.v.0': ['<b>Everything in Free, plus:</b>', '<b>Todo lo del gratis, y además:</b>'], 'pl.v.1': ['Games with boost (Steam, Epic and more)', 'Juegos con boost (Steam, Epic y más)'], 'pl.v.2': ['Network & DNS: finds the fastest for you', 'Red y DNS: encuentra el más rápido'], 'pl.v.3': ['Debloat of preinstalled apps', 'Debloat de las apps de fábrica'], 'pl.v.4': ['Customization: wallpapers and cursors', 'Personalización: fondos y cursores'], 'pl.v.5': ['Advanced tweaks and updates', 'Optimizaciones avanzadas y actualizaciones'], 'pl.v.n': ['Pix or card · key by e-mail', 'Pix o tarjeta · key por e-mail'],
+    'sv.k': ['Optimization with Gustavo', 'Optimización con Gustavo'], 'sv.t': ['Rather have me do it for you?', '¿Prefieres que lo haga por ti?'], 'sv.s': ['Remote optimization over a call, tailored to your hardware: BIOS, Windows and safe overclocking.', 'Optimización remota por llamada, a medida de tu hardware: BIOS, Windows y overclock seguro.'],
+    'sv.a.t': ['Advanced optimization', 'Optimización avanzada'], 'sv.a.b': ['Get it', 'Quiero'], 'sv.b.b': ['Book', 'Agendar'], 'sv.promo': ['December sale: up to 15% off until 12/31.', 'Promoción de diciembre: hasta 15% off hasta el 31/12.'],
     'dp.k': ['Results', 'Resultados'], 'dp.t': ['Those who optimized, felt it.', 'Quien optimizó, lo sintió.'],
-    'dp.0': ['“My dad and I stream Fortnite, so we need a PC with maximum performance and stability. After the Gustavo Tweaks optimization I got more FPS and the experience improved a lot.”', '“Mi papá y yo hacemos directos de Fortnite, así que necesitamos un PC con el máximo rendimiento y estabilidad. Después de la optimización de Gustavo Tweaks gané más FPS y la experiencia mejoró mucho.”'],
-    'dp.0c': ['Content creator · 111K+ followers', 'Creador de contenido · +111 mil seguidores'],
-    'dp.1': ['“Competitive Fortnite was stuttering. Now it’s 240+ stable FPS and input feels instant.”', '“Fortnite competitivo se trababa. Ahora son 240+ FPS estables y el input es instantáneo.”'],
-    'dp.2': ['“Temperature dropped 12°C and the PC got quiet. He explained every tweak before applying it.”', '“La temperatura bajó 12°C y el PC quedó silencioso. Explicó cada ajuste antes de aplicarlo.”'], 'dp.2c': ['Work setup', 'Setup de trabajo'],
-    'dp.3': ['“I thought my PC was done. After the optimization it became another machine in Valorant.”', '“Pensé que mi PC ya no daba más. Después de la optimización, fue otra máquina en Valorant.”'],
-    'dp.mais': ['More feedback on Instagram →', 'Más comentarios en Instagram →'],
+    'dp.0': ['“My dad and I stream Fortnite, so we need a PC with maximum performance and stability. After the Gustavo Tweaks optimization I got more FPS and the experience improved a lot.”', '“Mi papá y yo hacemos directos de Fortnite, así que necesitamos un PC con el máximo rendimiento y estabilidad. Después de la optimización de Gustavo Tweaks gané más FPS y la experiencia mejoró mucho.”'], 'dp.0c': ['Content creator · 111K+ followers', 'Creador de contenido · +111 mil seguidores'],
+    'dp.1': ['“Competitive Fortnite was stuttering. Now it’s 240+ stable FPS and input feels instant.”', '“Fortnite competitivo se trababa. Ahora son 240+ FPS estables y el input es instantáneo.”'], 'dp.2': ['“Temperature dropped 12°C and the PC got quiet. He explained every tweak before applying it.”', '“La temperatura bajó 12°C y el PC quedó silencioso. Explicó cada ajuste antes de aplicarlo.”'], 'dp.2c': ['Work setup', 'Setup de trabajo'], 'dp.3': ['“I thought my PC was done. After the optimization it became another machine in Valorant.”', '“Pensé que mi PC ya no daba más. Después de la optimización, fue otra máquina en Valorant.”'],
     'fq.k': ['FAQ', 'Preguntas'], 'fq.t': ['Frequently asked questions', 'Preguntas frecuentes'], 'fq.s': ['Didn’t find what you need? Talk to me on WhatsApp.', '¿No encontraste lo que buscabas? Háblame por WhatsApp.'],
     'fq.1q': ['Is Gustavo App safe?', '¿Gustavo App es seguro?'], 'fq.1a': ['Yes. Before changing anything it saves the original value, and you can create a Windows restore point. You can undo each tweak or all of them at once.', 'Sí. Antes de cambiar algo guarda el valor original, y puedes crear un punto de restauración de Windows. Puedes deshacer cada ajuste o todo de una vez.'],
     'fq.2q': ['What can I use on the free plan?', '¿Qué puedo usar en el plan gratis?'], 'fq.2a': ['Checkup, essential tweaks, FPS test, Cleanup, Startup, Tools, Toolbox and Backup. Games with boost, Network & DNS, Debloat, Customization and the advanced tweaks are in Lifetime.', 'Diagnóstico, optimizaciones esenciales, Test de FPS, Limpieza, Inicio, Herramientas, Toolbox y Backup. Juegos con boost, Red y DNS, Debloat, Personalización y las optimizaciones avanzadas están en el Vitalicio.'],
@@ -8255,8 +8885,7 @@ img, video { filter:grayscale(1); }
     'fim.t': ['Your PC can go further.', 'Tu PC puede llegar más lejos.'], 'fim.s': ['Download Gustavo App and see in a minute what can be improved.', 'Descarga Gustavo App y mira en un minuto lo que se puede mejorar.'],
     'ft.desc': ['Gustavo App and professional PC optimization, in one place. Made in Brazil.', 'Gustavo App y la optimización profesional de PC, en un solo lugar. Hecho en Brasil.'],
     'ft.produto': ['Product', 'Producto'], 'ft.servico': ['Optimization', 'Optimización'], 'ft.planos': ['Optimization plans', 'Planes de optimización'], 'ft.agendar': ['Book a session', 'Agendar horario'], 'ft.result': ['Results', 'Resultados'], 'ft.diag': ['Guided diagnosis', 'Diagnóstico guiado'],
-    'ft.conta': ['Account', 'Cuenta'], 'ft.entrar': ['Sign in', 'Entrar'], 'ft.email': ['E-mail', 'E-mail'], 'ft.tos': ['Terms of use', 'Términos de uso'], 'ft.cookies': ['Cookie policy', 'Política de cookies'],
-    'ft.dir': ['All rights reserved.', 'Todos los derechos reservados.'], 'ft.win': ['Gustavo App for Windows 10 and 11', 'Gustavo App para Windows 10 y 11']
+    'ft.conta': ['Account', 'Cuenta'], 'ft.entrar': ['Sign in', 'Entrar'], 'ft.email': ['E-mail', 'E-mail'], 'ft.tos': ['Terms of use', 'Términos de uso'], 'ft.cookies': ['Cookie policy', 'Política de cookies'], 'ft.dir': ['All rights reserved.', 'Todos los derechos reservados.'], 'ft.win': ['Gustavo App for Windows 10 and 11', 'Gustavo App para Windows 10 y 11']
   };
   function traduzir(l) {
     lang = l || 'pt';
@@ -8266,12 +8895,36 @@ img, video { filter:grayscale(1); }
       var t = TX[el.getAttribute('data-gn')];
       el.innerHTML = k < 0 || !t ? el.__pt : t[k];
     });
-    if ($('gnChips')) montar();
-    var ent = $('acctBtnLabel'); if (ent && /^(Entrar|Sign in)$/.test(ent.textContent)) ent.textContent = lang === 'en' ? 'Sign in' : 'Entrar';
+    if (ga) montarApp();
+    if ($('gc')) atualizarCard();
   }
   addEventListener('gustavotweaks:lang', function (e) { traduzir(e.detail); });
 
-  // sem tela de escolher idioma: entra direto (no idioma salvo ou do navegador)
+  function iniciar() {
+    montarApp(); if (ga) ligarEventos();
+    montarCard();
+    [].forEach.call(document.querySelectorAll('.gn-b[data-ir]'), function (c) {
+      c.addEventListener('click', function () { ir(c.dataset.ir); $('testar').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+    });
+    var P = window.GX_PROMO;
+    if (P && $('gnPorA')) {
+      $('gnDeA').textContent = 'R$ ' + P.a0; $('gnPorA').textContent = 'R$ ' + P.a; $('gnDeB').textContent = 'R$ ' + P.b0; $('gnPorB').textContent = 'R$ ' + P.b;
+      if (!P.on) ['gnDeA', 'gnDeB', 'gnPromo'].forEach(function (id) { $(id).hidden = true; });
+    }
+    var alvo = document.querySelectorAll('#gn .gn-head, #gn .gn-b, #gn .gn-pcard, #gn .gn-serv, #gn .gn-dep, #gn .gn-faq details, #gn .gn-final, #gn .gn-cardform, #gn .gc-palco, #gn .gn-faixa-in > div');
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (en) { en.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('gn-in'); io.unobserve(e.target); } }); }, { threshold: .1, rootMargin: '0px 0px -40px 0px' });
+      [].forEach.call(alvo, function (el) { var i = [].indexOf.call(el.parentElement.children, el); el.classList.add('gn-rv'); el.style.transitionDelay = Math.min(i, 4) * 60 + 'ms'; io.observe(el); });
+    }
+    var links = document.querySelector('.gn-links');
+    if (links && !links.querySelector('.gn-mobile-lang')) {
+      var ml = document.createElement('div'); ml.className = 'gn-mobile-lang';
+      ml.innerHTML = '<button type="button" onclick="setLanguage(\'pt\')">PT</button><button type="button" onclick="setLanguage(\'en\')">EN</button><button type="button" onclick="setLanguage(\'es\')">ES</button>';
+      links.appendChild(ml);
+      links.addEventListener('click', function (e) { if (e.target.closest('a')) fecharMenu(); });
+    }
+    traduzir(lang);
+  }
   function semOverlay() {
     var ov = $('langOverlay');
     if (ov && !ov.classList.contains('hidden') && typeof setLanguage === 'function') {
