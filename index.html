@@ -2495,6 +2495,7 @@ footer .footer-signature {
     .ga-item.on::before { display: none; }
     .ga-pag { padding: 16px 16px 24px; }
     .ga-tit { flex-direction: column; align-items: flex-start; gap: 12px; margin-bottom: 16px; }
+    .ga-tit > div:first-child { flex: none; width: 100%; }
     .ga-tit h2 { font-size: 24px; }
     .ga-tit-acoes { flex-wrap: wrap; }
     .ga-diag { padding: 16px; }
@@ -2550,6 +2551,55 @@ footer .footer-signature {
   .gn-mobile-baixar { display: none; }
   @media (max-width: 1020px) { .gn-links a.gn-mobile-baixar { display: block; margin-top: 18px; text-align: center; background: #fff; color: #000; border-radius: 999px; padding: 13px; font-weight: 700; border: 0; } }
   .gn-mobile-lang button { background: none; border: 1px solid rgba(255,255,255,.18); color: #ccc; border-radius: 999px; padding: 6px 14px; font-size: 13px; font-weight: 600; }
+
+  /* ===== app mais limpo ===== */
+  .ga { --ga-line: rgba(255,255,255,.055); --ga-card: #101010; }
+  .ga-side { background: #0a0a0a; }
+  .ga-grupo { color: #4a4a4a; padding: 14px 10px 5px; }
+  .ga-item { color: #9d9d9d !important; }
+  .ga-item.on::before { display: none; }
+  .ga-item .ga-cad { opacity: .3; }
+  .ga-plano { border: 0; background: none; padding: 10px 4px 2px; border-top: 1px solid var(--ga-line); border-radius: 0; }
+  .ga-plano p { display: none; }
+  .ga-tit h2 { font-size: 28px; }
+  .ga-tit p { color: #7a7a7a; }
+  .ga-b { border-color: rgba(255,255,255,.09); background: none; }
+  .ga-b.ga-b-w { background: #fff; border-color: #fff; color: #000 !important; }
+  .ga-b.ga-b-w:hover { background: #e4e4e4; }
+  .ga-vit { border: 0; padding: 0; margin: 0 0 14px; background: none; justify-content: flex-start; gap: 10px; font-size: 12px; color: #777; }
+  .ga-vit::before { content: "VITALÍCIO"; font-size: 9.5px; font-weight: 700; letter-spacing: .1em; color: #000; background: #fff; border-radius: 999px; padding: 3px 8px; }
+  .ga-vit button { font-size: 12px; color: #bbb !important; margin-left: auto; }
+  .ga-diag { padding: 24px 26px 18px; }
+  .ga-diag-txt p { display: none; }
+  .ga-itens { gap: 0 !important; }
+  .ga-it { border: 0; border-top: 1px solid var(--ga-line); border-radius: 0; background: none; padding: 14px 2px; }
+  .ga-it-ico { border: 0; background: rgba(255,255,255,.04); border-radius: 50%; width: 32px; height: 32px; }
+  .ga-it span { color: #757575; }
+  .ga-it .ga-b { border: 0; height: 30px; padding: 0 12px; background: rgba(255,255,255,.06); border-radius: 999px; font-size: 12.5px; }
+  .ga-it .ga-b:hover { background: rgba(255,255,255,.12); }
+  .ga-pc { background: none; border: 0; border-left: 1px solid var(--ga-line); border-radius: 0; }
+  .ga-row { border-color: transparent; background: rgba(255,255,255,.025); }
+  .ga-chips button { border-color: rgba(255,255,255,.07); }
+  /* capas dos jogos */
+  .ga-capa { padding: 0; border: 0; background: #111; display: block; box-shadow: 0 10px 24px -12px rgba(0,0,0,.8); }
+  .ga-capa::before { display: none; }
+  .ga-capa-arte { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .ga-it .ga-ok { display: grid; margin-right: 6px; border-color: rgba(255,255,255,.2); }
+  .ga-it .ga-it-ico { display: grid; color: #bbb; }
+  .ga-it .ga-ok::after { display: block; }
+  .ga-capa i { display: none; }
+  .ga-jogos { grid-template-columns: repeat(6, minmax(0, 1fr)) !important; gap: 10px; }
+  .gn-vis-jogos span i { position: absolute; left: 10px; right: 8px; bottom: 9px; font-style: normal; font-family: 'Sora', sans-serif; font-weight: 800; font-size: 13px; letter-spacing: -.01em; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.6); line-height: 1.1; }
+  .ga-jogo:hover .ga-capa, .ga-jogo.on .ga-capa { transform: translateY(-3px); box-shadow: 0 0 0 2px #fff, 0 14px 30px -12px rgba(0,0,0,.9); }
+  .gn-vis-jogos span { position: relative; overflow: hidden; padding: 0; border: 0; background: #111; color: transparent; }
+  .gn-vis-jogos span i { font-size: 10px; left: 7px; bottom: 7px; }
+  @media (max-width: 1020px) { .ga-jogos { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; } }
+  @media (max-width: 720px) {
+    .ga-it .ga-it-ico { display: none; }
+    .ga-it { padding: 12px 0; }
+    .ga-pc { border-left: 0; }
+    .ga-jogos { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+  }
 </style>
 </head>
 <body>
@@ -3011,14 +3061,14 @@ footer .footer-signature {
       <div class="gn-bento">
         <article class="gn-b gn-b-wide" data-ir="fps">
           <div class="gn-b-txt"><h3 data-gn="b.fps.t">Teste de FPS antes e depois</h3><p data-gn="b.fps.d">Mede o mesmo jogo antes e depois de otimizar e mostra a diferença em número, sem achismo.</p><button type="button" class="gn-b-link" data-gn="b.abrir">Abrir no app →</button></div>
-          <div class="gn-b-vis gn-vis-fps"><svg viewBox="0 0 320 120" preserveAspectRatio="none" aria-hidden="true"><path class="l1" d="M0 86 L20 80 L40 88 L60 74 L80 84 L100 70 L120 82 L140 76 L160 90 L180 72 L200 80 L220 74 L240 86 L260 78 L280 84 L300 76 L320 82"/><path class="l2" d="M0 52 L20 46 L40 50 L60 42 L80 48 L100 40 L120 46 L140 44 L160 48 L180 40 L200 44 L220 42 L240 46 L260 40 L280 44 L300 42 L320 44"/></svg><div class="gn-vis-fps-n"><b>+13,7%</b><span data-gn="b.fps.m">FPS médio</span></div></div>
+          <div class="gn-b-vis gn-vis-fps"><svg viewBox="0 0 320 120" preserveAspectRatio="none" aria-hidden="true"><path class="l1" d="M0 86 L20 80 L40 88 L60 74 L80 84 L100 70 L120 82 L140 76 L160 90 L180 72 L200 80 L220 74 L240 86 L260 78 L280 84 L300 76 L320 82"/><path class="l2" d="M0 52 L20 46 L40 50 L60 42 L80 48 L100 40 L120 46 L140 44 L160 48 L180 40 L200 44 L220 42 L240 46 L260 40 L280 44 L300 42 L320 44"/></svg><div class="gn-vis-fps-n"><b>+13,7%</b><span data-gn="b.fps.m">no PC de exemplo</span></div></div>
         </article>
         <article class="gn-b" data-ir="dns">
           <div class="gn-b-vis gn-vis-dns"><i style="--w:28%"><span>Cloudflare</span><em>12 ms</em></i><i style="--w:42%"><span>Google</span><em>18 ms</em></i><i style="--w:92%"><span data-gn="b.dns.prov">Seu provedor</span><em>41 ms</em></i></div>
           <div class="gn-b-txt"><h3 data-gn="b.dns.t">Rede e DNS</h3><p data-gn="b.dns.d">Testa os DNS mais rápidos a partir da sua internet e aplica o melhor.</p><button type="button" class="gn-b-link" data-gn="b.abrir">Abrir no app →</button></div>
         </article>
         <article class="gn-b" data-ir="jogos">
-          <div class="gn-b-vis gn-vis-jogos"><span>VALORANT</span><span>CS2</span><span>FORTNITE</span><span>LoL</span></div>
+          <div class="gn-b-vis gn-vis-jogos"><span data-j="valorant">VALORANT</span><span data-j="cs2">CS2</span><span data-j="fortnite">FORTNITE</span><span data-j="lol">LoL</span></div>
           <div class="gn-b-txt"><h3 data-gn="b.jg.t">Jogos com boost</h3><p data-gn="b.jg.d">Acha seus jogos, ajusta cada um e abre fechando o que pesa e liberando memória.</p><button type="button" class="gn-b-link" data-gn="b.abrir">Abrir no app →</button></div>
         </article>
         <article class="gn-b" data-ir="limpeza">
@@ -8456,6 +8506,40 @@ img, video { filter:grayscale(1); }
   var LIMPA = [['temp', 612], ['shader', 288], ['wu', 340], ['lixeira', 96], ['erros', 44], ['mini', 31]];
   var DNS = [['cloudflare', 'Cloudflare', '1.1.1.1', 12], ['google', 'Google', '8.8.8.8', 18], ['opendns', 'OpenDNS', '208.67.222.222', 22], ['quad9', 'Quad9', '9.9.9.9', 24], ['prov', null, T('automático', 'automatic', 'automático'), 41]];
   var JOGOS = [['valorant', 'VALORANT', 'Riot'], ['cs2', 'Counter-Strike 2', 'Steam'], ['fortnite', 'Fortnite', 'Epic'], ['lol', 'League of Legends', 'Riot'], ['minecraft', 'Minecraft', 'PC'], ['roblox', 'Roblox', 'PC']];
+  /* capas dos jogos: desenhos próprios, só com as cores e o clima de cada jogo */
+  var capaN = 0;
+  function capaSvg(id) {
+    var n = ++capaN;
+    var d = {
+      valorant: '<defs><linearGradient id="cvA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0f17"/><stop offset="1" stop-color="#0f1923"/></linearGradient></defs><rect width="120" height="160" fill="url(#cvA)"/>' +
+        '<polygon points="18,0 70,0 34,96" fill="#ff4655" opacity=".95"/><polygon points="78,20 120,20 120,120 96,70" fill="#ff4655" opacity=".55"/><polygon points="40,104 70,48 84,104" fill="#ece8e1" opacity=".9"/>' +
+        '<line x1="0" y1="118" x2="120" y2="96" stroke="#ff4655" stroke-width="1.2" opacity=".6"/>',
+      cs2: '<defs><radialGradient id="cvB" cx=".65" cy=".35" r=".7"><stop offset="0" stop-color="#f59e0b"/><stop offset=".35" stop-color="#b45309" stop-opacity=".7"/><stop offset="1" stop-color="#0e1621" stop-opacity="0"/></radialGradient></defs><rect width="120" height="160" fill="#0e1621"/><rect width="120" height="160" fill="url(#cvB)"/>' +
+        '<g stroke="#fff" stroke-width="2.2" stroke-linecap="round" opacity=".95"><line x1="60" y1="46" x2="60" y2="62"/><line x1="60" y1="82" x2="60" y2="98"/><line x1="34" y1="72" x2="50" y2="72"/><line x1="70" y1="72" x2="86" y2="72"/></g><circle cx="60" cy="72" r="2" fill="#fff"/>' +
+        '<rect x="0" y="118" width="120" height="42" fill="#1f2937" opacity=".85"/><rect x="14" y="104" width="22" height="20" fill="#374151"/><rect x="84" y="98" width="26" height="26" fill="#2b3544"/>',
+      fortnite: '<defs><linearGradient id="cvC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset=".6" stop-color="#7c3aed"/><stop offset="1" stop-color="#4c1d95"/></linearGradient></defs><rect width="120" height="160" fill="url(#cvC)"/>' +
+        '<circle cx="60" cy="150" r="86" fill="none" stroke="#e9d5ff" stroke-width="3" opacity=".7"/><circle cx="60" cy="150" r="70" fill="#a855f7" opacity=".25"/>' +
+        '<g fill="#fff" opacity=".9"><ellipse cx="30" cy="34" rx="20" ry="8"/><ellipse cx="44" cy="30" rx="14" ry="9"/><ellipse cx="92" cy="54" rx="18" ry="7"/></g>' +
+        '<polygon points="78,8 66,40 76,40 68,66 92,30 81,30 88,8" fill="#fde047"/>',
+      lol: '<defs><radialGradient id="cvD" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#0ac8b9" stop-opacity=".55"/><stop offset="1" stop-color="#091428" stop-opacity="0"/></radialGradient></defs><rect width="120" height="160" fill="#091428"/><rect width="120" height="160" fill="url(#cvD)"/>' +
+        '<g fill="none" stroke="#c8aa6e"><circle cx="60" cy="70" r="40" stroke-width="2"/><circle cx="60" cy="70" r="30" stroke-width="1" opacity=".6"/><polygon points="60,36 90,70 60,104 30,70" stroke-width="2"/><polygon points="60,50 76,70 60,90 44,70" fill="#c8aa6e" fill-opacity=".25" stroke-width="1.4"/></g>' +
+        '<line x1="20" y1="134" x2="100" y2="134" stroke="#c8aa6e" stroke-width="1" opacity=".6"/>',
+      minecraft: (function () {
+        var s = '<rect width="120" height="160" fill="#7dd3fc"/><rect y="0" width="120" height="70" fill="#93c5fd"/>', g = ['#5fb53a', '#4f9e2f', '#6cc644', '#57a835'], t = ['#8b5a2b', '#7a4e24', '#9a6533', '#6d4520'];
+        for (var y = 0; y < 6; y++) for (var x = 0; x < 8; x++) {
+          var cor = y < 2 ? g[(x * 7 + y * 3) % 4] : (y === 2 && (x * 5) % 3 === 0 ? g[x % 4] : t[(x * 3 + y * 5) % 4]);
+          s += '<rect x="' + (x * 15) + '" y="' + (70 + y * 15) + '" width="15.5" height="15.5" fill="' + cor + '"/>';
+        }
+        return s + '<rect x="84" y="22" width="22" height="22" fill="#fff7d6"/>';
+      })(),
+      roblox: '<rect width="120" height="160" fill="#111827"/><g>' +
+        [[14, 96, '#ef4444'], [44, 96, '#3b82f6'], [74, 96, '#f59e0b'], [29, 66, '#22c55e'], [59, 66, '#e5e7eb'], [44, 36, '#a855f7']].map(function (b) {
+          return '<rect x="' + b[0] + '" y="' + b[1] + '" width="30" height="30" rx="3" fill="' + b[2] + '"/><circle cx="' + (b[0] + 9) + '" cy="' + (b[1] + 9) + '" r="3.2" fill="#000" opacity=".18"/><circle cx="' + (b[0] + 21) + '" cy="' + (b[1] + 9) + '" r="3.2" fill="#000" opacity=".18"/>';
+        }).join('') + '</g>'
+    }[id] || '<rect width="120" height="160" fill="#1a1a1a"/>';
+    var out = '<svg class="ga-capa-arte" viewBox="0 0 120 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true">' + d + '<rect width="120" height="160" fill="url(#cvSombra)"/><defs><linearGradient id="cvSombra" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".75"/></linearGradient></defs></svg>';
+    return out.replace(/id="(cv\w+)"/g, 'id="$1' + n + '"').replace(/url\(#(cv\w+)\)/g, 'url(#$1' + n + ')');
+  }
   var FPSD = { valorant: [212, 118, 241, 151], cs2: [286, 171, 331, 214], fortnite: [164, 92, 189, 121] };
   var DEBLOAT = ['Notícias', 'Clima', 'Dicas', 'Solitaire Collection', 'Clipchamp', 'Mapas', 'Pessoas', 'Hub de Comentários'];
   var TOOLBOX = ['Brave', 'Google Chrome', 'Firefox', 'Opera GX', '7-Zip', 'VLC', 'Discord', 'Steam'];
@@ -8519,7 +8603,7 @@ img, video { filter:grayscale(1); }
 
   /* ---- páginas ---- */
   function tit(t, sub, acoes) { return '<div class="ga-tit"><div><h2>' + t + '</h2><p>' + sub + '</p></div>' + (acoes ? '<div class="ga-tit-acoes">' + acoes + '</div>' : '') + '</div>'; }
-  function vit() { return '<div class="ga-vit"><span>' + T('No app, essa função é do plano Vitalício. Aqui na demonstração está liberada.', 'In the app this is a Lifetime feature. It’s unlocked here in the demo.', 'En la app esta función es del Vitalicio. Aquí en la demo está liberada.') + '</span><button type="button" data-a="comprar">' + T('Ver Vitalício →', 'See Lifetime →', 'Ver Vitalicio →') + '</button></div>'; }
+  function vit() { return '<div class="ga-vit"><span>' + T('Liberado na demonstração', 'Unlocked in the demo', 'Liberado en la demo') + '</span><button type="button" data-a="comprar">' + T('Ver planos →', 'See plans →', 'Ver planes →') + '</button></div>'; }
   function b(txt, a, v, cls, dis) { return '<button type="button" class="ga-b' + (cls ? ' ' + cls : '') + '" data-a="' + a + '"' + (v != null ? ' data-v="' + v + '"' : '') + (dis ? ' disabled' : '') + '>' + txt + '</button>'; }
   function sw(on, a, v) { return '<button type="button" class="ga-sw' + (on ? ' on' : '') + '" data-a="' + a + '" data-v="' + v + '" role="switch" aria-checked="' + !!on + '"></button>'; }
   function ck(on, a, v) { return '<button type="button" class="ga-ck' + (on ? ' on' : '') + '" data-a="' + a + '" data-v="' + v + '" role="checkbox" aria-checked="' + !!on + '"></button>'; }
@@ -8535,12 +8619,12 @@ img, video { filter:grayscale(1); }
       }
       var itens = [
         [rd === 0, 'otimizacoes', T('Ajustes do Windows pra jogo', 'Windows gaming tweaks', 'Ajustes de Windows para jugar'), rd === 0 ? T('Todos os 11 recomendados estão ligados.', 'All 11 recommended are on.', 'Los 11 recomendados están activos.') : T(rd + ' de 11 recomendados estão desligados.', rd + ' of 11 recommended are off.', rd + ' de 11 recomendados están desactivados.'), T('Otimizar', 'Optimize', 'Optimizar'), 'otimizar-rec'],
-        [S.dns === 'cloudflare', 'dns', S.dns === 'cloudflare' ? T('DNS mais rápido em uso', 'Fastest DNS in use', 'DNS más rápido en uso') : T('DNS do provedor', 'ISP DNS', 'DNS del proveedor'), S.dns === 'cloudflare' ? 'Cloudflare · 12 ms' : T('Normalmente é o mais lento. Teste os rápidos e veja a diferença.', 'Usually the slowest. Test the fast ones and see.', 'Suele ser el más lento. Prueba los rápidos.'), T('Testar', 'Test', 'Probar'), 'ir-dns'],
-        [S.ram <= 80, 'ram', S.ram <= 80 ? T('Memória livre', 'Memory freed', 'Memoria libre') : T('Memória quase cheia', 'Memory almost full', 'Memoria casi llena'), S.ram + T('% da RAM em uso agora.', '% of RAM in use now.', '% de la RAM en uso ahora.') + (S.ram <= 80 ? '' : T(' Feche o que não usa ou libere com um clique.', ' Close what you don’t use or free it in one click.', ' Cierra lo que no usas o libérala con un clic.')), T('Liberar', 'Free up', 'Liberar'), 'liberar-ram'],
-        [su <= 2, 'inicializacao', su <= 2 ? T('Inicialização leve', 'Light startup', 'Inicio liviano') : T('Programas abrindo com o Windows', 'Apps launching with Windows', 'Programas que abren con Windows'), su <= 2 ? T('Só o essencial abre junto com o Windows.', 'Only essentials start with Windows.', 'Solo lo esencial abre con Windows.') : T(su + ' de 6 programas abrem junto e deixam o PC lento pra ligar.', su + ' of 6 apps start with Windows and slow down boot.', su + ' de 6 programas abren con Windows y lo hacen lento.'), T('Ver', 'View', 'Ver'), 'ir-inicializacao'],
-        [true, 'tela', T('Monitor no máximo', 'Monitor at max', 'Monitor al máximo'), T('Rodando a 144 Hz, o maior que ele aceita.', 'Running at 144 Hz, the highest it supports.', 'Funcionando a 144 Hz, lo máximo que acepta.')]
+        [S.dns === 'cloudflare', 'dns', S.dns === 'cloudflare' ? T('DNS mais rápido em uso', 'Fastest DNS in use', 'DNS más rápido en uso') : T('DNS do provedor', 'ISP DNS', 'DNS del proveedor'), S.dns === 'cloudflare' ? 'Cloudflare · 12 ms' : T('Costuma ser o mais lento.', 'Usually the slowest.', 'Suele ser el más lento.'), T('Testar', 'Test', 'Probar'), 'ir-dns'],
+        [S.ram <= 80, 'ram', S.ram <= 80 ? T('Memória livre', 'Memory freed', 'Memoria libre') : T('Memória quase cheia', 'Memory almost full', 'Memoria casi llena'), S.ram + T('% da RAM em uso agora.', '% of RAM in use now.', '% de la RAM en uso ahora.') + '', T('Liberar', 'Free up', 'Liberar'), 'liberar-ram'],
+        [su <= 2, 'inicializacao', su <= 2 ? T('Inicialização leve', 'Light startup', 'Inicio liviano') : T('Programas abrindo com o Windows', 'Apps launching with Windows', 'Programas que abren con Windows'), su <= 2 ? T('Só o essencial abre junto com o Windows.', 'Only essentials start with Windows.', 'Solo lo esencial abre con Windows.') : T(su + ' de 6 abrem junto com o Windows.', su + ' of 6 start with Windows.', su + ' de 6 abren con Windows.'), T('Ver', 'View', 'Ver'), 'ir-inicializacao'],
+        [true, 'tela', T('Monitor no máximo', 'Monitor at max', 'Monitor al máximo'), T('144 Hz, o máximo dele.', '144 Hz, its maximum.', '144 Hz, su máximo.')]
       ].map(function (x) { return it.apply(null, x); }).join('');
-      return tit(saud(), T('Aqui você vê o que está pesando no seu PC. Clique no botão de cada item pra arrumar.', 'See what’s slowing your PC down. Click each item’s button to fix it.', 'Mira lo que pesa en tu PC. Haz clic en cada ítem para arreglarlo.')) +
+      return tit(saud(), T('Veja o que pesa no seu PC e arrume em um clique.', 'See what slows your PC and fix it in one click.', 'Mira lo que pesa en tu PC y arréglalo en un clic.')) +
         '<div class="ga-home"><div class="ga-card ga-diag"><div class="ga-diag-top"><div class="ga-gauge"><svg viewBox="0 0 100 100"><circle class="tr" cx="50" cy="50" r="41.4"/><circle class="vl" cx="50" cy="50" r="41.4"/></svg><div><b>' + p + '<sup>%</sup></b><span>' + est + '</span></div></div>' +
         '<div class="ga-diag-txt"><small>' + T('DIAGNÓSTICO', 'CHECKUP', 'DIAGNÓSTICO') + '</small><h3>' + (n ? T(n + (n > 1 ? ' coisas pesam' : ' coisa pesa') + ' no seu PC', n + (n > 1 ? ' things are' : ' thing is') + ' slowing your PC', n + (n > 1 ? ' cosas pesan' : ' cosa pesa') + ' en tu PC') : T('Tudo certo no seu PC', 'Your PC is all set', 'Todo bien en tu PC')) + '</h3><p>' + T('Um clique resolve, outro desfaz. Os mais importantes estão em cima.', 'One click fixes, another undoes. Most important first.', 'Un clic lo arregla, otro lo deshace. Lo importante arriba.') + '</p></div></div>' +
         '<div class="ga-itens">' + itens + '</div>' +
@@ -8570,7 +8654,7 @@ img, video { filter:grayscale(1); }
       var sel = S.jogo, j = JOGOS.filter(function (x) { return x[0] === sel; })[0], o = S.jogoOpc[sel] || {};
       return vit() + tit(T('Jogos', 'Games', 'Juegos'), T('6 jogos encontrados · Steam, Epic, Riot e PC. Clique num jogo pra otimizar e jogar com boost.', '6 games found · Steam, Epic, Riot and PC. Click a game to tune it and play with boost.', '6 juegos encontrados · Steam, Epic, Riot y PC. Haz clic en uno para optimizarlo.')) +
         '<div class="ga-jogos">' + JOGOS.map(function (x) {
-          return '<button type="button" class="ga-jogo' + (x[0] === sel ? ' on' : '') + '" data-a="jogo" data-v="' + x[0] + '"><span class="ga-capa" data-l="' + x[1].charAt(0) + '">' + x[1] + '</span><b>' + x[1] + '</b><span>' + x[2] + '</span></button>';
+          return '<button type="button" class="ga-jogo' + (x[0] === sel ? ' on' : '') + '" data-a="jogo" data-v="' + x[0] + '"><span class="ga-capa">' + capaSvg(x[0]) + '<i>' + x[1] + '</i></span><b>' + x[1] + '</b><span>' + x[2] + '</span></button>';
         }).join('') + '</div>' +
         (j ? '<div class="ga-card ga-painel"><div class="ga-painel-top"><h3>' + j[1] + '</h3>' + b(T('Jogar com boost', 'Play with boost', 'Jugar con boost'), 'boost-jogo', j[0], 'ga-b-w') + '</div>' +
           [['prio', T('Prioridade alta enquanto joga', 'High priority while playing', 'Prioridad alta al jugar')], ['gpu', T('Usar a placa de vídeo dedicada', 'Use the dedicated GPU', 'Usar la GPU dedicada')], ['tela', T('Otimizações de tela cheia', 'Fullscreen optimizations', 'Optimizaciones de pantalla completa')], ['fechar', T('Fechar programas pesados ao abrir', 'Close heavy apps on launch', 'Cerrar programas pesados al abrir')]].map(function (op) {
@@ -8585,7 +8669,7 @@ img, video { filter:grayscale(1); }
         : !r.antes ? b(T('Medir antes de otimizar', 'Measure before', 'Medir antes'), 'fps-antes', null, 'ga-b-w')
         : !r.depois ? b(T('Otimizar e medir depois', 'Optimize & measure after', 'Optimizar y medir después'), 'fps-depois', null, 'ga-b-w')
         : b(T('Medir de novo', 'Measure again', 'Medir de nuevo'), 'fps-zerar');
-      return tit(T('Teste de FPS', 'FPS test', 'Test de FPS'), T('Mede o FPS no mesmo jogo antes e depois de otimizar, pra ver a diferença em número.', 'Measures FPS in the same game before and after tuning, so you see it in numbers.', 'Mide los FPS en el mismo juego antes y después, para ver la diferencia.'), acao) +
+      return tit(T('Teste de FPS', 'FPS test', 'Test de FPS'), T('Antes e depois, no mesmo jogo. Aqui os números são de um PC de exemplo: no seu, o ganho depende do hardware.', 'Before and after, same game. These numbers come from a sample PC: on yours, the gain depends on your hardware.', 'Antes y después, mismo juego. Aquí los números son de un PC de ejemplo: en el tuyo, depende del hardware.'), acao) +
         '<div class="ga-chips">' + [['valorant', 'VALORANT'], ['cs2', 'CS2'], ['fortnite', 'Fortnite']].map(function (g) { return '<button type="button" data-a="fps-jogo" data-v="' + g[0] + '" class="' + (S.fpsJogo === g[0] ? 'on' : '') + '">' + g[1] + '</button>'; }).join('') + '</div>' +
         '<div class="ga-fps"><div class="ga-card ga-graf"><svg id="gaGraf" viewBox="0 0 600 200" preserveAspectRatio="none"></svg><div class="ga-graf-leg"><span><i></i>' + T('Antes', 'Before', 'Antes') + '</span><span><i class="d"></i>' + T('Depois', 'After', 'Después') + '</span><span style="margin-left:auto">60 s</span></div></div>' +
         '<div class="ga-card ga-res"><div><small>' + T('Antes · média / 1% baixo', 'Before · avg / 1% low', 'Antes · media / 1% bajo') + '</small><b>' + (r.antes ? d[0] : '—') + '<em>/ ' + (r.antes ? d[1] : '—') + ' FPS</em></b></div>' +
@@ -9093,7 +9177,7 @@ img, video { filter:grayscale(1); }
     'demo.nota': ['Live demo on a sample PC. Click around: nothing changes on your computer.', 'Demo en vivo con un PC de ejemplo. Haz clic: nada cambia en tu computadora.'],
     'fx.1t': ['1 click', '1 clic'], 'fx.1d': ['to undo everything', 'para deshacer todo'], 'fx.2t': ['Restore point', 'Punto de restauración'], 'fx.2d': ['before any change', 'antes de cualquier cambio'], 'fx.3t': ['One-time payment', 'Pago único'], 'fx.3d': ['no subscription', 'sin mensualidad'], 'fx.4t': ['WhatsApp support', 'Soporte por WhatsApp'], 'fx.4d': ['with Gustavo himself', 'con el propio Gustavo'],
     'rec.k': ['Features', 'Funciones'], 'rec.t': ['Everything that weighs on your game, in one app.', 'Todo lo que pesa en tu juego, en una app.'], 'rec.s': ['Every feature tells you what it does before you click. And everything goes back to the original whenever you want.', 'Cada función dice lo que hace antes de hacer clic. Y todo vuelve al original cuando quieras.'],
-    'b.abrir': ['Open in the app →', 'Abrir en la app →'], 'b.fps.t': ['FPS test, before and after', 'Test de FPS antes y después'], 'b.fps.d': ['Measures the same game before and after tuning and shows the difference in numbers, no guessing.', 'Mide el mismo juego antes y después y muestra la diferencia en números.'], 'b.fps.m': ['average FPS', 'FPS medio'],
+    'b.abrir': ['Open in the app →', 'Abrir en la app →'], 'b.fps.t': ['FPS test, before and after', 'Test de FPS antes y después'], 'b.fps.d': ['Measures the same game before and after tuning and shows the difference in numbers, no guessing.', 'Mide el mismo juego antes y después y muestra la diferencia en números.'], 'b.fps.m': ['on the sample PC', 'en el PC de ejemplo'],
     'b.dns.t': ['Network & DNS', 'Red y DNS'], 'b.dns.d': ['Tests the fastest DNS from your connection and applies the best one.', 'Prueba los DNS más rápidos desde tu conexión y aplica el mejor.'], 'b.dns.prov': ['Your ISP', 'Tu proveedor'],
     'b.jg.t': ['Games with boost', 'Juegos con boost'], 'b.jg.d': ['Finds your games, tunes each one and launches them closing heavy apps and freeing memory.', 'Encuentra tus juegos, ajusta cada uno y los abre cerrando lo que pesa.'],
     'b.lp.t': ['Cleanup & Debloat', 'Limpieza y Debloat'], 'b.lp.d': ['Deletes only real junk and removes preinstalled apps that run for nothing.', 'Borra solo basura real y quita las apps de fábrica que corren sin motivo.'], 'b.lp.m': ['of junk found', 'de basura encontrada'],
@@ -9136,6 +9220,7 @@ img, video { filter:grayscale(1); }
   addEventListener('gustavotweaks:lang', function (e) { traduzir(e.detail); });
 
   function iniciar() {
+    [].forEach.call(document.querySelectorAll('.gn-vis-jogos span[data-j]'), function (sp) { sp.innerHTML = capaSvg(sp.dataset.j) + '<i>' + sp.textContent + '</i>'; });
     montarApp(); if (ga) ligarEventos();
     montarCard();
     [].forEach.call(document.querySelectorAll('.gn-b[data-ir]'), function (c) {
