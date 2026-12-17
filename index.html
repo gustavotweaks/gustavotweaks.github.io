@@ -2583,7 +2583,8 @@ footer .footer-signature {
   /* capas dos jogos */
   .ga-capa { padding: 0; border: 0; background: #111; display: block; box-shadow: 0 10px 24px -12px rgba(0,0,0,.8); }
   .ga-capa::before { display: none; }
-  .ga-capa-arte { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .ga-capa-arte { position: absolute; inset: 0; width: 100%; height: 100%; display: block; object-fit: cover; }
+  #gn img.ga-capa-arte { filter: none !important; }
   .ga-it .ga-ok { display: grid; margin-right: 6px; border-color: rgba(255,255,255,.2); }
   .ga-it .ga-it-ico { display: grid; color: #bbb; }
   .ga-it .ga-ok::after { display: block; }
@@ -8507,6 +8508,8 @@ img, video { filter:grayscale(1); }
   var DNS = [['cloudflare', 'Cloudflare', '1.1.1.1', 12], ['google', 'Google', '8.8.8.8', 18], ['opendns', 'OpenDNS', '208.67.222.222', 22], ['quad9', 'Quad9', '9.9.9.9', 24], ['prov', null, T('automático', 'automatic', 'automático'), 41]];
   var JOGOS = [['valorant', 'VALORANT', 'Riot'], ['cs2', 'Counter-Strike 2', 'Steam'], ['fortnite', 'Fortnite', 'Epic'], ['lol', 'League of Legends', 'Riot'], ['minecraft', 'Minecraft', 'PC'], ['roblox', 'Roblox', 'PC']];
   /* capas dos jogos: desenhos próprios, só com as cores e o clima de cada jogo */
+  var JOGO_IMG = { valorant: 1, cs2: 1, fortnite: 1, lol: 1, minecraft: 1, roblox: 1 };
+  function capaImg(id) { return JOGO_IMG[id] ? '<img class="ga-capa-arte" src="img/jogos/' + id + '.webp" alt="" loading="lazy" decoding="async" width="360" height="480">' : capaSvg(id); }
   var capaN = 0;
   function capaSvg(id) {
     var n = ++capaN;
@@ -8654,7 +8657,7 @@ img, video { filter:grayscale(1); }
       var sel = S.jogo, j = JOGOS.filter(function (x) { return x[0] === sel; })[0], o = S.jogoOpc[sel] || {};
       return vit() + tit(T('Jogos', 'Games', 'Juegos'), T('6 jogos encontrados · Steam, Epic, Riot e PC. Clique num jogo pra otimizar e jogar com boost.', '6 games found · Steam, Epic, Riot and PC. Click a game to tune it and play with boost.', '6 juegos encontrados · Steam, Epic, Riot y PC. Haz clic en uno para optimizarlo.')) +
         '<div class="ga-jogos">' + JOGOS.map(function (x) {
-          return '<button type="button" class="ga-jogo' + (x[0] === sel ? ' on' : '') + '" data-a="jogo" data-v="' + x[0] + '"><span class="ga-capa">' + capaSvg(x[0]) + '<i>' + x[1] + '</i></span><b>' + x[1] + '</b><span>' + x[2] + '</span></button>';
+          return '<button type="button" class="ga-jogo' + (x[0] === sel ? ' on' : '') + '" data-a="jogo" data-v="' + x[0] + '"><span class="ga-capa">' + capaImg(x[0]) + '<i>' + x[1] + '</i></span><b>' + x[1] + '</b><span>' + x[2] + '</span></button>';
         }).join('') + '</div>' +
         (j ? '<div class="ga-card ga-painel"><div class="ga-painel-top"><h3>' + j[1] + '</h3>' + b(T('Jogar com boost', 'Play with boost', 'Jugar con boost'), 'boost-jogo', j[0], 'ga-b-w') + '</div>' +
           [['prio', T('Prioridade alta enquanto joga', 'High priority while playing', 'Prioridad alta al jugar')], ['gpu', T('Usar a placa de vídeo dedicada', 'Use the dedicated GPU', 'Usar la GPU dedicada')], ['tela', T('Otimizações de tela cheia', 'Fullscreen optimizations', 'Optimizaciones de pantalla completa')], ['fechar', T('Fechar programas pesados ao abrir', 'Close heavy apps on launch', 'Cerrar programas pesados al abrir')]].map(function (op) {
@@ -9220,7 +9223,7 @@ img, video { filter:grayscale(1); }
   addEventListener('gustavotweaks:lang', function (e) { traduzir(e.detail); });
 
   function iniciar() {
-    [].forEach.call(document.querySelectorAll('.gn-vis-jogos span[data-j]'), function (sp) { sp.innerHTML = capaSvg(sp.dataset.j) + '<i>' + sp.textContent + '</i>'; });
+    [].forEach.call(document.querySelectorAll('.gn-vis-jogos span[data-j]'), function (sp) { sp.innerHTML = capaImg(sp.dataset.j); });
     montarApp(); if (ga) ligarEventos();
     montarCard();
     [].forEach.call(document.querySelectorAll('.gn-b[data-ir]'), function (c) {
